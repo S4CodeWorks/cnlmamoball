@@ -1,0 +1,3130 @@
+{
+  "nodes": [
+    {
+      "id": "104:6503",
+      "name": "Inscrição · Light · 390 · captain",
+      "type": "FRAME",
+      "x": 1600,
+      "y": 16800,
+      "width": 390,
+      "height": 1024,
+      "layout": {
+        "mode": "VERTICAL",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      },
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "clipsContent": true,
+      "boundVariables": {
+        "itemSpacing": [
+          "VariableID:2:22"
+        ],
+        "paddingLeft": [
+          "VariableID:2:22"
+        ],
+        "paddingTop": [
+          "VariableID:2:22"
+        ],
+        "paddingRight": [
+          "VariableID:2:22"
+        ],
+        "paddingBottom": [
+          "VariableID:2:22"
+        ],
+        "fills": [
+          "VariableID:2:56"
+        ]
+      },
+      "fill": "fill_1iet7oa",
+      "children": [
+        {
+          "id": "104:6504",
+          "name": "Header / Jogos active",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 72,
+          "layout": {
+            "mode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingRight": 16,
+            "paddingBottom": 0,
+            "paddingLeft": 16,
+            "itemSpacing": 12,
+            "primaryAxisAlignItems": "SPACE_BETWEEN",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "FIXED",
+          "layoutAlign": "STRETCH",
+          "clipsContent": true,
+          "boundVariables": {
+            "itemSpacing": [
+              "VariableID:2:25"
+            ],
+            "paddingLeft": [
+              "VariableID:2:26"
+            ],
+            "paddingTop": [
+              "VariableID:2:22"
+            ],
+            "paddingRight": [
+              "VariableID:2:26"
+            ],
+            "paddingBottom": [
+              "VariableID:2:22"
+            ],
+            "fills": [
+              "VariableID:2:57"
+            ]
+          },
+          "fill": "fill_nll9eq",
+          "children": [
+            {
+              "id": "104:6505",
+              "name": "Brand",
+              "type": "FRAME",
+              "x": 16,
+              "y": 12,
+              "width": 169,
+              "height": 48,
+              "fills": [],
+              "layout": {
+                "mode": "HORIZONTAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 8,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "FIXED",
+              "clipsContent": true,
+              "boundVariables": {
+                "itemSpacing": [
+                  "VariableID:2:24"
+                ],
+                "paddingLeft": [
+                  "VariableID:2:22"
+                ],
+                "paddingTop": [
+                  "VariableID:2:22"
+                ],
+                "paddingRight": [
+                  "VariableID:2:22"
+                ],
+                "paddingBottom": [
+                  "VariableID:2:22"
+                ]
+              },
+              "children": [
+                {
+                  "id": "104:6506",
+                  "name": "CPM official",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 0,
+                  "width": 48,
+                  "height": 48,
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "mainComponentId": "2:108",
+                  "mainComponent": {
+                    "id": "2:108",
+                    "name": "Brand / Official logo",
+                    "key": "371c40d34fecb8eeb543c11f4339fd6d98a05be8"
+                  },
+                  "fill": "fill_16zfsl5",
+                  "children": [
+                    {
+                      "id": "I104:6506;2:107",
+                      "name": "CPM / Official logo · original JPG",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "width": 48,
+                      "height": 48,
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      },
+                      "fill": "fill_1r7ub26"
+                    }
+                  ]
+                },
+                {
+                  "id": "104:6507",
+                  "name": "CPM MamoBall",
+                  "type": "TEXT",
+                  "x": 56,
+                  "y": 12,
+                  "width": 113,
+                  "height": 24,
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "characters": "CPM MamoBall",
+                  "styleIds": {
+                    "text": "S:19f3908cd85101fe095a2174bb308a14251009f7"
+                  },
+                  "boundVariables": {
+                    "fills": [
+                      "VariableID:2:60"
+                    ],
+                    "lineHeight": [
+                      "VariableID:2:49"
+                    ],
+                    "fontFamily": [
+                      "VariableID:2:55"
+                    ],
+                    "fontSize": [
+                      "VariableID:2:44"
+                    ]
+                  },
+                  "fill": "fill_12gcwut",
+                  "textStyle": "text_14v3kzu"
+                }
+              ]
+            },
+            {
+              "id": "104:6508",
+              "name": "Search and menu",
+              "type": "FRAME",
+              "x": 278,
+              "y": 14,
+              "width": 96,
+              "height": 44,
+              "fills": [],
+              "layout": {
+                "mode": "HORIZONTAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 8,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "CENTER",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "FIXED",
+              "clipsContent": true,
+              "boundVariables": {
+                "itemSpacing": [
+                  "VariableID:2:24"
+                ],
+                "paddingLeft": [
+                  "VariableID:2:22"
+                ],
+                "paddingTop": [
+                  "VariableID:2:22"
+                ],
+                "paddingRight": [
+                  "VariableID:2:22"
+                ],
+                "paddingBottom": [
+                  "VariableID:2:22"
+                ]
+              },
+              "children": [
+                {
+                  "id": "104:6509",
+                  "name": "Pesquisar",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 0,
+                  "width": 44,
+                  "height": 44,
+                  "cornerRadius": 12,
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "paddingTop": 0,
+                    "paddingRight": 0,
+                    "paddingBottom": 0,
+                    "paddingLeft": 0,
+                    "itemSpacing": 8,
+                    "primaryAxisAlignItems": "CENTER",
+                    "counterAxisAlignItems": "CENTER",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": false,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:24"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:22"
+                    ],
+                    "width": [
+                      "VariableID:2:75"
+                    ],
+                    "height": [
+                      "VariableID:2:75"
+                    ],
+                    "topLeftRadius": [
+                      "VariableID:2:76"
+                    ],
+                    "topRightRadius": [
+                      "VariableID:2:76"
+                    ],
+                    "bottomLeftRadius": [
+                      "VariableID:2:76"
+                    ],
+                    "bottomRightRadius": [
+                      "VariableID:2:76"
+                    ],
+                    "fills": [
+                      "VariableID:2:59"
+                    ]
+                  },
+                  "componentProperties": {
+                    "State": {
+                      "type": "VARIANT",
+                      "value": "Default"
+                    }
+                  },
+                  "mainComponentId": "2:169",
+                  "mainComponent": {
+                    "id": "2:169",
+                    "name": "State=Default",
+                    "key": "3a96a43d5ca22232a85f13ac488519b4692ff918",
+                    "componentSetId": "2:837",
+                    "componentSetName": "Search / Compact"
+                  },
+                  "fill": "fill_1iet7oa",
+                  "children": [
+                    {
+                      "id": "I104:6509;2:170",
+                      "name": "Icon / search",
+                      "type": "INSTANCE",
+                      "x": 12,
+                      "y": 12,
+                      "width": 20,
+                      "height": 20,
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "clipsContent": true,
+                      "mainComponentId": "2:112",
+                      "mainComponent": {
+                        "id": "2:112",
+                        "name": "Icon / search",
+                        "key": "84495bbd55cb5f402cc2739d98a456ee9bda191c"
+                      },
+                      "fill": "fill_16zfsl5",
+                      "children": [
+                        {
+                          "id": "I104:6509;2:170;2:110",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 3.3333334922790527,
+                          "y": 3.3333334922790527,
+                          "width": 10.833333015441895,
+                          "height": 10.833333015441895,
+                          "fills": [],
+                          "strokeWeight": 1.4999998807907104,
+                          "strokeAlign": "CENTER",
+                          "strokeCap": "ROUND",
+                          "strokeJoin": "ROUND",
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "boundVariables": {
+                            "strokes": [
+                              "VariableID:2:60"
+                            ]
+                          },
+                          "stroke": "fill_12gcwut"
+                        },
+                        {
+                          "id": "I104:6509;2:170;2:111",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 13.333333015441895,
+                          "y": 13.333333015441895,
+                          "width": 3.3333332538604736,
+                          "height": 3.3333332538604736,
+                          "fills": [],
+                          "strokeWeight": 1.4999998807907104,
+                          "strokeAlign": "CENTER",
+                          "strokeCap": "ROUND",
+                          "strokeJoin": "ROUND",
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "boundVariables": {
+                            "strokes": [
+                              "VariableID:2:60"
+                            ]
+                          },
+                          "stroke": "fill_12gcwut"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "104:6510",
+                  "name": "Abrir menu",
+                  "type": "FRAME",
+                  "x": 52,
+                  "y": 0,
+                  "width": 44,
+                  "height": 44,
+                  "fills": [],
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "paddingTop": 0,
+                    "paddingRight": 0,
+                    "paddingBottom": 0,
+                    "paddingLeft": 0,
+                    "itemSpacing": 0,
+                    "primaryAxisAlignItems": "CENTER",
+                    "counterAxisAlignItems": "CENTER",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "FIXED",
+                  "layoutSizingVertical": "FIXED",
+                  "clipsContent": true,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:22"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "104:6511",
+                      "name": "Icon / menu",
+                      "type": "INSTANCE",
+                      "x": 12,
+                      "y": 12,
+                      "width": 20,
+                      "height": 20,
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "width": [
+                          "VariableID:2:36"
+                        ],
+                        "height": [
+                          "VariableID:2:36"
+                        ]
+                      },
+                      "mainComponentId": "2:125",
+                      "mainComponent": {
+                        "id": "2:125",
+                        "name": "Icon / menu",
+                        "key": "5f5e90d8917e6c1600846b9792500bf965ebbe07"
+                      },
+                      "fill": "fill_16zfsl5",
+                      "children": [
+                        {
+                          "id": "I104:6511;2:124",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 3.3333334922790527,
+                          "y": 5,
+                          "width": 13.333333015441895,
+                          "height": 10,
+                          "fills": [],
+                          "strokeWeight": 1.4999998807907104,
+                          "strokeAlign": "CENTER",
+                          "strokeCap": "ROUND",
+                          "strokeJoin": "ROUND",
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "boundVariables": {
+                            "strokes": [
+                              "VariableID:2:60"
+                            ]
+                          },
+                          "stroke": "fill_12gcwut"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "104:6512",
+          "name": "Content gutter",
+          "type": "FRAME",
+          "x": 0,
+          "y": 72,
+          "width": 390,
+          "height": 952,
+          "fills": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "paddingTop": 16,
+            "paddingRight": 16,
+            "paddingBottom": 32,
+            "paddingLeft": 16,
+            "itemSpacing": 24,
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "CENTER",
+            "layoutWrap": "NO_WRAP",
+            "strokesIncludedInLayout": true
+          },
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutAlign": "STRETCH",
+          "clipsContent": true,
+          "boundVariables": {
+            "itemSpacing": [
+              "VariableID:2:27"
+            ],
+            "paddingLeft": [
+              "VariableID:2:26"
+            ],
+            "paddingTop": [
+              "VariableID:2:26"
+            ],
+            "paddingRight": [
+              "VariableID:2:26"
+            ]
+          },
+          "children": [
+            {
+              "id": "104:6518",
+              "name": "Inscrição / content",
+              "type": "FRAME",
+              "x": 16,
+              "y": 16,
+              "width": 358,
+              "height": 904,
+              "fills": [],
+              "layout": {
+                "mode": "VERTICAL",
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "itemSpacing": 24,
+                "primaryAxisAlignItems": "MIN",
+                "counterAxisAlignItems": "MIN",
+                "layoutWrap": "NO_WRAP",
+                "strokesIncludedInLayout": true
+              },
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG",
+              "layoutAlign": "STRETCH",
+              "maxWidth": 960,
+              "clipsContent": true,
+              "boundVariables": {
+                "itemSpacing": [
+                  "VariableID:2:27"
+                ],
+                "paddingLeft": [
+                  "VariableID:2:22"
+                ],
+                "paddingTop": [
+                  "VariableID:2:22"
+                ],
+                "paddingRight": [
+                  "VariableID:2:22"
+                ],
+                "paddingBottom": [
+                  "VariableID:2:22"
+                ]
+              },
+              "children": [
+                {
+                  "id": "104:6519",
+                  "name": "Voltar",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 91,
+                  "height": 44,
+                  "cornerRadius": 12,
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "paddingTop": 12,
+                    "paddingRight": 12,
+                    "paddingBottom": 12,
+                    "paddingLeft": 12,
+                    "itemSpacing": 8,
+                    "primaryAxisAlignItems": "CENTER",
+                    "counterAxisAlignItems": "CENTER",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "minHeight": 44,
+                  "clipsContent": true,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:24"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:25"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:25"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:25"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:25"
+                    ],
+                    "topLeftRadius": [
+                      "VariableID:2:32"
+                    ],
+                    "topRightRadius": [
+                      "VariableID:2:32"
+                    ],
+                    "bottomLeftRadius": [
+                      "VariableID:2:32"
+                    ],
+                    "bottomRightRadius": [
+                      "VariableID:2:32"
+                    ],
+                    "fills": [
+                      "VariableID:2:69"
+                    ]
+                  },
+                  "fill": "fill_9z1qtk",
+                  "children": [
+                    {
+                      "id": "104:6520",
+                      "name": "Icon / back",
+                      "type": "INSTANCE",
+                      "x": 12,
+                      "y": 12,
+                      "width": 20,
+                      "height": 20,
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "clipsContent": true,
+                      "mainComponentId": "42:40219",
+                      "mainComponent": {
+                        "id": "42:40219",
+                        "name": "Icon / back",
+                        "key": "76336334dc1737b2f9da7ddcb41e0d0afc0c2946"
+                      },
+                      "fill": "fill_16zfsl5",
+                      "children": [
+                        {
+                          "id": "I104:6520;42:40218",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 3.3333332538604736,
+                          "y": 5,
+                          "width": 13.333333015441895,
+                          "height": 10,
+                          "fills": [],
+                          "strokeWeight": 1.7999999523162842,
+                          "strokeAlign": "CENTER",
+                          "strokeCap": "ROUND",
+                          "strokeJoin": "ROUND",
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "stroke": "stroke_1b6dcz1"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6522",
+                      "name": "Voltar",
+                      "type": "TEXT",
+                      "x": 40,
+                      "y": 12,
+                      "width": 39,
+                      "height": 20,
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG",
+                      "characters": "Voltar",
+                      "styleIds": {
+                        "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                      },
+                      "boundVariables": {
+                        "fills": [
+                          "VariableID:2:70"
+                        ],
+                        "lineHeight": [
+                          "VariableID:2:48"
+                        ],
+                        "fontFamily": [
+                          "VariableID:2:55"
+                        ],
+                        "fontSize": [
+                          "VariableID:2:43"
+                        ]
+                      },
+                      "fill": "fill_1k16ve3",
+                      "textStyle": "text_f1n477"
+                    }
+                  ]
+                },
+                {
+                  "id": "104:6523",
+                  "name": "Heading + competition",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 68,
+                  "width": 358,
+                  "height": 100,
+                  "fills": [],
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "paddingTop": 0,
+                    "paddingRight": 0,
+                    "paddingBottom": 0,
+                    "paddingLeft": 0,
+                    "itemSpacing": 16,
+                    "primaryAxisAlignItems": "MIN",
+                    "counterAxisAlignItems": "MIN",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG",
+                  "layoutAlign": "STRETCH",
+                  "clipsContent": true,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:26"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:22"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "104:6524",
+                      "name": "Inscrever time",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "width": 165,
+                      "height": 40,
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG",
+                      "characters": "Inscrever time",
+                      "styleIds": {
+                        "text": "S:5a694d6a01c8f2d9ca99a83a8664fb6ad9fb732c"
+                      },
+                      "boundVariables": {
+                        "fills": [
+                          "VariableID:2:60"
+                        ],
+                        "lineHeight": [
+                          "VariableID:2:51"
+                        ],
+                        "fontFamily": [
+                          "VariableID:4:2929"
+                        ],
+                        "fontSize": [
+                          "VariableID:2:46"
+                        ]
+                      },
+                      "fill": "fill_12gcwut",
+                      "textStyle": "text_1ozj29v"
+                    },
+                    {
+                      "id": "104:6525",
+                      "name": "Liga Paulista 2026",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 56,
+                      "width": 171,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6526",
+                          "name": "Icon / trophy",
+                          "type": "INSTANCE",
+                          "x": 12,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "3:1158",
+                          "mainComponent": {
+                            "id": "3:1158",
+                            "name": "Icon / trophy",
+                            "key": "75c52635e2c740944ee1e990f3c7968572de08e2"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6526;3:1156",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 6.6666669845581055,
+                              "y": 2.500000238418579,
+                              "width": 6.666666507720947,
+                              "height": 9.166666030883789,
+                              "fills": [],
+                              "strokeWeight": 1.4999998807907104,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            },
+                            {
+                              "id": "I104:6526;3:1157",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 3.3333334922790527,
+                              "y": 4.1666669845581055,
+                              "width": 13.333333015441895,
+                              "height": 13.333333015441895,
+                              "fills": [],
+                              "strokeWeight": 1.4999998807907104,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6529",
+                          "name": "Liga Paulista 2026",
+                          "type": "TEXT",
+                          "x": 40,
+                          "y": 12,
+                          "width": 119,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Liga Paulista 2026",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "104:6530",
+                  "name": "Progress",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 192,
+                  "width": 358,
+                  "height": 64,
+                  "fills": [],
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "paddingTop": 0,
+                    "paddingRight": 0,
+                    "paddingBottom": 0,
+                    "paddingLeft": 0,
+                    "itemSpacing": 4,
+                    "primaryAxisAlignItems": "MIN",
+                    "counterAxisAlignItems": "CENTER",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG",
+                  "layoutAlign": "STRETCH",
+                  "clipsContent": true,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:23"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:22"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:22"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "104:6531",
+                      "name": "Lista",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "width": 100.66666412353516,
+                      "height": 64,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "VERTICAL",
+                        "paddingTop": 8,
+                        "paddingRight": 8,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "MIN",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutGrow": 1,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:24"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:57"
+                        ]
+                      },
+                      "fill": "fill_nll9eq",
+                      "children": [
+                        {
+                          "id": "104:6532",
+                          "name": "Icon / check",
+                          "type": "INSTANCE",
+                          "x": 40.33333206176758,
+                          "y": 8,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "3:1147",
+                          "mainComponent": {
+                            "id": "3:1147",
+                            "name": "Icon / check",
+                            "key": "62f5dda68fbb95bd13d1c4cb825b024c70ac3c1f"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6532;3:1146",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 4.1666669845581055,
+                              "y": 5,
+                              "width": 11.666666030883789,
+                              "height": 8.333333015441895,
+                              "fills": [],
+                              "strokeWeight": 1.4999998807907104,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6534",
+                          "name": "Lista",
+                          "type": "TEXT",
+                          "x": 34.33333206176758,
+                          "y": 36,
+                          "width": 32,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Lista",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:61"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "stroke_1b6dcz1",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6535",
+                      "name": "Icon / arrow",
+                      "type": "INSTANCE",
+                      "x": 104.66666412353516,
+                      "y": 22,
+                      "width": 20,
+                      "height": 20,
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "clipsContent": true,
+                      "mainComponentId": "2:128",
+                      "mainComponent": {
+                        "id": "2:128",
+                        "name": "Icon / arrow",
+                        "key": "eddbc844a75fbf06a7d2b8d79ac1154c1084d57f"
+                      },
+                      "fill": "fill_16zfsl5",
+                      "children": [
+                        {
+                          "id": "I104:6535;2:127",
+                          "name": "Vector",
+                          "type": "VECTOR",
+                          "x": 4.1666669845581055,
+                          "y": 5.833333492279053,
+                          "width": 11.666666030883789,
+                          "height": 8.333333015441895,
+                          "fills": [],
+                          "strokeWeight": 1.4999998807907104,
+                          "strokeAlign": "CENTER",
+                          "strokeCap": "ROUND",
+                          "strokeJoin": "ROUND",
+                          "constraints": {
+                            "horizontal": "SCALE",
+                            "vertical": "SCALE"
+                          },
+                          "boundVariables": {
+                            "strokes": [
+                              "VariableID:2:60"
+                            ]
+                          },
+                          "stroke": "fill_12gcwut"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6537",
+                      "name": "Elenco",
+                      "type": "FRAME",
+                      "x": 128.66665649414062,
+                      "y": 0,
+                      "width": 100.66667175292969,
+                      "height": 64,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "VERTICAL",
+                        "paddingTop": 8,
+                        "paddingRight": 8,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "MIN",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutGrow": 1,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:24"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6538",
+                          "name": "Icon / registration-roster",
+                          "type": "INSTANCE",
+                          "x": 40.333335876464844,
+                          "y": 8,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "109:11450",
+                          "mainComponent": {
+                            "id": "109:11450",
+                            "name": "Icon / registration-roster",
+                            "key": "707a4469b0d87eb37effadf36ae09150d827f250"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6538;109:11425",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 5,
+                              "y": 3.5,
+                              "width": 5,
+                              "height": 5,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            },
+                            {
+                              "id": "I104:6538;109:11426",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 2.5,
+                              "y": 3.799999952316284,
+                              "width": 15.000123023986816,
+                              "height": 13.199999809265137,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6541",
+                          "name": "Elenco",
+                          "type": "TEXT",
+                          "x": 27.833335876464844,
+                          "y": 36,
+                          "width": 45,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Elenco",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6542",
+                      "name": "Icon / arrow",
+                      "type": "INSTANCE",
+                      "x": 233.3333282470703,
+                      "y": 22,
+                      "width": 20,
+                      "height": 20,
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "clipsContent": true,
+                      "mainComponentId": "2:128",
+                      "mainComponent": {
+                        "id": "2:128",
+                        "name": "Icon / arrow",
+                        "key": "eddbc844a75fbf06a7d2b8d79ac1154c1084d57f"
+                      },
+                      "deduped": true,
+                      "fill": "fill_16zfsl5"
+                    },
+                    {
+                      "id": "104:6544",
+                      "name": "Envio",
+                      "type": "FRAME",
+                      "x": 257.33331298828125,
+                      "y": 0,
+                      "width": 100.66667175292969,
+                      "height": 64,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "VERTICAL",
+                        "paddingTop": 8,
+                        "paddingRight": 8,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "MIN",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutGrow": 1,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:24"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:57"
+                        ]
+                      },
+                      "fill": "fill_nll9eq",
+                      "children": [
+                        {
+                          "id": "104:6545",
+                          "name": "Icon / registration-send",
+                          "type": "INSTANCE",
+                          "x": 40.333335876464844,
+                          "y": 8,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "109:11496",
+                          "mainComponent": {
+                            "id": "109:11496",
+                            "name": "Icon / registration-send",
+                            "key": "807901c0e69a49445fda47c859e9add9ea05e36e"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6545;109:11495",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 2.620809316635132,
+                              "y": 2.700000047683716,
+                              "width": 14.679189682006836,
+                              "height": 14.679190635681152,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6547",
+                          "name": "Envio",
+                          "type": "TEXT",
+                          "x": 32.333335876464844,
+                          "y": 36,
+                          "width": 36,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Envio",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:61"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "stroke_1b6dcz1",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "104:6548",
+                  "name": "Captain picker",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 280,
+                  "width": 358,
+                  "height": 624,
+                  "cornerRadius": 16,
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "paddingTop": 16,
+                    "paddingRight": 16,
+                    "paddingBottom": 16,
+                    "paddingLeft": 16,
+                    "itemSpacing": 12,
+                    "primaryAxisAlignItems": "MIN",
+                    "counterAxisAlignItems": "MIN",
+                    "layoutWrap": "NO_WRAP",
+                    "strokesIncludedInLayout": true
+                  },
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG",
+                  "layoutAlign": "STRETCH",
+                  "clipsContent": true,
+                  "boundVariables": {
+                    "itemSpacing": [
+                      "VariableID:2:25"
+                    ],
+                    "paddingLeft": [
+                      "VariableID:2:26"
+                    ],
+                    "paddingTop": [
+                      "VariableID:2:26"
+                    ],
+                    "paddingRight": [
+                      "VariableID:2:26"
+                    ],
+                    "paddingBottom": [
+                      "VariableID:2:26"
+                    ],
+                    "topLeftRadius": [
+                      "VariableID:2:33"
+                    ],
+                    "topRightRadius": [
+                      "VariableID:2:33"
+                    ],
+                    "bottomLeftRadius": [
+                      "VariableID:2:33"
+                    ],
+                    "bottomRightRadius": [
+                      "VariableID:2:33"
+                    ],
+                    "fills": [
+                      "VariableID:2:57"
+                    ]
+                  },
+                  "fill": "fill_nll9eq",
+                  "children": [
+                    {
+                      "id": "104:6549",
+                      "name": "Escolher capitão",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "width": 326,
+                      "height": 32,
+                      "fills": [],
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 0,
+                        "paddingRight": 0,
+                        "paddingBottom": 0,
+                        "paddingLeft": 0,
+                        "itemSpacing": 12,
+                        "primaryAxisAlignItems": "MIN",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:22"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:22"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:22"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:22"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "104:6550",
+                          "name": "Icon / registration-captain",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 6,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "109:11489",
+                          "mainComponent": {
+                            "id": "109:11489",
+                            "name": "Icon / registration-captain",
+                            "key": "f399f2df8e5ff57a18c19b572927f926cd880ba4"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6550;109:11487",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 2.5,
+                              "y": 5,
+                              "width": 15,
+                              "height": 10,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            },
+                            {
+                              "id": "I104:6550;109:11488",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 5,
+                              "y": 5,
+                              "width": 10,
+                              "height": 10,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6552",
+                          "name": "Escolher capitão",
+                          "type": "TEXT",
+                          "x": 32,
+                          "y": 0,
+                          "width": 166,
+                          "height": 32,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Escolher capitão",
+                          "styleIds": {
+                            "text": "S:48d537e5c76438555977e7e694058fb9173c5e98"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:60"
+                            ],
+                            "lineHeight": [
+                              "VariableID:3:1132"
+                            ],
+                            "fontFamily": [
+                              "VariableID:4:2929"
+                            ],
+                            "fontSize": [
+                              "VariableID:3:1131"
+                            ]
+                          },
+                          "fill": "fill_12gcwut",
+                          "textStyle": "text_1wfchkh"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6553",
+                      "name": "delirio · #zre67j",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 60,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6554",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 97,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6554;2:117",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 7.083333492279053,
+                              "y": 3.750000238418579,
+                              "width": 5.8333330154418945,
+                              "height": 5.8333330154418945,
+                              "fills": [],
+                              "strokeWeight": 1.4999998807907104,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            },
+                            {
+                              "id": "I104:6554;2:118",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 4.1666669845581055,
+                              "y": 10,
+                              "width": 11.666666030883789,
+                              "height": 7.5,
+                              "fills": [],
+                              "strokeWeight": 1.4999998807907104,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6557",
+                          "name": "delirio · #zre67j",
+                          "type": "TEXT",
+                          "x": 125,
+                          "y": 12,
+                          "width": 104,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "delirio · #zre67j",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6558",
+                      "name": "moneyfpaper · #Vyl6r5",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 116,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6559",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 73,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6562",
+                          "name": "moneyfpaper · #Vyl6r5",
+                          "type": "TEXT",
+                          "x": 101,
+                          "y": 12,
+                          "width": 152,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "moneyfpaper · #Vyl6r5",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6563",
+                      "name": "ghsetw · #jg1jfj",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 172,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6564",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 98,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6567",
+                          "name": "ghsetw · #jg1jfj",
+                          "type": "TEXT",
+                          "x": 126,
+                          "y": 12,
+                          "width": 102,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "ghsetw · #jg1jfj",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6568",
+                      "name": "Px · #ymh46j",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 228,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6569",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 105.5,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6572",
+                          "name": "Px · #ymh46j",
+                          "type": "TEXT",
+                          "x": 133.5,
+                          "y": 12,
+                          "width": 87,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Px · #ymh46j",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6573",
+                      "name": "phTg · #u3d1n2",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 284,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6574",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 98.5,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6577",
+                          "name": "phTg · #u3d1n2",
+                          "type": "TEXT",
+                          "x": 126.5,
+                          "y": 12,
+                          "width": 101,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "phTg · #u3d1n2",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6578",
+                      "name": "rich · #c8bs9a",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 340,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6579",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 101,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6582",
+                          "name": "rich · #c8bs9a",
+                          "type": "TEXT",
+                          "x": 129,
+                          "y": 12,
+                          "width": 96,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "rich · #c8bs9a",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6583",
+                      "name": "Sabuto · #52g93c",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 396,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6584",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 90,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6587",
+                          "name": "Sabuto · #52g93c",
+                          "type": "TEXT",
+                          "x": 118,
+                          "y": 12,
+                          "width": 118,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Sabuto · #52g93c",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6588",
+                      "name": "neji · #ulzl4v",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 452,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6589",
+                          "name": "Icon / user",
+                          "type": "INSTANCE",
+                          "x": 107,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "2:119",
+                          "mainComponent": {
+                            "id": "2:119",
+                            "name": "Icon / user",
+                            "key": "423cbbe335a05a6ae7fdb68921a393129cd17439"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6592",
+                          "name": "neji · #ulzl4v",
+                          "type": "TEXT",
+                          "x": 135,
+                          "y": 12,
+                          "width": 84,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "neji · #ulzl4v",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6593",
+                      "name": "Outro capitão",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 508,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6594",
+                          "name": "Icon / plus",
+                          "type": "INSTANCE",
+                          "x": 103.5,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "104:3327",
+                          "mainComponent": {
+                            "id": "104:3327",
+                            "name": "Icon / registration-plus",
+                            "key": "86bea79aaef685d634b1b918dd284c70e19719d2"
+                          },
+                          "fill": "fill_16zfsl5",
+                          "children": [
+                            {
+                              "id": "I104:6594;104:3326",
+                              "name": "Vector",
+                              "type": "VECTOR",
+                              "x": 3,
+                              "y": 3,
+                              "width": 14,
+                              "height": 14,
+                              "fills": [],
+                              "strokeWeight": 1.5,
+                              "strokeAlign": "CENTER",
+                              "strokeCap": "ROUND",
+                              "strokeJoin": "ROUND",
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              },
+                              "boundVariables": {
+                                "strokes": [
+                                  "VariableID:2:60"
+                                ]
+                              },
+                              "stroke": "fill_12gcwut"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "104:6596",
+                          "name": "Outro capitão",
+                          "type": "TEXT",
+                          "x": 131.5,
+                          "y": 12,
+                          "width": 91,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Outro capitão",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "104:6597",
+                      "name": "Cancelar",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 564,
+                      "width": 326,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "layout": {
+                        "mode": "HORIZONTAL",
+                        "paddingTop": 12,
+                        "paddingRight": 12,
+                        "paddingBottom": 12,
+                        "paddingLeft": 12,
+                        "itemSpacing": 8,
+                        "primaryAxisAlignItems": "CENTER",
+                        "counterAxisAlignItems": "CENTER",
+                        "layoutWrap": "NO_WRAP",
+                        "strokesIncludedInLayout": true
+                      },
+                      "layoutSizingHorizontal": "FILL",
+                      "layoutSizingVertical": "HUG",
+                      "layoutAlign": "STRETCH",
+                      "minHeight": 44,
+                      "clipsContent": true,
+                      "boundVariables": {
+                        "itemSpacing": [
+                          "VariableID:2:24"
+                        ],
+                        "paddingLeft": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingTop": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingRight": [
+                          "VariableID:2:25"
+                        ],
+                        "paddingBottom": [
+                          "VariableID:2:25"
+                        ],
+                        "topLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "topRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomLeftRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "bottomRightRadius": [
+                          "VariableID:2:32"
+                        ],
+                        "fills": [
+                          "VariableID:2:69"
+                        ]
+                      },
+                      "fill": "fill_9z1qtk",
+                      "children": [
+                        {
+                          "id": "104:6598",
+                          "name": "Icon / back",
+                          "type": "INSTANCE",
+                          "x": 119.5,
+                          "y": 12,
+                          "width": 20,
+                          "height": 20,
+                          "layoutSizingHorizontal": "FIXED",
+                          "layoutSizingVertical": "FIXED",
+                          "clipsContent": true,
+                          "mainComponentId": "42:40219",
+                          "mainComponent": {
+                            "id": "42:40219",
+                            "name": "Icon / back",
+                            "key": "76336334dc1737b2f9da7ddcb41e0d0afc0c2946"
+                          },
+                          "deduped": true,
+                          "fill": "fill_16zfsl5"
+                        },
+                        {
+                          "id": "104:6600",
+                          "name": "Cancelar",
+                          "type": "TEXT",
+                          "x": 147.5,
+                          "y": 12,
+                          "width": 59,
+                          "height": 20,
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG",
+                          "characters": "Cancelar",
+                          "styleIds": {
+                            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                          },
+                          "boundVariables": {
+                            "fills": [
+                              "VariableID:2:70"
+                            ],
+                            "lineHeight": [
+                              "VariableID:2:48"
+                            ],
+                            "fontFamily": [
+                              "VariableID:2:55"
+                            ],
+                            "fontSize": [
+                              "VariableID:2:43"
+                            ]
+                          },
+                          "fill": "fill_1k16ve3",
+                          "textStyle": "text_f1n477"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "VariableID:2:22": {
+      "name": "space/0",
+      "type": "FLOAT"
+    },
+    "VariableID:2:56": {
+      "name": "surface/page",
+      "type": "COLOR"
+    },
+    "VariableID:2:25": {
+      "name": "space/3",
+      "type": "FLOAT"
+    },
+    "VariableID:2:26": {
+      "name": "space/4",
+      "type": "FLOAT"
+    },
+    "VariableID:2:57": {
+      "name": "surface/header",
+      "type": "COLOR"
+    },
+    "VariableID:2:24": {
+      "name": "space/2",
+      "type": "FLOAT"
+    },
+    "VariableID:2:60": {
+      "name": "text/primary",
+      "type": "COLOR"
+    },
+    "VariableID:2:49": {
+      "name": "type/line/body",
+      "type": "FLOAT"
+    },
+    "VariableID:2:55": {
+      "name": "type/family",
+      "type": "STRING"
+    },
+    "VariableID:2:44": {
+      "name": "type/size/body",
+      "type": "FLOAT"
+    },
+    "VariableID:2:75": {
+      "name": "control/min-height",
+      "type": "FLOAT"
+    },
+    "VariableID:2:76": {
+      "name": "control/radius",
+      "type": "FLOAT"
+    },
+    "VariableID:2:59": {
+      "name": "surface/subtle",
+      "type": "COLOR"
+    },
+    "VariableID:2:36": {
+      "name": "size/icon",
+      "type": "FLOAT"
+    },
+    "VariableID:2:27": {
+      "name": "space/6",
+      "type": "FLOAT"
+    },
+    "VariableID:2:32": {
+      "name": "radius/md",
+      "type": "FLOAT"
+    },
+    "VariableID:2:69": {
+      "name": "nav/active-bg",
+      "type": "COLOR"
+    },
+    "VariableID:2:70": {
+      "name": "nav/active-text",
+      "type": "COLOR"
+    },
+    "VariableID:2:48": {
+      "name": "type/line/label",
+      "type": "FLOAT"
+    },
+    "VariableID:2:43": {
+      "name": "type/size/label",
+      "type": "FLOAT"
+    },
+    "VariableID:2:51": {
+      "name": "type/line/title",
+      "type": "FLOAT"
+    },
+    "VariableID:4:2929": {
+      "name": "type/family/display",
+      "type": "STRING"
+    },
+    "VariableID:2:46": {
+      "name": "type/size/title",
+      "type": "FLOAT"
+    },
+    "VariableID:2:23": {
+      "name": "space/1",
+      "type": "FLOAT"
+    },
+    "VariableID:2:61": {
+      "name": "text/secondary",
+      "type": "COLOR"
+    },
+    "VariableID:2:33": {
+      "name": "radius/lg",
+      "type": "FLOAT"
+    },
+    "VariableID:3:1132": {
+      "name": "type/line/section",
+      "type": "FLOAT"
+    },
+    "VariableID:3:1131": {
+      "name": "type/size/section",
+      "type": "FLOAT"
+    }
+  },
+  "globalVars": {
+    "styles": {
+      "fill_1iet7oa": [
+        {
+          "type": "SOLID",
+          "color": "#F7F8FA"
+        }
+      ],
+      "fill_nll9eq": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF"
+        }
+      ],
+      "fill_16zfsl5": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "visible": false
+        }
+      ],
+      "fill_1r7ub26": [
+        {
+          "type": "IMAGE",
+          "scaleMode": "FILL"
+        }
+      ],
+      "fill_12gcwut": [
+        {
+          "type": "SOLID",
+          "color": "#11151B"
+        }
+      ],
+      "text_14v3kzu": {
+        "fontFamily": "Manrope",
+        "fontStyle": "SemiBold",
+        "fontSize": 16,
+        "fontVariationSettings": {
+          "wght": 600
+        },
+        "lineHeight": {
+          "value": 24,
+          "unit": "PIXELS"
+        }
+      },
+      "fill_9z1qtk": [
+        {
+          "type": "SOLID",
+          "color": "#EFF5FF"
+        }
+      ],
+      "stroke_1b6dcz1": [
+        {
+          "type": "SOLID",
+          "color": "#546071"
+        }
+      ],
+      "fill_1k16ve3": [
+        {
+          "type": "SOLID",
+          "color": "#124DB8"
+        }
+      ],
+      "text_f1n477": {
+        "fontFamily": "Manrope",
+        "fontStyle": "Medium",
+        "fontSize": 14,
+        "fontVariationSettings": {
+          "wght": 500
+        },
+        "lineHeight": {
+          "value": 20,
+          "unit": "PIXELS"
+        }
+      },
+      "text_1ozj29v": {
+        "fontFamily": "Barlow Condensed",
+        "fontStyle": "SemiBold",
+        "fontSize": 32,
+        "lineHeight": {
+          "value": 40,
+          "unit": "PIXELS"
+        }
+      },
+      "text_1wfchkh": {
+        "fontFamily": "Barlow Condensed",
+        "fontStyle": "SemiBold",
+        "fontSize": 28,
+        "lineHeight": {
+          "value": 32,
+          "unit": "PIXELS"
+        }
+      }
+    }
+  },
+  "metrics": {
+    "nodeCount": 83,
+    "maxDepth": 7,
+    "styleCount": 12,
+    "tokenCount": 28,
+    "inlineSizeKb": 52.88,
+    "dedupedSizeKb": 42.97
+  }
+}

@@ -1,0 +1,2945 @@
+{
+  "artifact": "Configurações · Light",
+  "date": "2026-10-10",
+  "pages": {
+    "screens": "112:18996",
+    "components": "112:18997",
+    "states": "112:18998",
+    "prototype": "112:18999"
+  },
+  "scenes": [
+    {
+      "root": "112:19344",
+      "body": "112:19366",
+      "content": "112:19359",
+      "layout": "112:19366",
+      "rail": null,
+      "back": "112:19361",
+      "edit": "112:19460",
+      "w": 320,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:19367",
+      "themes": {
+        "Claro": "112:19379",
+        "Escuro": "112:19390",
+        "Aparelho": "112:19399"
+      },
+      "push": "112:19422",
+      "competition": "112:19434",
+      "news": "112:19448",
+      "share": "112:19468",
+      "help": "112:19480",
+      "logout": "112:19492",
+      "delete": "112:19500"
+    },
+    {
+      "root": "112:19508",
+      "body": "112:19530",
+      "content": "112:19523",
+      "layout": "112:19530",
+      "rail": null,
+      "back": "112:19525",
+      "edit": null,
+      "w": 320,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:19549",
+      "save": "112:19569",
+      "cancel": "112:19571",
+      "share": "112:19574",
+      "logout": "112:19586",
+      "delete": "112:19595",
+      "password": "112:21210"
+    },
+    {
+      "root": "112:19604",
+      "body": "112:19626",
+      "content": "112:19619",
+      "layout": "112:19626",
+      "rail": null,
+      "back": "112:19621",
+      "edit": "112:19720",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:19627",
+      "themes": {
+        "Claro": "112:19639",
+        "Escuro": "112:19650",
+        "Aparelho": "112:19659"
+      },
+      "push": "112:19682",
+      "competition": "112:19694",
+      "news": "112:19708",
+      "share": "112:19728",
+      "help": "112:19740",
+      "logout": "112:19752",
+      "delete": "112:19760"
+    },
+    {
+      "root": "112:19768",
+      "body": "112:19790",
+      "content": "112:19783",
+      "layout": "112:19790",
+      "rail": null,
+      "back": "112:19785",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:19809",
+      "save": "112:19829",
+      "cancel": "112:19831",
+      "share": "112:19834",
+      "logout": "112:19846",
+      "delete": "112:19855",
+      "password": "112:21219"
+    },
+    {
+      "root": "112:19864",
+      "body": "112:19886",
+      "content": "112:19879",
+      "layout": "112:19886",
+      "rail": null,
+      "back": "112:19881",
+      "edit": "112:19980",
+      "w": 768,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:19887",
+      "themes": {
+        "Claro": "112:19899",
+        "Escuro": "112:19910",
+        "Aparelho": "112:19919"
+      },
+      "push": "112:19942",
+      "competition": "112:19954",
+      "news": "112:19968",
+      "share": "112:19988",
+      "help": "112:20000",
+      "logout": "112:20012",
+      "delete": "112:20020"
+    },
+    {
+      "root": "112:20028",
+      "body": "112:20050",
+      "content": "112:20043",
+      "layout": "112:20050",
+      "rail": null,
+      "back": "112:20045",
+      "edit": null,
+      "w": 768,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:20069",
+      "save": "112:20089",
+      "cancel": "112:20091",
+      "share": "112:20094",
+      "logout": "112:20106",
+      "delete": "112:20115",
+      "password": "112:21228"
+    },
+    {
+      "root": "112:20124",
+      "body": "112:20201",
+      "content": "112:20157",
+      "layout": "112:20164",
+      "rail": "112:20165",
+      "back": "112:20159",
+      "edit": "112:20289",
+      "w": 1024,
+      "kind": "Configurações",
+      "guest": false,
+      "themes": {
+        "Claro": "112:20208",
+        "Escuro": "112:20219",
+        "Aparelho": "112:20228"
+      },
+      "push": "112:20251",
+      "competition": "112:20263",
+      "news": "112:20277",
+      "share": "112:20297",
+      "help": "112:20309",
+      "logout": "112:20321",
+      "delete": "112:20329"
+    },
+    {
+      "root": "112:20337",
+      "body": "112:20414",
+      "content": "112:20370",
+      "layout": "112:20377",
+      "rail": "112:20378",
+      "back": "112:20372",
+      "edit": "112:20385",
+      "w": 1024,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:20427",
+      "save": "112:20447",
+      "cancel": "112:20449",
+      "share": "112:20452",
+      "logout": "112:20464",
+      "delete": "112:20473",
+      "password": "112:21237"
+    },
+    {
+      "root": "112:20482",
+      "body": "112:20562",
+      "content": "112:20518",
+      "layout": "112:20525",
+      "rail": "112:20526",
+      "back": "112:20520",
+      "edit": "112:20650",
+      "w": 1440,
+      "kind": "Configurações",
+      "guest": false,
+      "themes": {
+        "Claro": "112:20569",
+        "Escuro": "112:20580",
+        "Aparelho": "112:20589"
+      },
+      "push": "112:20612",
+      "competition": "112:20624",
+      "news": "112:20638",
+      "share": "112:20658",
+      "help": "112:20670",
+      "logout": "112:20682",
+      "delete": "112:20690"
+    },
+    {
+      "root": "112:20698",
+      "body": "112:20778",
+      "content": "112:20734",
+      "layout": "112:20741",
+      "rail": "112:20742",
+      "back": "112:20736",
+      "edit": "112:20749",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:20791",
+      "save": "112:20811",
+      "cancel": "112:20813",
+      "share": "112:20816",
+      "logout": "112:20828",
+      "delete": "112:20837",
+      "password": "112:21246"
+    },
+    {
+      "root": "112:20846",
+      "body": "112:20926",
+      "content": "112:20882",
+      "layout": "112:20889",
+      "rail": "112:20890",
+      "back": "112:20884",
+      "edit": "112:21014",
+      "w": 2560,
+      "kind": "Configurações",
+      "guest": false,
+      "themes": {
+        "Claro": "112:20933",
+        "Escuro": "112:20944",
+        "Aparelho": "112:20953"
+      },
+      "push": "112:20976",
+      "competition": "112:20988",
+      "news": "112:21002",
+      "share": "112:21022",
+      "help": "112:21034",
+      "logout": "112:21046",
+      "delete": "112:21054"
+    },
+    {
+      "root": "112:21062",
+      "body": "112:21142",
+      "content": "112:21098",
+      "layout": "112:21105",
+      "rail": "112:21106",
+      "back": "112:21100",
+      "edit": "112:21113",
+      "w": 2560,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:21155",
+      "save": "112:21175",
+      "cancel": "112:21177",
+      "share": "112:21180",
+      "logout": "112:21192",
+      "delete": "112:21201",
+      "password": "112:21255"
+    }
+  ],
+  "states": [
+    {
+      "root": "112:21265",
+      "body": "112:21281",
+      "content": "112:21275",
+      "layout": "112:21281",
+      "rail": null,
+      "back": "112:21277",
+      "edit": "112:21328",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:21282",
+      "themes": {
+        "Claro": "112:21292",
+        "Escuro": "112:21293",
+        "Aparelho": "112:21294"
+      },
+      "push": "112:21306",
+      "competition": "112:21314",
+      "news": "112:21322",
+      "share": "112:21334",
+      "help": "112:21340",
+      "logout": "112:21347",
+      "delete": "112:21353",
+      "name": "Preferências / On"
+    },
+    {
+      "root": "112:21433",
+      "body": "112:21449",
+      "content": "112:21443",
+      "layout": "112:21449",
+      "rail": null,
+      "back": "112:21445",
+      "edit": "112:21496",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:21450",
+      "themes": {
+        "Claro": "112:21460",
+        "Escuro": "112:21461",
+        "Aparelho": "112:21462"
+      },
+      "push": "112:21474",
+      "competition": "112:21482",
+      "news": "112:21490",
+      "share": "112:21502",
+      "help": "112:21508",
+      "logout": "112:21515",
+      "delete": "112:21521",
+      "name": "Preferências / Busy"
+    },
+    {
+      "root": "112:21601",
+      "body": "112:21617",
+      "content": "112:21611",
+      "layout": "112:21617",
+      "rail": null,
+      "back": "112:21613",
+      "edit": "112:21664",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:21618",
+      "themes": {
+        "Claro": "112:21628",
+        "Escuro": "112:21629",
+        "Aparelho": "112:21630"
+      },
+      "push": "112:21642",
+      "competition": "112:21650",
+      "news": "112:21658",
+      "share": "112:21670",
+      "help": "112:21676",
+      "logout": "112:21683",
+      "delete": "112:21689",
+      "name": "Preferências / Blocked",
+      "recover": "112:21773"
+    },
+    {
+      "root": "112:21775",
+      "body": "112:21791",
+      "content": "112:21785",
+      "layout": "112:21791",
+      "rail": null,
+      "back": "112:21787",
+      "edit": "112:21838",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:21792",
+      "themes": {
+        "Claro": "112:21802",
+        "Escuro": "112:21803",
+        "Aparelho": "112:21804"
+      },
+      "push": "112:21816",
+      "competition": "112:21824",
+      "news": "112:21832",
+      "share": "112:21844",
+      "help": "112:21850",
+      "logout": "112:21857",
+      "delete": "112:21863",
+      "name": "Preferências / Unsupported"
+    },
+    {
+      "root": "112:21947",
+      "body": "112:21963",
+      "content": "112:21957",
+      "layout": "112:21963",
+      "rail": null,
+      "back": "112:21959",
+      "edit": "112:22010",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:21964",
+      "themes": {
+        "Claro": "112:21974",
+        "Escuro": "112:21975",
+        "Aparelho": "112:21976"
+      },
+      "push": "112:21988",
+      "competition": "112:21996",
+      "news": "112:22004",
+      "share": "112:22016",
+      "help": "112:22022",
+      "logout": "112:22029",
+      "delete": "112:22035",
+      "name": "Preferências / Error",
+      "recover": "112:22117"
+    },
+    {
+      "root": "112:22119",
+      "body": "112:22135",
+      "content": "112:22129",
+      "layout": "112:22135",
+      "rail": null,
+      "back": "112:22131",
+      "edit": "112:22182",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:22136",
+      "themes": {
+        "Claro": "112:22146",
+        "Escuro": "112:22147",
+        "Aparelho": "112:22148"
+      },
+      "push": "112:22160",
+      "competition": "112:22168",
+      "news": "112:22176",
+      "share": "112:22188",
+      "help": "112:22194",
+      "logout": "112:22201",
+      "delete": "112:22207",
+      "name": "Preferências / Empty"
+    },
+    {
+      "root": "112:22289",
+      "body": "112:22305",
+      "content": "112:22299",
+      "layout": "112:22305",
+      "rail": null,
+      "back": "112:22301",
+      "edit": "112:22352",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:22306",
+      "themes": {
+        "Claro": "112:22316",
+        "Escuro": "112:22317",
+        "Aparelho": "112:22318"
+      },
+      "push": "112:22330",
+      "competition": "112:22338",
+      "news": "112:22346",
+      "share": "112:22358",
+      "help": "112:22364",
+      "logout": "112:22371",
+      "delete": "112:22377",
+      "name": "Preferências / Auto"
+    },
+    {
+      "root": "112:22471",
+      "body": "112:22487",
+      "content": "112:22481",
+      "layout": "112:22487",
+      "rail": null,
+      "back": "112:22483",
+      "edit": "112:22534",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:22488",
+      "themes": {
+        "Claro": "112:22498",
+        "Escuro": "112:22499",
+        "Aparelho": "112:22500"
+      },
+      "push": "112:22512",
+      "competition": "112:22520",
+      "news": "112:22528",
+      "share": "112:22540",
+      "help": "112:22546",
+      "logout": "112:22553",
+      "delete": "112:22559",
+      "name": "Preferências / TopicsOff"
+    },
+    {
+      "root": "112:22639",
+      "body": "112:22655",
+      "content": "112:22649",
+      "layout": "112:22655",
+      "rail": null,
+      "back": "112:22651",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:22672",
+      "save": "112:22680",
+      "cancel": "112:22681",
+      "share": "112:22684",
+      "logout": "112:22696",
+      "delete": "112:22703",
+      "password": "112:22690",
+      "name": "Perfil / Dirty"
+    },
+    {
+      "root": "112:22745",
+      "body": "112:22761",
+      "content": "112:22755",
+      "layout": "112:22761",
+      "rail": null,
+      "back": "112:22757",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:22778",
+      "save": "112:22786",
+      "cancel": "112:22787",
+      "share": "112:22790",
+      "logout": "112:22802",
+      "delete": "112:22809",
+      "password": "112:22796",
+      "name": "Perfil / Invalid"
+    },
+    {
+      "root": "112:22856",
+      "body": "112:22872",
+      "content": "112:22866",
+      "layout": "112:22872",
+      "rail": null,
+      "back": "112:22868",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:22889",
+      "save": "112:22897",
+      "cancel": "112:22898",
+      "share": "112:22901",
+      "logout": "112:22913",
+      "delete": "112:22920",
+      "password": "112:22907",
+      "name": "Perfil / Saving"
+    },
+    {
+      "root": "112:22962",
+      "body": "112:22978",
+      "content": "112:22972",
+      "layout": "112:22978",
+      "rail": null,
+      "back": "112:22974",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:22995",
+      "save": "112:23003",
+      "cancel": "112:23004",
+      "share": "112:23007",
+      "logout": "112:23019",
+      "delete": "112:23026",
+      "password": "112:23013",
+      "name": "Perfil / Error",
+      "retry": "112:23074"
+    },
+    {
+      "root": "112:23076",
+      "body": "112:23092",
+      "content": "112:23086",
+      "layout": "112:23092",
+      "rail": null,
+      "back": "112:23088",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23109",
+      "save": "112:23117",
+      "cancel": "112:23118",
+      "share": "112:23121",
+      "logout": "112:23133",
+      "delete": "112:23140",
+      "password": "112:23127",
+      "name": "Perfil / Saved"
+    },
+    {
+      "root": "112:23191",
+      "body": "112:23207",
+      "content": "112:23201",
+      "layout": "112:23207",
+      "rail": null,
+      "back": "112:23203",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23224",
+      "save": "112:23232",
+      "cancel": "112:23233",
+      "share": "112:23236",
+      "logout": "112:23248",
+      "delete": "112:23255",
+      "password": "112:23242",
+      "name": "Perfil / Shared"
+    },
+    {
+      "root": "112:23306",
+      "body": "112:23322",
+      "content": "112:23316",
+      "layout": "112:23322",
+      "rail": null,
+      "back": "112:23318",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23339",
+      "save": "112:23347",
+      "cancel": "112:23348",
+      "share": "112:23351",
+      "logout": "112:23363",
+      "delete": "112:23370",
+      "password": "112:23357",
+      "name": "Perfil / ShareError",
+      "retry": "112:23418"
+    },
+    {
+      "root": "112:23420",
+      "body": "112:23436",
+      "content": "112:23430",
+      "layout": "112:23436",
+      "rail": null,
+      "back": "112:23432",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23453",
+      "save": "112:23461",
+      "cancel": "112:23462",
+      "share": "112:23465",
+      "logout": "112:23477",
+      "delete": "112:23484",
+      "password": "112:23471",
+      "name": "Perfil / Focus"
+    },
+    {
+      "root": "112:23526",
+      "body": "112:23542",
+      "content": "112:23536",
+      "layout": "112:23542",
+      "rail": null,
+      "back": "112:23538",
+      "edit": null,
+      "w": 320,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23559",
+      "save": "112:23567",
+      "cancel": "112:23568",
+      "share": "112:23571",
+      "logout": "112:23583",
+      "delete": "112:23590",
+      "password": "112:23577",
+      "name": "DeleteConfirm / 320",
+      "primary": "112:23654",
+      "cancelModal": "112:23658",
+      "dialog": "112:23632",
+      "type": "DeleteConfirm"
+    },
+    {
+      "root": "112:23660",
+      "body": "112:23676",
+      "content": "112:23670",
+      "layout": "112:23676",
+      "rail": null,
+      "back": "112:23672",
+      "edit": null,
+      "w": 320,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23693",
+      "save": "112:23701",
+      "cancel": "112:23702",
+      "share": "112:23705",
+      "logout": "112:23717",
+      "delete": "112:23724",
+      "password": "112:23711",
+      "name": "DeleteBusy / 320",
+      "primary": "112:23788",
+      "cancelModal": "112:23792",
+      "dialog": "112:23766",
+      "type": "DeleteBusy"
+    },
+    {
+      "root": "112:23794",
+      "body": "112:23810",
+      "content": "112:23804",
+      "layout": "112:23810",
+      "rail": null,
+      "back": "112:23806",
+      "edit": null,
+      "w": 320,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23827",
+      "save": "112:23835",
+      "cancel": "112:23836",
+      "share": "112:23839",
+      "logout": "112:23851",
+      "delete": "112:23858",
+      "password": "112:23845",
+      "name": "DeleteError / 320",
+      "primary": "112:23928",
+      "cancelModal": "112:23932",
+      "dialog": "112:23900",
+      "type": "DeleteError"
+    },
+    {
+      "root": "112:23934",
+      "body": "112:23950",
+      "content": "112:23944",
+      "layout": "112:23950",
+      "rail": null,
+      "back": "112:23946",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:23967",
+      "save": "112:23975",
+      "cancel": "112:23976",
+      "share": "112:23979",
+      "logout": "112:23991",
+      "delete": "112:23998",
+      "password": "112:23985",
+      "name": "DeleteConfirm / 390",
+      "primary": "112:24062",
+      "cancelModal": "112:24066",
+      "dialog": "112:24040",
+      "type": "DeleteConfirm"
+    },
+    {
+      "root": "112:24068",
+      "body": "112:24084",
+      "content": "112:24078",
+      "layout": "112:24084",
+      "rail": null,
+      "back": "112:24080",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24101",
+      "save": "112:24109",
+      "cancel": "112:24110",
+      "share": "112:24113",
+      "logout": "112:24125",
+      "delete": "112:24132",
+      "password": "112:24119",
+      "name": "DeleteBusy / 390",
+      "primary": "112:24196",
+      "cancelModal": "112:24200",
+      "dialog": "112:24174",
+      "type": "DeleteBusy"
+    },
+    {
+      "root": "112:24202",
+      "body": "112:24218",
+      "content": "112:24212",
+      "layout": "112:24218",
+      "rail": null,
+      "back": "112:24214",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24235",
+      "save": "112:24243",
+      "cancel": "112:24244",
+      "share": "112:24247",
+      "logout": "112:24259",
+      "delete": "112:24266",
+      "password": "112:24253",
+      "name": "DeleteError / 390",
+      "primary": "112:24336",
+      "cancelModal": "112:24340",
+      "dialog": "112:24308",
+      "type": "DeleteError"
+    },
+    {
+      "root": "112:24342",
+      "body": "112:24377",
+      "content": "112:24345",
+      "layout": "112:24351",
+      "rail": "112:24352",
+      "back": "112:24347",
+      "edit": "112:24359",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24388",
+      "save": "112:24396",
+      "cancel": "112:24397",
+      "share": "112:24400",
+      "logout": "112:24412",
+      "delete": "112:24419",
+      "password": "112:24406",
+      "name": "DeleteConfirm / 1440",
+      "primary": "112:24522",
+      "cancelModal": "112:24526",
+      "dialog": "112:24500",
+      "type": "DeleteConfirm"
+    },
+    {
+      "root": "112:24528",
+      "body": "112:24563",
+      "content": "112:24531",
+      "layout": "112:24537",
+      "rail": "112:24538",
+      "back": "112:24533",
+      "edit": "112:24545",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24574",
+      "save": "112:24582",
+      "cancel": "112:24583",
+      "share": "112:24586",
+      "logout": "112:24598",
+      "delete": "112:24605",
+      "password": "112:24592",
+      "name": "DeleteBusy / 1440",
+      "primary": "112:24708",
+      "cancelModal": "112:24712",
+      "dialog": "112:24686",
+      "type": "DeleteBusy"
+    },
+    {
+      "root": "112:24714",
+      "body": "112:24749",
+      "content": "112:24717",
+      "layout": "112:24723",
+      "rail": "112:24724",
+      "back": "112:24719",
+      "edit": "112:24731",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24760",
+      "save": "112:24768",
+      "cancel": "112:24769",
+      "share": "112:24772",
+      "logout": "112:24784",
+      "delete": "112:24791",
+      "password": "112:24778",
+      "name": "DeleteError / 1440",
+      "primary": "112:24900",
+      "cancelModal": "112:24904",
+      "dialog": "112:24872",
+      "type": "DeleteError"
+    },
+    {
+      "root": "112:24906",
+      "body": "112:24922",
+      "content": "112:24916",
+      "layout": "112:24922",
+      "rail": null,
+      "back": "112:24918",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:24939",
+      "save": "112:24947",
+      "cancel": "112:24948",
+      "share": "112:24951",
+      "logout": "112:24963",
+      "delete": "112:24970",
+      "password": "112:24957",
+      "name": "Unsaved",
+      "primary": "112:25018",
+      "cancelModal": "112:25020",
+      "dialog": "112:25012",
+      "type": "Unsaved"
+    },
+    {
+      "root": "112:25022",
+      "body": "112:25038",
+      "content": "112:25032",
+      "layout": "112:25038",
+      "rail": null,
+      "back": "112:25034",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25055",
+      "save": "112:25063",
+      "cancel": "112:25064",
+      "share": "112:25067",
+      "logout": "112:25079",
+      "delete": "112:25086",
+      "password": "112:25073",
+      "name": "Logout",
+      "primary": "112:25134",
+      "cancelModal": "112:25136",
+      "dialog": "112:25128",
+      "type": "Logout"
+    },
+    {
+      "root": "112:25138",
+      "body": "112:28812",
+      "content": "112:28806",
+      "layout": "112:28812",
+      "rail": null,
+      "back": "112:28808",
+      "edit": "112:28864",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28813",
+      "themes": {
+        "Claro": "112:28823",
+        "Escuro": "112:28824",
+        "Aparelho": "112:28825"
+      },
+      "push": "112:28837",
+      "competition": "112:28845",
+      "news": "112:28853",
+      "share": "112:28870",
+      "help": "112:28876",
+      "logout": "112:28883",
+      "delete": "112:28889",
+      "name": "PushHelp",
+      "recover": "112:28858",
+      "type": "PushHelp",
+      "primary": "112:25257",
+      "dialog": "112:25244"
+    },
+    {
+      "root": "112:25259",
+      "body": "112:25281",
+      "content": "112:25274",
+      "layout": "112:25281",
+      "rail": null,
+      "back": "112:25276",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:25282",
+      "themes": {
+        "Claro": "112:25294",
+        "Escuro": "112:25305",
+        "Aparelho": "112:25314"
+      },
+      "push": "112:25337",
+      "competition": "112:25349",
+      "news": "112:25363",
+      "login": "112:25375",
+      "help": "112:25385",
+      "name": "Conta desconectada"
+    },
+    {
+      "root": "112:25396",
+      "body": "112:25412",
+      "content": "112:25406",
+      "layout": "112:25412",
+      "rail": null,
+      "back": "112:25408",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:25413",
+      "themes": {
+        "Claro": "112:25423",
+        "Escuro": "112:25424",
+        "Aparelho": "112:25425"
+      },
+      "push": "112:25437",
+      "competition": "112:25445",
+      "news": "112:25453",
+      "login": "112:25459",
+      "help": "112:25467",
+      "name": "Conta excluída"
+    }
+  ],
+  "prototype": [
+    {
+      "root": "112:25542",
+      "body": "112:25558",
+      "content": "112:25552",
+      "layout": "112:25558",
+      "rail": null,
+      "back": "112:25554",
+      "edit": "112:25605",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:25559",
+      "themes": {
+        "Claro": "112:25569",
+        "Escuro": "112:25570",
+        "Aparelho": "112:25571"
+      },
+      "push": "112:25583",
+      "competition": "112:25591",
+      "news": "112:25599",
+      "share": "112:25611",
+      "help": "112:25617",
+      "logout": "112:25624",
+      "delete": "112:25630",
+      "name": "Protótipo / home"
+    },
+    {
+      "root": "112:25706",
+      "body": "112:25722",
+      "content": "112:25716",
+      "layout": "112:25722",
+      "rail": null,
+      "back": "112:25718",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25739",
+      "save": "112:25747",
+      "cancel": "112:25748",
+      "share": "112:25751",
+      "logout": "112:25763",
+      "delete": "112:25770",
+      "password": "112:25757",
+      "name": "Protótipo / edit"
+    },
+    {
+      "root": "112:25811",
+      "body": "112:25827",
+      "content": "112:25821",
+      "layout": "112:25827",
+      "rail": null,
+      "back": "112:25823",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25844",
+      "save": "112:25852",
+      "cancel": "112:25853",
+      "share": "112:25856",
+      "logout": "112:25868",
+      "delete": "112:25875",
+      "password": "112:25862",
+      "name": "Protótipo / saving"
+    },
+    {
+      "root": "112:25916",
+      "body": "112:25932",
+      "content": "112:25926",
+      "layout": "112:25932",
+      "rail": null,
+      "back": "112:25928",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25949",
+      "save": "112:25957",
+      "cancel": "112:25958",
+      "share": "112:25961",
+      "logout": "112:25973",
+      "delete": "112:25980",
+      "password": "112:25967",
+      "name": "Protótipo / saved"
+    },
+    {
+      "root": "112:26030",
+      "body": "112:26046",
+      "content": "112:26040",
+      "layout": "112:26046",
+      "rail": null,
+      "back": "112:26042",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26063",
+      "save": "112:26071",
+      "cancel": "112:26072",
+      "share": "112:26075",
+      "logout": "112:26087",
+      "delete": "112:26094",
+      "password": "112:26081",
+      "name": "Protótipo / unsaved",
+      "primary": "112:26107",
+      "cancelModal": "112:26108",
+      "dialog": "112:26102",
+      "type": "Unsaved"
+    },
+    {
+      "root": "112:26146",
+      "body": "112:26162",
+      "content": "112:26156",
+      "layout": "112:26162",
+      "rail": null,
+      "back": "112:26158",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26179",
+      "save": "112:26187",
+      "cancel": "112:26188",
+      "share": "112:26191",
+      "logout": "112:26203",
+      "delete": "112:26210",
+      "password": "112:26197",
+      "name": "Protótipo / deletion",
+      "primary": "112:26235",
+      "cancelModal": "112:26238",
+      "dialog": "112:26218",
+      "type": "DeleteConfirm"
+    },
+    {
+      "root": "112:26280",
+      "body": "112:26296",
+      "content": "112:26290",
+      "layout": "112:26296",
+      "rail": null,
+      "back": "112:26292",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26313",
+      "save": "112:26321",
+      "cancel": "112:26322",
+      "share": "112:26325",
+      "logout": "112:26337",
+      "delete": "112:26344",
+      "password": "112:26331",
+      "name": "Protótipo / deleting",
+      "primary": "112:26369",
+      "cancelModal": "112:26372",
+      "dialog": "112:26352",
+      "type": "DeleteBusy"
+    },
+    {
+      "root": "112:26414",
+      "body": "112:26430",
+      "content": "112:26424",
+      "layout": "112:26430",
+      "rail": null,
+      "back": "112:26426",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:26431",
+      "themes": {
+        "Claro": "112:26441",
+        "Escuro": "112:26442",
+        "Aparelho": "112:26443"
+      },
+      "push": "112:26455",
+      "competition": "112:26463",
+      "news": "112:26471",
+      "login": "112:26477",
+      "help": "112:26485",
+      "name": "Protótipo / deleted"
+    },
+    {
+      "root": "112:26560",
+      "body": "112:26576",
+      "content": "112:26570",
+      "layout": "112:26576",
+      "rail": null,
+      "back": "112:26572",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26593",
+      "save": "112:26601",
+      "cancel": "112:26602",
+      "share": "112:26605",
+      "logout": "112:26617",
+      "delete": "112:26624",
+      "password": "112:26611",
+      "name": "Protótipo / logout",
+      "primary": "112:26637",
+      "cancelModal": "112:26638",
+      "dialog": "112:26632",
+      "type": "Logout"
+    },
+    {
+      "root": "112:26676",
+      "body": "112:26692",
+      "content": "112:26686",
+      "layout": "112:26692",
+      "rail": null,
+      "back": "112:26688",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:26693",
+      "themes": {
+        "Claro": "112:26703",
+        "Escuro": "112:26704",
+        "Aparelho": "112:26705"
+      },
+      "push": "112:26717",
+      "competition": "112:26725",
+      "news": "112:26733",
+      "login": "112:26739",
+      "help": "112:26747",
+      "name": "Protótipo / guest"
+    },
+    {
+      "root": "112:26813",
+      "body": "112:26829",
+      "content": "112:26823",
+      "layout": "112:26829",
+      "rail": null,
+      "back": "112:26825",
+      "edit": "112:26876",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:26830",
+      "themes": {
+        "Claro": "112:26840",
+        "Escuro": "112:26841",
+        "Aparelho": "112:26842"
+      },
+      "push": "112:26854",
+      "competition": "112:26862",
+      "news": "112:26870",
+      "share": "112:26882",
+      "help": "112:26888",
+      "logout": "112:26895",
+      "delete": "112:26901",
+      "name": "Protótipo / pushOn"
+    },
+    {
+      "root": "112:26979",
+      "body": "112:26995",
+      "content": "112:26989",
+      "layout": "112:26995",
+      "rail": null,
+      "back": "112:26991",
+      "edit": "112:27047",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:26996",
+      "themes": {
+        "Claro": "112:27006",
+        "Escuro": "112:27007",
+        "Aparelho": "112:27008"
+      },
+      "push": "112:27020",
+      "competition": "112:27028",
+      "news": "112:27036",
+      "share": "112:27053",
+      "help": "112:27059",
+      "logout": "112:27066",
+      "delete": "112:27072",
+      "name": "Protótipo / blocked",
+      "recover": "112:27041"
+    },
+    {
+      "root": "112:27151",
+      "body": "112:27167",
+      "content": "112:27161",
+      "layout": "112:27167",
+      "rail": null,
+      "back": "112:27163",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:27184",
+      "save": "112:27192",
+      "cancel": "112:27193",
+      "share": "112:27196",
+      "logout": "112:27208",
+      "delete": "112:27215",
+      "password": "112:27202",
+      "name": "Protótipo / pushHelp",
+      "primary": "112:27233",
+      "dialog": "112:27223",
+      "type": "PushHelp"
+    },
+    {
+      "root": "112:27272",
+      "body": "112:27307",
+      "content": "112:27275",
+      "layout": "112:27281",
+      "rail": "112:27282",
+      "back": "112:27277",
+      "edit": "112:27348",
+      "w": 1440,
+      "kind": "Configurações",
+      "guest": false,
+      "themes": {
+        "Claro": "112:27312",
+        "Escuro": "112:27313",
+        "Aparelho": "112:27314"
+      },
+      "push": "112:27326",
+      "competition": "112:27334",
+      "news": "112:27342",
+      "share": "112:27354",
+      "help": "112:27360",
+      "logout": "112:27367",
+      "delete": "112:27373",
+      "name": "Protótipo / desktop"
+    },
+    {
+      "root": "112:27488",
+      "body": "112:27523",
+      "content": "112:27491",
+      "layout": "112:27497",
+      "rail": "112:27498",
+      "back": "112:27493",
+      "edit": "112:27505",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:27534",
+      "save": "112:27542",
+      "cancel": "112:27543",
+      "share": "112:27546",
+      "logout": "112:27558",
+      "delete": "112:27565",
+      "password": "112:27552",
+      "name": "Protótipo / desktopEdit"
+    },
+    {
+      "root": "112:27645",
+      "body": "112:27680",
+      "content": "112:27648",
+      "layout": "112:27654",
+      "rail": "112:27655",
+      "back": "112:27650",
+      "edit": "112:27662",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:27691",
+      "save": "112:27699",
+      "cancel": "112:27700",
+      "share": "112:27703",
+      "logout": "112:27715",
+      "delete": "112:27722",
+      "password": "112:27709",
+      "name": "Protótipo / desktopDelete",
+      "primary": "112:27747",
+      "cancelModal": "112:27750",
+      "dialog": "112:27730",
+      "type": "DeleteConfirm"
+    },
+    {
+      "root": "112:27871",
+      "w": 390,
+      "kind": "Redefinir senha",
+      "action": "112:27885",
+      "secondary": "112:27886",
+      "name": "Recuperação existente / Redefinir senha"
+    },
+    {
+      "root": "112:27973",
+      "w": 390,
+      "kind": "Código",
+      "action": "112:27991",
+      "secondary": "112:27995",
+      "name": "Recuperação existente / Código"
+    },
+    {
+      "root": "112:28085",
+      "w": 390,
+      "kind": "Nova senha",
+      "action": "112:28106",
+      "secondary": "112:28107",
+      "name": "Recuperação existente / Nova senha"
+    },
+    {
+      "root": "112:28177",
+      "body": "112:28193",
+      "content": "112:28187",
+      "layout": "112:28193",
+      "rail": null,
+      "back": "112:28189",
+      "edit": "112:28240",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28194",
+      "themes": {
+        "Claro": "112:28204",
+        "Escuro": "112:28205",
+        "Aparelho": "112:28206"
+      },
+      "push": "112:28218",
+      "competition": "112:28226",
+      "news": "112:28234",
+      "share": "112:28246",
+      "help": "112:28252",
+      "logout": "112:28259",
+      "delete": "112:28265",
+      "name": "Protótipo / compOff"
+    },
+    {
+      "root": "112:28343",
+      "body": "112:28359",
+      "content": "112:28353",
+      "layout": "112:28359",
+      "rail": null,
+      "back": "112:28355",
+      "edit": "112:28406",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28360",
+      "themes": {
+        "Claro": "112:28370",
+        "Escuro": "112:28371",
+        "Aparelho": "112:28372"
+      },
+      "push": "112:28384",
+      "competition": "112:28392",
+      "news": "112:28400",
+      "share": "112:28412",
+      "help": "112:28418",
+      "logout": "112:28425",
+      "delete": "112:28431",
+      "name": "Protótipo / newsOff"
+    },
+    {
+      "root": "112:28539",
+      "w": 390,
+      "kind": "Login",
+      "name": "Retorno ao login existente"
+    }
+  ],
+  "fixtures": {
+    "home": {
+      "root": "112:25542",
+      "body": "112:25558",
+      "content": "112:25552",
+      "layout": "112:25558",
+      "rail": null,
+      "back": "112:25554",
+      "edit": "112:25605",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:25559",
+      "themes": {
+        "Claro": "112:25569",
+        "Escuro": "112:25570",
+        "Aparelho": "112:25571"
+      },
+      "push": "112:25583",
+      "competition": "112:25591",
+      "news": "112:25599",
+      "share": "112:25611",
+      "help": "112:25617",
+      "logout": "112:25624",
+      "delete": "112:25630",
+      "name": "Protótipo / home"
+    },
+    "edit": {
+      "root": "112:25706",
+      "body": "112:25722",
+      "content": "112:25716",
+      "layout": "112:25722",
+      "rail": null,
+      "back": "112:25718",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25739",
+      "save": "112:25747",
+      "cancel": "112:25748",
+      "share": "112:25751",
+      "logout": "112:25763",
+      "delete": "112:25770",
+      "password": "112:25757",
+      "name": "Protótipo / edit"
+    },
+    "saving": {
+      "root": "112:25811",
+      "body": "112:25827",
+      "content": "112:25821",
+      "layout": "112:25827",
+      "rail": null,
+      "back": "112:25823",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25844",
+      "save": "112:25852",
+      "cancel": "112:25853",
+      "share": "112:25856",
+      "logout": "112:25868",
+      "delete": "112:25875",
+      "password": "112:25862",
+      "name": "Protótipo / saving"
+    },
+    "saved": {
+      "root": "112:25916",
+      "body": "112:25932",
+      "content": "112:25926",
+      "layout": "112:25932",
+      "rail": null,
+      "back": "112:25928",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:25949",
+      "save": "112:25957",
+      "cancel": "112:25958",
+      "share": "112:25961",
+      "logout": "112:25973",
+      "delete": "112:25980",
+      "password": "112:25967",
+      "name": "Protótipo / saved"
+    },
+    "unsaved": {
+      "root": "112:26030",
+      "body": "112:26046",
+      "content": "112:26040",
+      "layout": "112:26046",
+      "rail": null,
+      "back": "112:26042",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26063",
+      "save": "112:26071",
+      "cancel": "112:26072",
+      "share": "112:26075",
+      "logout": "112:26087",
+      "delete": "112:26094",
+      "password": "112:26081",
+      "name": "Protótipo / unsaved",
+      "primary": "112:26107",
+      "cancelModal": "112:26108",
+      "dialog": "112:26102",
+      "type": "Unsaved"
+    },
+    "deletion": {
+      "root": "112:26146",
+      "body": "112:26162",
+      "content": "112:26156",
+      "layout": "112:26162",
+      "rail": null,
+      "back": "112:26158",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26179",
+      "save": "112:26187",
+      "cancel": "112:26188",
+      "share": "112:26191",
+      "logout": "112:26203",
+      "delete": "112:26210",
+      "password": "112:26197",
+      "name": "Protótipo / deletion",
+      "primary": "112:26235",
+      "cancelModal": "112:26238",
+      "dialog": "112:26218",
+      "type": "DeleteConfirm"
+    },
+    "deleting": {
+      "root": "112:26280",
+      "body": "112:26296",
+      "content": "112:26290",
+      "layout": "112:26296",
+      "rail": null,
+      "back": "112:26292",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26313",
+      "save": "112:26321",
+      "cancel": "112:26322",
+      "share": "112:26325",
+      "logout": "112:26337",
+      "delete": "112:26344",
+      "password": "112:26331",
+      "name": "Protótipo / deleting",
+      "primary": "112:26369",
+      "cancelModal": "112:26372",
+      "dialog": "112:26352",
+      "type": "DeleteBusy"
+    },
+    "deleted": {
+      "root": "112:26414",
+      "body": "112:26430",
+      "content": "112:26424",
+      "layout": "112:26430",
+      "rail": null,
+      "back": "112:26426",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:26431",
+      "themes": {
+        "Claro": "112:26441",
+        "Escuro": "112:26442",
+        "Aparelho": "112:26443"
+      },
+      "push": "112:26455",
+      "competition": "112:26463",
+      "news": "112:26471",
+      "login": "112:26477",
+      "help": "112:26485",
+      "name": "Protótipo / deleted"
+    },
+    "logout": {
+      "root": "112:26560",
+      "body": "112:26576",
+      "content": "112:26570",
+      "layout": "112:26576",
+      "rail": null,
+      "back": "112:26572",
+      "edit": null,
+      "w": 390,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:26593",
+      "save": "112:26601",
+      "cancel": "112:26602",
+      "share": "112:26605",
+      "logout": "112:26617",
+      "delete": "112:26624",
+      "password": "112:26611",
+      "name": "Protótipo / logout",
+      "primary": "112:26637",
+      "cancelModal": "112:26638",
+      "dialog": "112:26632",
+      "type": "Logout"
+    },
+    "guest": {
+      "root": "112:26676",
+      "body": "112:26692",
+      "content": "112:26686",
+      "layout": "112:26692",
+      "rail": null,
+      "back": "112:26688",
+      "edit": null,
+      "w": 390,
+      "kind": "Configurações",
+      "guest": true,
+      "identity": "112:26693",
+      "themes": {
+        "Claro": "112:26703",
+        "Escuro": "112:26704",
+        "Aparelho": "112:26705"
+      },
+      "push": "112:26717",
+      "competition": "112:26725",
+      "news": "112:26733",
+      "login": "112:26739",
+      "help": "112:26747",
+      "name": "Protótipo / guest"
+    },
+    "pushOn": {
+      "root": "112:26813",
+      "body": "112:26829",
+      "content": "112:26823",
+      "layout": "112:26829",
+      "rail": null,
+      "back": "112:26825",
+      "edit": "112:26876",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:26830",
+      "themes": {
+        "Claro": "112:26840",
+        "Escuro": "112:26841",
+        "Aparelho": "112:26842"
+      },
+      "push": "112:26854",
+      "competition": "112:26862",
+      "news": "112:26870",
+      "share": "112:26882",
+      "help": "112:26888",
+      "logout": "112:26895",
+      "delete": "112:26901",
+      "name": "Protótipo / pushOn"
+    },
+    "blocked": {
+      "root": "112:26979",
+      "body": "112:26995",
+      "content": "112:26989",
+      "layout": "112:26995",
+      "rail": null,
+      "back": "112:26991",
+      "edit": "112:27047",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:26996",
+      "themes": {
+        "Claro": "112:27006",
+        "Escuro": "112:27007",
+        "Aparelho": "112:27008"
+      },
+      "push": "112:27020",
+      "competition": "112:27028",
+      "news": "112:27036",
+      "share": "112:27053",
+      "help": "112:27059",
+      "logout": "112:27066",
+      "delete": "112:27072",
+      "name": "Protótipo / blocked",
+      "recover": "112:27041"
+    },
+    "pushHelp": {
+      "root": "112:27151",
+      "body": "112:28985",
+      "content": "112:28979",
+      "layout": "112:28985",
+      "rail": null,
+      "back": "112:28981",
+      "edit": "112:29037",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28986",
+      "themes": {
+        "Claro": "112:28996",
+        "Escuro": "112:28997",
+        "Aparelho": "112:28998"
+      },
+      "push": "112:29010",
+      "competition": "112:29018",
+      "news": "112:29026",
+      "share": "112:29043",
+      "help": "112:29049",
+      "logout": "112:29056",
+      "delete": "112:29062",
+      "name": "Protótipo / pushHelp",
+      "recover": "112:29031",
+      "type": "PushHelp",
+      "primary": "112:27233",
+      "dialog": "112:27223"
+    },
+    "desktop": {
+      "root": "112:27272",
+      "body": "112:27307",
+      "content": "112:27275",
+      "layout": "112:27281",
+      "rail": "112:27282",
+      "back": "112:27277",
+      "edit": "112:27348",
+      "w": 1440,
+      "kind": "Configurações",
+      "guest": false,
+      "themes": {
+        "Claro": "112:27312",
+        "Escuro": "112:27313",
+        "Aparelho": "112:27314"
+      },
+      "push": "112:27326",
+      "competition": "112:27334",
+      "news": "112:27342",
+      "share": "112:27354",
+      "help": "112:27360",
+      "logout": "112:27367",
+      "delete": "112:27373",
+      "name": "Protótipo / desktop"
+    },
+    "desktopEdit": {
+      "root": "112:27488",
+      "body": "112:27523",
+      "content": "112:27491",
+      "layout": "112:27497",
+      "rail": "112:27498",
+      "back": "112:27493",
+      "edit": "112:27505",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:27534",
+      "save": "112:27542",
+      "cancel": "112:27543",
+      "share": "112:27546",
+      "logout": "112:27558",
+      "delete": "112:27565",
+      "password": "112:27552",
+      "name": "Protótipo / desktopEdit"
+    },
+    "desktopDelete": {
+      "root": "112:27645",
+      "body": "112:27680",
+      "content": "112:27648",
+      "layout": "112:27654",
+      "rail": "112:27655",
+      "back": "112:27650",
+      "edit": "112:27662",
+      "w": 1440,
+      "kind": "Perfil",
+      "guest": false,
+      "nick": "112:27691",
+      "save": "112:27699",
+      "cancel": "112:27700",
+      "share": "112:27703",
+      "logout": "112:27715",
+      "delete": "112:27722",
+      "password": "112:27709",
+      "name": "Protótipo / desktopDelete",
+      "primary": "112:27747",
+      "cancelModal": "112:27750",
+      "dialog": "112:27730",
+      "type": "DeleteConfirm"
+    },
+    "recovery0": {
+      "root": "112:27871",
+      "w": 390,
+      "kind": "Redefinir senha",
+      "action": "112:27885",
+      "secondary": "112:27886",
+      "name": "Recuperação existente / Redefinir senha"
+    },
+    "recovery1": {
+      "root": "112:27973",
+      "w": 390,
+      "kind": "Código",
+      "action": "112:27991",
+      "secondary": "112:27995",
+      "name": "Recuperação existente / Código"
+    },
+    "recovery2": {
+      "root": "112:28085",
+      "w": 390,
+      "kind": "Nova senha",
+      "action": "112:28106",
+      "secondary": "112:28107",
+      "name": "Recuperação existente / Nova senha"
+    },
+    "compOff": {
+      "root": "112:28177",
+      "body": "112:28193",
+      "content": "112:28187",
+      "layout": "112:28193",
+      "rail": null,
+      "back": "112:28189",
+      "edit": "112:28240",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28194",
+      "themes": {
+        "Claro": "112:28204",
+        "Escuro": "112:28205",
+        "Aparelho": "112:28206"
+      },
+      "push": "112:28218",
+      "competition": "112:28226",
+      "news": "112:28234",
+      "share": "112:28246",
+      "help": "112:28252",
+      "logout": "112:28259",
+      "delete": "112:28265",
+      "name": "Protótipo / compOff"
+    },
+    "newsOff": {
+      "root": "112:28343",
+      "body": "112:28359",
+      "content": "112:28353",
+      "layout": "112:28359",
+      "rail": null,
+      "back": "112:28355",
+      "edit": "112:28406",
+      "w": 390,
+      "kind": "Configurações",
+      "guest": false,
+      "identity": "112:28360",
+      "themes": {
+        "Claro": "112:28370",
+        "Escuro": "112:28371",
+        "Aparelho": "112:28372"
+      },
+      "push": "112:28384",
+      "competition": "112:28392",
+      "news": "112:28400",
+      "share": "112:28412",
+      "help": "112:28418",
+      "logout": "112:28425",
+      "delete": "112:28431",
+      "name": "Protótipo / newsOff"
+    },
+    "recoveryLogin": {
+      "root": "112:28539",
+      "w": 390,
+      "kind": "Login",
+      "name": "Retorno ao login existente"
+    }
+  },
+  "components": {
+    "switchSet": "112:19037",
+    "switchVariants": {
+      "On": "112:19016",
+      "Off": "112:19020",
+      "Loading": "112:19026",
+      "Disabled": "112:19030",
+      "Focus": "112:19036"
+    },
+    "themeSet": "112:19113",
+    "themeVariants": {
+      "LightDefault": "112:19056",
+      "LightSelected": "112:19068",
+      "DarkDefault": "112:19078",
+      "DarkSelected": "112:19090",
+      "AutoDefault": "112:19100",
+      "AutoSelected": "112:19112",
+      "LightHover": "112:28621",
+      "LightFocus": "112:28630",
+      "DarkHover": "112:28639",
+      "DarkFocus": "112:28648",
+      "AutoHover": "112:28657",
+      "AutoFocus": "112:28666"
+    },
+    "deleteDialog": "112:28703",
+    "nick": "54:8888",
+    "primary": "2:160"
+  },
+  "icons": {
+    "settings": "2:902",
+    "user": "2:119",
+    "moon": "2:122",
+    "support": "2:898",
+    "mail": "54:8007",
+    "lock": "54:8011",
+    "back": "54:8021",
+    "bell": "54:8034",
+    "shield": "54:8031",
+    "check": "54:8911",
+    "alert": "54:8028",
+    "right": "42:40222",
+    "close": "42:40209",
+    "trash": "104:3324",
+    "edit": "104:3321",
+    "trophy": "2:885",
+    "news": "42:40213",
+    "share": "21:24682",
+    "sun": "112:19003",
+    "device": "112:19007",
+    "logout": "112:19010"
+  },
+  "links": [
+    {
+      "nodeId": "112:25605",
+      "destination": "112:25706",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25706",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25630",
+      "destination": "112:26146",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26146",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25624",
+      "destination": "112:26560",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26560",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25583",
+      "destination": "112:26813",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26813",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26854",
+      "destination": "112:25542",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25747",
+      "destination": "112:25811",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25811",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25811",
+      "destination": "112:25916",
+      "auto": true,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 0.8
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25916",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25928",
+      "destination": "112:25542",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25748",
+      "destination": "112:26030",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26030",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26107",
+      "destination": "112:25706",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25706",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26108",
+      "destination": "112:25542",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25770",
+      "destination": "112:26146",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26146",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26235",
+      "destination": "112:26280",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26280",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26238",
+      "destination": "112:25706",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25706",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26280",
+      "destination": "112:26414",
+      "auto": true,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 0.8
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26414",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26637",
+      "destination": "112:26676",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26676",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26638",
+      "destination": "112:25542",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27041",
+      "destination": "112:27151",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27151",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27233",
+      "destination": "112:26979",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:26979",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25757",
+      "destination": "112:27871",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27871",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27885",
+      "destination": "112:27973",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27973",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27991",
+      "destination": "112:28085",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28085",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27886",
+      "destination": "112:28539",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27995",
+      "destination": "112:28539",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:28107",
+      "destination": "112:28539",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27348",
+      "destination": "112:27488",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27488",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27565",
+      "destination": "112:27645",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27645",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27750",
+      "destination": "112:27488",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27488",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:27493",
+      "destination": "112:27272",
+      "auto": false,
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:27272",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25591",
+      "destination": "112:28177",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28177",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:28226",
+      "destination": "112:25542",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:25599",
+      "destination": "112:28343",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28343",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:28400",
+      "destination": "112:25542",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:25542",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:28106",
+      "destination": "112:28539",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26739",
+      "destination": "112:28539",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "112:26477",
+      "destination": "112:28539",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "112:28539",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "duration": 0.12,
+                "easing": {
+                  "type": "EASE_OUT"
+                }
+              },
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "authorFix": {
+    "iconsRestored": 1108,
+    "primaryTargets": 51,
+    "updates": "icons preserve native visibility;44pxbuttons;profile saved/guest/busy/invalid;radio cues;prefilled recovery fixtures"
+  },
+  "scope": "Figma Light specification only, finite fixtures. No application, actual input, authentication, deletion, push permission, database or persistence work. Identity and competition are demonstrative.",
+  "provenance": {
+    "png": "Native Figwright root PNG exports, mostly0.6×, selected1×; all final after author corrections.",
+    "svg": "Three newly authored20pxvectoricons, existing icons instantiated.",
+    "contacts": "Derived from67nativePNGs using /tmp/cpm-settings-contacts.mjs."
+  }
+}

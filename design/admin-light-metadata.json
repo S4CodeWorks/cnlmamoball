@@ -1,0 +1,2402 @@
+{
+  "scope": "Figma native only · Light admin · synthetic demonstration data",
+  "pages": {
+    "screens": "120:39518",
+    "components": "120:39519",
+    "states": "120:39520",
+    "prototype": "120:39521"
+  },
+  "scenes": [
+    {
+      "id": "120:39551",
+      "name": "Clubes",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:39597",
+      "nav": {
+        "clubs": "120:39556",
+        "inscricoes": "120:39560",
+        "competicoes": "120:39565",
+        "partidas": "120:39570",
+        "noticias": "120:39575",
+        "avisos": "120:39580"
+      },
+      "main": "120:39589",
+      "section": "clubs"
+    },
+    {
+      "id": "120:39842",
+      "name": "Clube · Elenco",
+      "width": 390,
+      "mobile": true,
+      "content": "120:39853",
+      "nav": {
+        "clubs": "120:39972",
+        "competicoes": "120:39976",
+        "noticias": "120:39981"
+      },
+      "main": "120:39843",
+      "section": "clubs"
+    },
+    {
+      "id": "120:40264",
+      "name": "Novo clube",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40314",
+      "nav": {
+        "clubs": "120:40270",
+        "inscricoes": "120:40274",
+        "competicoes": "120:40280",
+        "partidas": "120:40285",
+        "noticias": "120:40292",
+        "avisos": "120:40297"
+      },
+      "main": "120:40306",
+      "section": "clubs",
+      "submit": "120:40368"
+    },
+    {
+      "id": "120:40374",
+      "name": "Editar clube",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40424",
+      "nav": {
+        "clubs": "120:40380",
+        "inscricoes": "120:40384",
+        "competicoes": "120:40390",
+        "partidas": "120:40395",
+        "noticias": "120:40402",
+        "avisos": "120:40407"
+      },
+      "main": "120:40416",
+      "section": "clubs",
+      "submit": "120:40481",
+      "remove": "120:40487"
+    },
+    {
+      "id": "120:40491",
+      "name": "Adicionar jogador",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40541",
+      "nav": {
+        "clubs": "120:40497",
+        "inscricoes": "120:40501",
+        "competicoes": "120:40507",
+        "partidas": "120:40512",
+        "noticias": "120:40519",
+        "avisos": "120:40524"
+      },
+      "main": "120:40533",
+      "section": "clubs",
+      "submit": "120:40591"
+    },
+    {
+      "id": "120:40597",
+      "name": "Editar jogador",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40647",
+      "nav": {
+        "clubs": "120:40603",
+        "inscricoes": "120:40607",
+        "competicoes": "120:40613",
+        "partidas": "120:40618",
+        "noticias": "120:40625",
+        "avisos": "120:40630"
+      },
+      "main": "120:40639",
+      "section": "clubs",
+      "submit": "120:40697",
+      "remove": "120:40703"
+    },
+    {
+      "id": "120:40707",
+      "name": "Nova competição",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40757",
+      "nav": {
+        "clubs": "120:40713",
+        "inscricoes": "120:40717",
+        "competicoes": "120:40723",
+        "partidas": "120:40728",
+        "noticias": "120:40735",
+        "avisos": "120:40740"
+      },
+      "main": "120:40749",
+      "section": "competicoes",
+      "submit": "120:40809"
+    },
+    {
+      "id": "120:40815",
+      "name": "Editar competição",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40865",
+      "nav": {
+        "clubs": "120:40821",
+        "inscricoes": "120:40825",
+        "competicoes": "120:40831",
+        "partidas": "120:40836",
+        "noticias": "120:40843",
+        "avisos": "120:40848"
+      },
+      "main": "120:40857",
+      "section": "competicoes",
+      "submit": "120:40917",
+      "remove": "120:40923"
+    },
+    {
+      "id": "120:40927",
+      "name": "Agendar partida",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:40977",
+      "nav": {
+        "clubs": "120:40933",
+        "inscricoes": "120:40937",
+        "competicoes": "120:40943",
+        "partidas": "120:40948",
+        "noticias": "120:40955",
+        "avisos": "120:40960"
+      },
+      "main": "120:40969",
+      "section": "partidas",
+      "submit": "120:41034"
+    },
+    {
+      "id": "120:41040",
+      "name": "Editar partida",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:41090",
+      "nav": {
+        "clubs": "120:41046",
+        "inscricoes": "120:41050",
+        "competicoes": "120:41056",
+        "partidas": "120:41061",
+        "noticias": "120:41068",
+        "avisos": "120:41073"
+      },
+      "main": "120:41082",
+      "section": "partidas",
+      "submit": "120:41142",
+      "remove": "120:41148"
+    },
+    {
+      "id": "120:41152",
+      "name": "Publicar notícia",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:41202",
+      "nav": {
+        "clubs": "120:41158",
+        "inscricoes": "120:41162",
+        "competicoes": "120:41168",
+        "partidas": "120:41173",
+        "noticias": "120:41180",
+        "avisos": "120:41185"
+      },
+      "main": "120:41194",
+      "section": "noticias",
+      "submit": "120:41238"
+    },
+    {
+      "id": "120:41244",
+      "name": "Notícia · resultado",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:41294",
+      "nav": {
+        "clubs": "120:41250",
+        "inscricoes": "120:41254",
+        "competicoes": "120:41260",
+        "partidas": "120:41265",
+        "noticias": "120:41272",
+        "avisos": "120:41277"
+      },
+      "main": "120:41286",
+      "section": "noticias",
+      "submit": "120:41339"
+    },
+    {
+      "id": "120:41345",
+      "name": "Novo aviso",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:41395",
+      "nav": {
+        "clubs": "120:41351",
+        "inscricoes": "120:41355",
+        "competicoes": "120:41361",
+        "partidas": "120:41366",
+        "noticias": "120:41373",
+        "avisos": "120:41378"
+      },
+      "main": "120:41387",
+      "section": "avisos",
+      "submit": "120:41444"
+    },
+    {
+      "id": "120:41450",
+      "name": "Editar aviso",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:41500",
+      "nav": {
+        "clubs": "120:41456",
+        "inscricoes": "120:41460",
+        "competicoes": "120:41466",
+        "partidas": "120:41471",
+        "noticias": "120:41478",
+        "avisos": "120:41483"
+      },
+      "main": "120:41492",
+      "section": "avisos",
+      "submit": "120:41549",
+      "remove": "120:41555"
+    },
+    {
+      "id": "120:41559",
+      "name": "Novo clube",
+      "width": 390,
+      "mobile": true,
+      "content": "120:41570",
+      "nav": {
+        "clubs": "120:41631",
+        "competicoes": "120:41635",
+        "noticias": "120:41640"
+      },
+      "main": "120:41560",
+      "section": "clubs",
+      "submit": "120:41624"
+    },
+    {
+      "id": "120:41645",
+      "name": "Editar clube",
+      "width": 390,
+      "mobile": true,
+      "content": "120:41656",
+      "nav": {
+        "clubs": "120:41724",
+        "competicoes": "120:41728",
+        "noticias": "120:41733"
+      },
+      "main": "120:41646",
+      "section": "clubs",
+      "submit": "120:41713",
+      "remove": "120:41719"
+    },
+    {
+      "id": "120:41738",
+      "name": "Adicionar jogador",
+      "width": 390,
+      "mobile": true,
+      "content": "120:41749",
+      "nav": {
+        "clubs": "120:41806",
+        "competicoes": "120:41810",
+        "noticias": "120:41815"
+      },
+      "main": "120:41739",
+      "section": "clubs",
+      "submit": "120:41799"
+    },
+    {
+      "id": "120:41820",
+      "name": "Editar jogador",
+      "width": 390,
+      "mobile": true,
+      "content": "120:41831",
+      "nav": {
+        "clubs": "120:41892",
+        "competicoes": "120:41896",
+        "noticias": "120:41901"
+      },
+      "main": "120:41821",
+      "section": "clubs",
+      "submit": "120:41881",
+      "remove": "120:41887"
+    },
+    {
+      "id": "120:41906",
+      "name": "Nova competição",
+      "width": 390,
+      "mobile": true,
+      "content": "120:41917",
+      "nav": {
+        "clubs": "120:41976",
+        "competicoes": "120:41980",
+        "noticias": "120:41985"
+      },
+      "main": "120:41907",
+      "section": "competicoes",
+      "submit": "120:41969"
+    },
+    {
+      "id": "120:41990",
+      "name": "Editar competição",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42001",
+      "nav": {
+        "clubs": "120:42064",
+        "competicoes": "120:42068",
+        "noticias": "120:42073"
+      },
+      "main": "120:41991",
+      "section": "competicoes",
+      "submit": "120:42053",
+      "remove": "120:42059"
+    },
+    {
+      "id": "120:42078",
+      "name": "Agendar partida",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42089",
+      "nav": {
+        "clubs": "120:42153",
+        "competicoes": "120:42157",
+        "noticias": "120:42162"
+      },
+      "main": "120:42079",
+      "section": "partidas",
+      "submit": "120:42146"
+    },
+    {
+      "id": "120:42167",
+      "name": "Editar partida",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42178",
+      "nav": {
+        "clubs": "120:42241",
+        "competicoes": "120:42245",
+        "noticias": "120:42250"
+      },
+      "main": "120:42168",
+      "section": "partidas",
+      "submit": "120:42230",
+      "remove": "120:42236"
+    },
+    {
+      "id": "120:42255",
+      "name": "Publicar notícia",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42266",
+      "nav": {
+        "clubs": "120:42309",
+        "competicoes": "120:42313",
+        "noticias": "120:42318"
+      },
+      "main": "120:42256",
+      "section": "noticias",
+      "submit": "120:42302"
+    },
+    {
+      "id": "120:42323",
+      "name": "Notícia · resultado",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42334",
+      "nav": {
+        "clubs": "120:42386",
+        "competicoes": "120:42390",
+        "noticias": "120:42395"
+      },
+      "main": "120:42324",
+      "section": "noticias",
+      "submit": "120:42379"
+    },
+    {
+      "id": "120:42400",
+      "name": "Novo aviso",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42411",
+      "nav": {
+        "clubs": "120:42467",
+        "competicoes": "120:42471",
+        "noticias": "120:42476"
+      },
+      "main": "120:42401",
+      "section": "avisos",
+      "submit": "120:42460"
+    },
+    {
+      "id": "120:42481",
+      "name": "Editar aviso",
+      "width": 390,
+      "mobile": true,
+      "content": "120:42492",
+      "nav": {
+        "clubs": "120:42552",
+        "competicoes": "120:42556",
+        "noticias": "120:42561"
+      },
+      "main": "120:42482",
+      "section": "avisos",
+      "submit": "120:42541",
+      "remove": "120:42547"
+    },
+    {
+      "id": "120:42762",
+      "name": "Inscrições",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:42798",
+      "nav": {
+        "clubs": "120:42767",
+        "inscricoes": "120:42770",
+        "competicoes": "120:42774",
+        "partidas": "120:42777",
+        "noticias": "120:42781",
+        "avisos": "120:42784"
+      },
+      "main": "120:42791",
+      "section": "inscricoes",
+      "rows": [
+        {
+          "id": "120:42830",
+          "action": "120:42837"
+        },
+        {
+          "id": "120:42841",
+          "action": "120:42848"
+        }
+      ]
+    },
+    {
+      "id": "120:42852",
+      "name": "Revisar inscrição",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:42888",
+      "nav": {
+        "clubs": "120:42857",
+        "inscricoes": "120:42860",
+        "competicoes": "120:42864",
+        "partidas": "120:42867",
+        "noticias": "120:42871",
+        "avisos": "120:42874"
+      },
+      "main": "120:42881",
+      "section": "inscricoes",
+      "submit": "120:43065",
+      "remove": "120:43069"
+    },
+    {
+      "id": "120:43073",
+      "name": "Competições",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43109",
+      "nav": {
+        "clubs": "120:43078",
+        "inscricoes": "120:43081",
+        "competicoes": "120:43085",
+        "partidas": "120:43088",
+        "noticias": "120:43092",
+        "avisos": "120:43095"
+      },
+      "main": "120:43102",
+      "section": "competicoes",
+      "rows": [
+        {
+          "id": "120:43140",
+          "action": "120:43147"
+        },
+        {
+          "id": "120:43151",
+          "action": "120:43158"
+        }
+      ]
+    },
+    {
+      "id": "120:43162",
+      "name": "Clubes inscritos",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43198",
+      "nav": {
+        "clubs": "120:43167",
+        "inscricoes": "120:43170",
+        "competicoes": "120:43174",
+        "partidas": "120:43177",
+        "noticias": "120:43181",
+        "avisos": "120:43184"
+      },
+      "main": "120:43191",
+      "section": "competicoes",
+      "rows": [
+        {
+          "id": "120:43230",
+          "action": "120:43236"
+        },
+        {
+          "id": "120:43240",
+          "action": "120:43246"
+        },
+        {
+          "id": "120:43250",
+          "action": "120:43256"
+        }
+      ]
+    },
+    {
+      "id": "120:43260",
+      "name": "Competições do clube",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43296",
+      "nav": {
+        "clubs": "120:43265",
+        "inscricoes": "120:43268",
+        "competicoes": "120:43272",
+        "partidas": "120:43275",
+        "noticias": "120:43279",
+        "avisos": "120:43282"
+      },
+      "main": "120:43289",
+      "section": "clubs",
+      "rows": [
+        {
+          "id": "120:43318",
+          "action": "120:43325"
+        },
+        {
+          "id": "120:43329",
+          "action": "120:43336"
+        }
+      ]
+    },
+    {
+      "id": "120:43340",
+      "name": "Partidas",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43376",
+      "nav": {
+        "clubs": "120:43345",
+        "inscricoes": "120:43348",
+        "competicoes": "120:43352",
+        "partidas": "120:43355",
+        "noticias": "120:43359",
+        "avisos": "120:43362"
+      },
+      "main": "120:43369",
+      "section": "partidas",
+      "rows": [
+        {
+          "id": "120:43430",
+          "action": "120:43437"
+        },
+        {
+          "id": "120:43441",
+          "action": "120:43448"
+        },
+        {
+          "id": "120:43452",
+          "action": "120:43460"
+        }
+      ]
+    },
+    {
+      "id": "120:43464",
+      "name": "Notícias",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43500",
+      "nav": {
+        "clubs": "120:43469",
+        "inscricoes": "120:43472",
+        "competicoes": "120:43476",
+        "partidas": "120:43479",
+        "noticias": "120:43483",
+        "avisos": "120:43486"
+      },
+      "main": "120:43493",
+      "section": "noticias",
+      "rows": [
+        {
+          "id": "120:43531",
+          "action": "120:43538"
+        },
+        {
+          "id": "120:43542",
+          "action": "120:43549"
+        }
+      ]
+    },
+    {
+      "id": "120:43553",
+      "name": "Avisos",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43589",
+      "nav": {
+        "clubs": "120:43558",
+        "inscricoes": "120:43561",
+        "competicoes": "120:43565",
+        "partidas": "120:43568",
+        "noticias": "120:43572",
+        "avisos": "120:43575"
+      },
+      "main": "120:43582",
+      "section": "avisos",
+      "rows": [
+        {
+          "id": "120:43618",
+          "action": "120:43624"
+        },
+        {
+          "id": "120:43628",
+          "action": "120:43634"
+        }
+      ]
+    },
+    {
+      "id": "120:43638",
+      "name": "Lançar resultado",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43674",
+      "nav": {
+        "clubs": "120:43643",
+        "inscricoes": "120:43646",
+        "competicoes": "120:43650",
+        "partidas": "120:43653",
+        "noticias": "120:43657",
+        "avisos": "120:43660"
+      },
+      "main": "120:43667",
+      "section": "partidas",
+      "submit": "120:43753"
+    },
+    {
+      "id": "120:43757",
+      "name": "Identificar gol",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43793",
+      "nav": {
+        "clubs": "120:43762",
+        "inscricoes": "120:43765",
+        "competicoes": "120:43769",
+        "partidas": "120:43772",
+        "noticias": "120:43776",
+        "avisos": "120:43779"
+      },
+      "main": "120:43786",
+      "section": "partidas",
+      "submit": "120:43849"
+    },
+    {
+      "id": "120:43855",
+      "name": "Gol contra",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43891",
+      "nav": {
+        "clubs": "120:43860",
+        "inscricoes": "120:43863",
+        "competicoes": "120:43867",
+        "partidas": "120:43870",
+        "noticias": "120:43874",
+        "avisos": "120:43877"
+      },
+      "main": "120:43884",
+      "section": "partidas",
+      "submit": "120:43938"
+    },
+    {
+      "id": "120:43944",
+      "name": "Resultado · W.O.",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:43980",
+      "nav": {
+        "clubs": "120:43949",
+        "inscricoes": "120:43952",
+        "competicoes": "120:43956",
+        "partidas": "120:43959",
+        "noticias": "120:43963",
+        "avisos": "120:43966"
+      },
+      "main": "120:43973",
+      "section": "partidas",
+      "submit": "120:44018"
+    },
+    {
+      "id": "120:44022",
+      "name": "Inscrições",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44031",
+      "nav": {
+        "clubs": "120:44079",
+        "inscricoes": "120:44037",
+        "competicoes": "120:44083",
+        "noticias": "120:44088"
+      },
+      "main": "120:44023",
+      "section": "inscricoes",
+      "rows": [
+        {
+          "id": "120:44056",
+          "action": "120:44063"
+        },
+        {
+          "id": "120:44067",
+          "action": "120:44074"
+        }
+      ]
+    },
+    {
+      "id": "120:44093",
+      "name": "Revisar inscrição",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44102",
+      "nav": {
+        "clubs": "120:44204",
+        "inscricoes": "120:44108",
+        "competicoes": "120:44208",
+        "noticias": "120:44213"
+      },
+      "main": "120:44094",
+      "section": "inscricoes",
+      "submit": "120:44195",
+      "remove": "120:44199"
+    },
+    {
+      "id": "120:44218",
+      "name": "Competições",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44227",
+      "nav": {
+        "competicoes": "120:44278",
+        "partidas": "120:44233",
+        "clubs": "120:44274",
+        "noticias": "120:44283"
+      },
+      "main": "120:44219",
+      "section": "competicoes",
+      "rows": [
+        {
+          "id": "120:44251",
+          "action": "120:44258"
+        },
+        {
+          "id": "120:44262",
+          "action": "120:44269"
+        }
+      ]
+    },
+    {
+      "id": "120:44288",
+      "name": "Clubes inscritos",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44297",
+      "nav": {
+        "competicoes": "120:44357",
+        "partidas": "120:44303",
+        "clubs": "120:44353",
+        "noticias": "120:44362"
+      },
+      "main": "120:44289",
+      "section": "competicoes",
+      "rows": [
+        {
+          "id": "120:44322",
+          "action": "120:44328"
+        },
+        {
+          "id": "120:44332",
+          "action": "120:44338"
+        },
+        {
+          "id": "120:44342",
+          "action": "120:44348"
+        }
+      ]
+    },
+    {
+      "id": "120:44367",
+      "name": "Competições do clube",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44376",
+      "nav": {
+        "clubs": "120:44414",
+        "inscricoes": "120:44382",
+        "competicoes": "120:44418",
+        "noticias": "120:44423"
+      },
+      "main": "120:44368",
+      "section": "clubs",
+      "rows": [
+        {
+          "id": "120:44391",
+          "action": "120:44398"
+        },
+        {
+          "id": "120:44402",
+          "action": "120:44409"
+        }
+      ]
+    },
+    {
+      "id": "120:44428",
+      "name": "Partidas",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44437",
+      "nav": {
+        "competicoes": "120:44523",
+        "partidas": "120:44443",
+        "clubs": "120:44519",
+        "noticias": "120:44528"
+      },
+      "main": "120:44429",
+      "section": "partidas",
+      "rows": [
+        {
+          "id": "120:44484",
+          "action": "120:44491"
+        },
+        {
+          "id": "120:44495",
+          "action": "120:44502"
+        },
+        {
+          "id": "120:44506",
+          "action": "120:44514"
+        }
+      ]
+    },
+    {
+      "id": "120:44533",
+      "name": "Notícias",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44542",
+      "nav": {
+        "noticias": "120:44598",
+        "avisos": "120:44548",
+        "clubs": "120:44589",
+        "competicoes": "120:44593"
+      },
+      "main": "120:44534",
+      "section": "noticias",
+      "rows": [
+        {
+          "id": "120:44566",
+          "action": "120:44573"
+        },
+        {
+          "id": "120:44577",
+          "action": "120:44584"
+        }
+      ]
+    },
+    {
+      "id": "120:44603",
+      "name": "Avisos",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44612",
+      "nav": {
+        "noticias": "120:44664",
+        "avisos": "120:44618",
+        "clubs": "120:44655",
+        "competicoes": "120:44659"
+      },
+      "main": "120:44604",
+      "section": "avisos",
+      "rows": [
+        {
+          "id": "120:44634",
+          "action": "120:44640"
+        },
+        {
+          "id": "120:44644",
+          "action": "120:44650"
+        }
+      ]
+    },
+    {
+      "id": "120:44669",
+      "name": "Lançar resultado",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44678",
+      "nav": {
+        "competicoes": "120:44759",
+        "partidas": "120:44684",
+        "clubs": "120:44755",
+        "noticias": "120:44764"
+      },
+      "main": "120:44670",
+      "section": "partidas",
+      "submit": "120:44750"
+    },
+    {
+      "id": "120:44769",
+      "name": "Identificar gol",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44778",
+      "nav": {
+        "competicoes": "120:44838",
+        "partidas": "120:44784",
+        "clubs": "120:44834",
+        "noticias": "120:44843"
+      },
+      "main": "120:44770",
+      "section": "partidas",
+      "submit": "120:44827"
+    },
+    {
+      "id": "120:44848",
+      "name": "Gol contra",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44857",
+      "nav": {
+        "competicoes": "120:44908",
+        "partidas": "120:44863",
+        "clubs": "120:44904",
+        "noticias": "120:44913"
+      },
+      "main": "120:44849",
+      "section": "partidas",
+      "submit": "120:44897"
+    },
+    {
+      "id": "120:44918",
+      "name": "Resultado · W.O.",
+      "width": 390,
+      "mobile": true,
+      "content": "120:44927",
+      "nav": {
+        "competicoes": "120:44967",
+        "partidas": "120:44933",
+        "clubs": "120:44963",
+        "noticias": "120:44972"
+      },
+      "main": "120:44919",
+      "section": "partidas",
+      "submit": "120:44958"
+    },
+    {
+      "id": "120:45055",
+      "name": "Mata-mata · jogo único",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:45091",
+      "nav": {
+        "clubs": "120:45060",
+        "inscricoes": "120:45063",
+        "competicoes": "120:45067",
+        "partidas": "120:45070",
+        "noticias": "120:45074",
+        "avisos": "120:45077"
+      },
+      "main": "120:45084",
+      "section": "competicoes"
+    },
+    {
+      "id": "120:45168",
+      "name": "Mata-mata · ida e volta",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:45204",
+      "nav": {
+        "clubs": "120:45173",
+        "inscricoes": "120:45176",
+        "competicoes": "120:45180",
+        "partidas": "120:45183",
+        "noticias": "120:45187",
+        "avisos": "120:45190"
+      },
+      "main": "120:45197",
+      "section": "competicoes"
+    },
+    {
+      "id": "120:45317",
+      "name": "Editar confronto",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:45353",
+      "nav": {
+        "clubs": "120:45322",
+        "inscricoes": "120:45325",
+        "competicoes": "120:45329",
+        "partidas": "120:45332",
+        "noticias": "120:45336",
+        "avisos": "120:45339"
+      },
+      "main": "120:45346",
+      "section": "competicoes",
+      "submit": "120:45447",
+      "remove": "120:45453"
+    },
+    {
+      "id": "120:45458",
+      "name": "Final · origem dos clubes",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:45494",
+      "nav": {
+        "clubs": "120:45463",
+        "inscricoes": "120:45466",
+        "competicoes": "120:45470",
+        "partidas": "120:45473",
+        "noticias": "120:45477",
+        "avisos": "120:45480"
+      },
+      "main": "120:45487",
+      "section": "competicoes",
+      "submit": "120:45578"
+    },
+    {
+      "id": "120:45584",
+      "name": "Avanço sem adversário",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:45620",
+      "nav": {
+        "clubs": "120:45589",
+        "inscricoes": "120:45592",
+        "competicoes": "120:45596",
+        "partidas": "120:45599",
+        "noticias": "120:45603",
+        "avisos": "120:45606"
+      },
+      "main": "120:45613",
+      "section": "competicoes",
+      "submit": "120:45687"
+    },
+    {
+      "id": "120:45693",
+      "name": "Mata-mata · jogo único",
+      "width": 390,
+      "mobile": true,
+      "content": "120:45702",
+      "nav": {
+        "competicoes": "120:45781",
+        "partidas": "120:45710",
+        "clubs": "120:45777",
+        "noticias": "120:45786"
+      },
+      "main": "120:45694",
+      "section": "competicoes"
+    },
+    {
+      "id": "120:45791",
+      "name": "Mata-mata · ida e volta",
+      "width": 390,
+      "mobile": true,
+      "content": "120:45800",
+      "nav": {
+        "competicoes": "120:45915",
+        "partidas": "120:45808",
+        "clubs": "120:45911",
+        "noticias": "120:45920"
+      },
+      "main": "120:45792",
+      "section": "competicoes"
+    },
+    {
+      "id": "120:45925",
+      "name": "Editar confronto",
+      "width": 390,
+      "mobile": true,
+      "content": "120:45934",
+      "nav": {
+        "competicoes": "120:46041",
+        "partidas": "120:45942",
+        "clubs": "120:46037",
+        "noticias": "120:46046"
+      },
+      "main": "120:45926",
+      "section": "competicoes",
+      "submit": "120:46025",
+      "remove": "120:46031"
+    },
+    {
+      "id": "120:46051",
+      "name": "Final · origem dos clubes",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46060",
+      "nav": {
+        "competicoes": "120:46152",
+        "partidas": "120:46068",
+        "clubs": "120:46148",
+        "noticias": "120:46157"
+      },
+      "main": "120:46052",
+      "section": "competicoes",
+      "submit": "120:46141"
+    },
+    {
+      "id": "120:46162",
+      "name": "Avanço sem adversário",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46171",
+      "nav": {
+        "competicoes": "120:46246",
+        "partidas": "120:46179",
+        "clubs": "120:46242",
+        "noticias": "120:46251"
+      },
+      "main": "120:46163",
+      "section": "competicoes",
+      "submit": "120:46235"
+    },
+    {
+      "id": "120:46256",
+      "name": "Erro ao carregar",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:46292",
+      "nav": {
+        "clubs": "120:46261",
+        "inscricoes": "120:46264",
+        "competicoes": "120:46268",
+        "partidas": "120:46271",
+        "noticias": "120:46275",
+        "avisos": "120:46278"
+      },
+      "main": "120:46285",
+      "section": "clubs",
+      "submit": "120:46316"
+    },
+    {
+      "id": "120:46318",
+      "name": "Excluir clube",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:46354",
+      "nav": {
+        "clubs": "120:46323",
+        "inscricoes": "120:46326",
+        "competicoes": "120:46330",
+        "partidas": "120:46333",
+        "noticias": "120:46337",
+        "avisos": "120:46340"
+      },
+      "main": "120:46347",
+      "section": "clubs",
+      "submit": "120:46378"
+    },
+    {
+      "id": "120:46384",
+      "name": "Carregando clubes",
+      "width": 1440,
+      "mobile": false,
+      "content": "120:46420",
+      "nav": {
+        "clubs": "120:46389",
+        "inscricoes": "120:46392",
+        "competicoes": "120:46396",
+        "partidas": "120:46399",
+        "noticias": "120:46403",
+        "avisos": "120:46406"
+      },
+      "main": "120:46413",
+      "section": "clubs"
+    },
+    {
+      "id": "120:46453",
+      "name": "Vazio · clubes",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46462",
+      "nav": {
+        "clubs": "120:46485",
+        "inscricoes": "120:46470",
+        "competicoes": "120:46489",
+        "noticias": "120:46494"
+      },
+      "main": "120:46454",
+      "section": "clubs",
+      "submit": "120:46482"
+    },
+    {
+      "id": "120:46499",
+      "name": "Busca sem resultado",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46508",
+      "nav": {
+        "clubs": "120:46533",
+        "inscricoes": "120:46516",
+        "competicoes": "120:46537",
+        "noticias": "120:46542"
+      },
+      "main": "120:46500",
+      "section": "clubs",
+      "submit": "120:46530"
+    },
+    {
+      "id": "120:46547",
+      "name": "Erro ao carregar",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46556",
+      "nav": {
+        "clubs": "120:46580",
+        "inscricoes": "120:46564",
+        "competicoes": "120:46584",
+        "noticias": "120:46589"
+      },
+      "main": "120:46548",
+      "section": "clubs",
+      "submit": "120:46577"
+    },
+    {
+      "id": "120:46594",
+      "name": "Elenco completo",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46603",
+      "nav": {
+        "clubs": "120:46628",
+        "inscricoes": "120:46611",
+        "competicoes": "120:46632",
+        "noticias": "120:46637"
+      },
+      "main": "120:46595",
+      "section": "clubs",
+      "submit": "120:46625"
+    },
+    {
+      "id": "120:46642",
+      "name": "Excluir clube",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46651",
+      "nav": {
+        "clubs": "120:46679",
+        "inscricoes": "120:46659",
+        "competicoes": "120:46683",
+        "noticias": "120:46688"
+      },
+      "main": "120:46643",
+      "section": "clubs",
+      "submit": "120:46672"
+    },
+    {
+      "id": "120:46693",
+      "name": "Remover jogador",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46702",
+      "nav": {
+        "clubs": "120:46730",
+        "inscricoes": "120:46710",
+        "competicoes": "120:46734",
+        "noticias": "120:46739"
+      },
+      "main": "120:46694",
+      "section": "clubs",
+      "submit": "120:46723"
+    },
+    {
+      "id": "120:46744",
+      "name": "Sair sem salvar",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46753",
+      "nav": {
+        "clubs": "120:46782",
+        "inscricoes": "120:46761",
+        "competicoes": "120:46786",
+        "noticias": "120:46791"
+      },
+      "main": "120:46745",
+      "section": "clubs",
+      "submit": "120:46775"
+    },
+    {
+      "id": "120:46796",
+      "name": "Aprovar inscrição",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46805",
+      "nav": {
+        "clubs": "120:46833",
+        "inscricoes": "120:46813",
+        "competicoes": "120:46837",
+        "noticias": "120:46842"
+      },
+      "main": "120:46797",
+      "section": "clubs",
+      "submit": "120:46826"
+    },
+    {
+      "id": "120:46847",
+      "name": "Recusar inscrição",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46856",
+      "nav": {
+        "clubs": "120:46883",
+        "inscricoes": "120:46864",
+        "competicoes": "120:46887",
+        "noticias": "120:46892"
+      },
+      "main": "120:46848",
+      "section": "clubs",
+      "submit": "120:46876"
+    },
+    {
+      "id": "120:46897",
+      "name": "Inscrever todos",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46906",
+      "nav": {
+        "clubs": "120:46934",
+        "inscricoes": "120:46914",
+        "competicoes": "120:46938",
+        "noticias": "120:46943"
+      },
+      "main": "120:46898",
+      "section": "clubs",
+      "submit": "120:46927"
+    },
+    {
+      "id": "120:46948",
+      "name": "Excluir confronto protegido",
+      "width": 390,
+      "mobile": true,
+      "content": "120:46957",
+      "nav": {
+        "clubs": "120:46982",
+        "inscricoes": "120:46965",
+        "competicoes": "120:46986",
+        "noticias": "120:46991"
+      },
+      "main": "120:46949",
+      "section": "clubs",
+      "submit": "120:46979"
+    },
+    {
+      "id": "120:46996",
+      "name": "Validação · jogador",
+      "width": 390,
+      "mobile": true,
+      "content": "120:47005",
+      "nav": {
+        "clubs": "120:47053",
+        "inscricoes": "120:47013",
+        "competicoes": "120:47057",
+        "noticias": "120:47062"
+      },
+      "main": "120:46997",
+      "section": "clubs",
+      "submit": "120:47046"
+    },
+    {
+      "id": "120:47067",
+      "name": "Carregando clubes",
+      "width": 390,
+      "mobile": true,
+      "content": "120:47076",
+      "nav": {
+        "clubs": "120:47107",
+        "inscricoes": "120:47084",
+        "competicoes": "120:47111",
+        "noticias": "120:47116"
+      },
+      "main": "120:47068",
+      "section": "clubs"
+    },
+    {
+      "id": "120:47121",
+      "name": "Sem inscrições pendentes",
+      "width": 390,
+      "mobile": true,
+      "content": "120:47130",
+      "nav": {
+        "clubs": "120:47149",
+        "inscricoes": "120:47138",
+        "competicoes": "120:47153",
+        "noticias": "120:47158"
+      },
+      "main": "120:47122",
+      "section": "inscricoes"
+    },
+    {
+      "id": "120:47163",
+      "name": "Clubes",
+      "width": 320,
+      "mobile": true,
+      "content": "120:47175",
+      "nav": {
+        "clubs": "120:47231",
+        "competicoes": "120:47235",
+        "noticias": "120:47240",
+        "inscricoes": "121:51121"
+      },
+      "main": "120:47164",
+      "section": "clubs"
+    },
+    {
+      "id": "120:47245",
+      "name": "Clubes",
+      "width": 390,
+      "mobile": true,
+      "content": "120:47254",
+      "nav": {
+        "clubs": "120:47321",
+        "inscricoes": "120:47262",
+        "competicoes": "120:47325",
+        "noticias": "120:47330"
+      },
+      "main": "120:47246",
+      "section": "clubs"
+    },
+    {
+      "id": "120:47335",
+      "name": "Clubes",
+      "width": 768,
+      "mobile": true,
+      "content": "120:47347",
+      "nav": {
+        "clubs": "120:47403",
+        "competicoes": "120:47407",
+        "noticias": "120:47412",
+        "inscricoes": "121:51131"
+      },
+      "main": "120:47336",
+      "section": "clubs"
+    },
+    {
+      "id": "120:47417",
+      "name": "Clubes",
+      "width": 1024,
+      "mobile": false,
+      "content": "120:47457",
+      "nav": {
+        "clubs": "120:47421",
+        "inscricoes": "120:47424",
+        "competicoes": "120:47428",
+        "partidas": "120:47432",
+        "noticias": "120:47437",
+        "avisos": "120:47441"
+      },
+      "main": "120:47448",
+      "section": "clubs"
+    },
+    {
+      "id": "120:47713",
+      "name": "Clubes",
+      "width": 2560,
+      "mobile": false,
+      "content": "120:47764",
+      "nav": {
+        "clubs": "120:47719",
+        "inscricoes": "120:47723",
+        "competicoes": "120:47729",
+        "partidas": "120:47734",
+        "noticias": "120:47741",
+        "avisos": "120:47746"
+      },
+      "main": "120:47755",
+      "section": "clubs"
+    },
+    {
+      "id": "120:48020",
+      "name": "Clube · Elenco",
+      "width": 320,
+      "mobile": true,
+      "content": "120:48032",
+      "nav": {
+        "clubs": "120:48163",
+        "competicoes": "120:48167",
+        "noticias": "120:48172"
+      },
+      "main": "120:48021",
+      "section": "clubs"
+    },
+    {
+      "id": "120:50912",
+      "name": "Salvamento",
+      "width": 390,
+      "section": "states"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "120:48297",
+      "name": "Clubes",
+      "width": 1440
+    },
+    {
+      "id": "120:48596",
+      "name": "Competições",
+      "width": 1440
+    },
+    {
+      "id": "120:48683",
+      "name": "Partidas",
+      "width": 1440
+    },
+    {
+      "id": "120:48805",
+      "name": "Notícias",
+      "width": 1440
+    },
+    {
+      "id": "120:48892",
+      "name": "Clubes",
+      "width": 390
+    },
+    {
+      "id": "120:48980",
+      "name": "Clube · Elenco",
+      "width": 390
+    },
+    {
+      "id": "120:49131",
+      "name": "Editar jogador",
+      "width": 390
+    },
+    {
+      "id": "120:49215",
+      "name": "Editar clube",
+      "width": 390
+    },
+    {
+      "id": "120:49308",
+      "name": "Inscrições",
+      "width": 390
+    },
+    {
+      "id": "120:49377",
+      "name": "Revisar inscrição",
+      "width": 390
+    },
+    {
+      "id": "120:49502",
+      "name": "Competições",
+      "width": 390
+    },
+    {
+      "id": "120:49570",
+      "name": "Clubes inscritos",
+      "width": 390
+    },
+    {
+      "id": "120:49647",
+      "name": "Mata-mata · ida e volta",
+      "width": 390
+    },
+    {
+      "id": "120:49776",
+      "name": "Editar confronto",
+      "width": 390
+    },
+    {
+      "id": "120:49888",
+      "name": "Competições do clube",
+      "width": 390
+    },
+    {
+      "id": "120:49949",
+      "name": "Partidas",
+      "width": 390
+    },
+    {
+      "id": "120:50052",
+      "name": "Lançar resultado",
+      "width": 390
+    },
+    {
+      "id": "120:50152",
+      "name": "Identificar gol",
+      "width": 390
+    },
+    {
+      "id": "120:50227",
+      "name": "Notícias",
+      "width": 390
+    },
+    {
+      "id": "120:50295",
+      "name": "Publicar notícia",
+      "width": 390
+    },
+    {
+      "id": "120:50362",
+      "name": "Avisos",
+      "width": 390
+    },
+    {
+      "id": "120:50428",
+      "name": "Novo aviso",
+      "width": 390
+    },
+    {
+      "id": "120:50508",
+      "name": "Excluir clube",
+      "width": 390
+    },
+    {
+      "id": "120:50559",
+      "name": "Sair sem salvar",
+      "width": 390
+    },
+    {
+      "id": "120:50611",
+      "name": "Aprovar inscrição",
+      "width": 390
+    },
+    {
+      "id": "120:50945",
+      "name": "Elenco · salvo",
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "node": "120:48304",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:48307",
+      "dest": "120:48596"
+    },
+    {
+      "node": "120:48310",
+      "dest": "120:48683"
+    },
+    {
+      "node": "120:48313",
+      "dest": "120:48805"
+    },
+    {
+      "node": "120:48316",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:48340",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48341",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48342",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48343",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48344",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48357",
+      "dest": "120:48596"
+    },
+    {
+      "node": "120:48601",
+      "dest": "120:48297"
+    },
+    {
+      "node": "120:48604",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:48611",
+      "dest": "120:48683"
+    },
+    {
+      "node": "120:48615",
+      "dest": "120:48805"
+    },
+    {
+      "node": "120:48618",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:48645",
+      "dest": "120:49570"
+    },
+    {
+      "node": "120:48653",
+      "dest": "120:49647"
+    },
+    {
+      "node": "120:48688",
+      "dest": "120:48297"
+    },
+    {
+      "node": "120:48691",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:48695",
+      "dest": "120:48596"
+    },
+    {
+      "node": "120:48702",
+      "dest": "120:48805"
+    },
+    {
+      "node": "120:48705",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:48749",
+      "dest": "120:50052"
+    },
+    {
+      "node": "120:48757",
+      "dest": "120:50052"
+    },
+    {
+      "node": "120:48810",
+      "dest": "120:48297"
+    },
+    {
+      "node": "120:48813",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:48817",
+      "dest": "120:48596"
+    },
+    {
+      "node": "120:48820",
+      "dest": "120:48683"
+    },
+    {
+      "node": "120:48827",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:48845",
+      "dest": "120:50295"
+    },
+    {
+      "node": "120:48910",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48911",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48912",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48913",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48914",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:48919",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:48922",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:48993",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49001",
+      "dest": "120:49215"
+    },
+    {
+      "node": "120:49007",
+      "dest": "120:49888"
+    },
+    {
+      "node": "120:49034",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49042",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49051",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49059",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49067",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49075",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49083",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49091",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:49095",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49098",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49101",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49141",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:49157",
+      "dest": "120:50945"
+    },
+    {
+      "node": "120:49160",
+      "dest": "120:50559"
+    },
+    {
+      "node": "120:49166",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49169",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49172",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49225",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:49247",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:49250",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:49252",
+      "dest": "120:50508"
+    },
+    {
+      "node": "120:49256",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49259",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49262",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49319",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49335",
+      "dest": "120:49377"
+    },
+    {
+      "node": "120:49343",
+      "dest": "120:49377"
+    },
+    {
+      "node": "120:49347",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49350",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49353",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49388",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49390",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:49392",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:49466",
+      "dest": "120:50611"
+    },
+    {
+      "node": "120:49473",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49476",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49479",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49515",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:49529",
+      "dest": "120:49570"
+    },
+    {
+      "node": "120:49537",
+      "dest": "120:49647"
+    },
+    {
+      "node": "120:49541",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49547",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49581",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49583",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:49618",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49621",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49624",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49680",
+      "dest": "120:49776"
+    },
+    {
+      "node": "120:49694",
+      "dest": "120:49776"
+    },
+    {
+      "node": "120:49708",
+      "dest": "120:49776"
+    },
+    {
+      "node": "120:49710",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49713",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49716",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49789",
+      "dest": "120:49647"
+    },
+    {
+      "node": "120:49804",
+      "dest": "120:49647"
+    },
+    {
+      "node": "120:49805",
+      "dest": "120:49647"
+    },
+    {
+      "node": "120:49808",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49811",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49814",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49899",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49901",
+      "dest": "120:49308"
+    },
+    {
+      "node": "120:49926",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:49929",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49932",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:49960",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:49993",
+      "dest": "120:50052"
+    },
+    {
+      "node": "120:50001",
+      "dest": "120:50052"
+    },
+    {
+      "node": "120:50013",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50016",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50019",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50063",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50065",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:50067",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:50104",
+      "dest": "120:50152"
+    },
+    {
+      "node": "120:50107",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:50111",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50114",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50117",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50163",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50165",
+      "dest": "120:49949"
+    },
+    {
+      "node": "120:50167",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:50181",
+      "dest": "120:50052"
+    },
+    {
+      "node": "120:50184",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:50187",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50190",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50193",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50240",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:50245",
+      "dest": "120:50295"
+    },
+    {
+      "node": "120:50266",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50269",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50305",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50308",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50319",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50322",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50325",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50328",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50331",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50373",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50380",
+      "dest": "120:50428"
+    },
+    {
+      "node": "120:50395",
+      "dest": "120:50428"
+    },
+    {
+      "node": "120:50403",
+      "dest": "120:50428"
+    },
+    {
+      "node": "120:50407",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50410",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50413",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50438",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:50450",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:50454",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:50457",
+      "dest": "120:50362"
+    },
+    {
+      "node": "120:50460",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50463",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50466",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50521",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50529",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50530",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:50532",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50535",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50538",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50580",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:50581",
+      "dest": "120:49131"
+    },
+    {
+      "node": "120:50583",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50586",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50589",
+      "dest": "120:50227"
+    },
+    {
+      "node": "120:50624",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50632",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50633",
+      "dest": "120:48980"
+    },
+    {
+      "node": "120:50635",
+      "dest": "120:48892"
+    },
+    {
+      "node": "120:50638",
+      "dest": "120:49502"
+    },
+    {
+      "node": "120:50641",
+      "dest": "120:50227"
+    }
+  ],
+  "components": {
+    "player": {
+      "id": "120:39541",
+      "props": {
+        "Nick": "Nick#120:13",
+        "GameID": "GameID#120:14",
+        "Position": "Position#120:15",
+        "Captain": "Captain#120:16"
+      },
+      "edit": "120:39537"
+    },
+    "club": {
+      "id": "120:39550",
+      "props": {
+        "Name": "Name#120:17",
+        "Detail": "Detail#120:18"
+      }
+    },
+    "action": {
+      "id": "120:44981",
+      "set": "120:44991",
+      "props": {
+        "label": "Label#120:21",
+        "show": "Show icon#120:22"
+      },
+      "iconChild": "120:44978"
+    },
+    "confirmation": {
+      "id": "120:48291",
+      "props": {
+        "Question": "Question#120:23",
+        "Description": "Description#120:24"
+      }
+    },
+    "textarea": {
+      "id": "120:50839",
+      "label": "Label#105:9",
+      "valueKey": "Value#105:10"
+    }
+  },
+  "audit": {
+    "overflow": [],
+    "fonts": {
+      "Barlow Condensed": 259,
+      "Manrope": 2483
+    },
+    "instances": 2088,
+    "colorsBound": 4581,
+    "nativeTexts": 2742
+  }
+}

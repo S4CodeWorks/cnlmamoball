@@ -15,7 +15,6 @@ const categories: { value: string; label: string; icon: CpmIconName }[] = [
   { value: 'todas', label: 'Todas', icon: 'searchNews' },
   { value: 'noticia', label: 'Notícias', icon: 'searchNews' },
   { value: 'resultado', label: 'Resultados', icon: 'matchBall' },
-  { value: 'inscricoes', label: 'Inscrições', icon: 'ticket' },
   { value: 'comunicado', label: 'Comunicados', icon: 'matchBell' },
 ];
 
@@ -111,15 +110,13 @@ function RelatedContent({ item, onNav, children }: { item: NewsItem; onNav: Navi
   const related = result?.key === key ? result.data : null;
   const comp = related?.competition, match = related?.match;
   const compName = comp ? [comp.nome, comp.edicao].filter(Boolean).join(' ') : '';
-  const open = comp?.status === 'inscricoes';
-  const destination = match ? { page: 'match', id: match.id, label: 'Ver partida', icon: 'matchBall' as const } : comp ? { page: item.category === 'inscricoes' ? 'tournaments' : 'jogos', id: comp.id, label: item.category === 'inscricoes' ? 'Ver competição' : 'Ver jogos', icon: item.category === 'inscricoes' ? 'ticket' as const : 'calendar' as const } : null;
+  const destination = match ? { page: 'match', id: match.id, label: 'Ver partida', icon: 'matchBall' as const } : comp ? { page: 'jogos', id: comp.id, label: 'Ver jogos', icon: 'calendar' as const } : null;
   return <>
     {(item.match_id || item.competition_id) && !result ? <div className="cpm-editorial-related-loading" role="status" aria-label="Carregando conteúdo relacionado"/> : result?.key === key && result.error ? <div className="cpm-editorial-related-error"><CpmIcon name="searchAlert"/><span>Conteúdo relacionado indisponível</span><button type="button" onClick={() => { setResult(null); setAttempt(value => value + 1); }}>Tentar novamente</button></div> : null}
     {item.category === 'resultado' && match && related?.home && related.away && <MatchScoreboard detail={{ match, home: related.home, away: related.away, competition: comp ?? null }} onNav={onNav}/>}
-    {comp && (item.category === 'inscricoes' || item.category === 'comunicado') && <section className="cpm-editorial-context" aria-label="Competição relacionada">
-      <div className="cpm-editorial-context-name"><span><CpmIcon name={item.category === 'inscricoes' ? 'ticket' : 'matchBell'}/></span><h2>{compName}</h2></div>
-      <div className="cpm-editorial-context-status"><CpmIcon name={item.category === 'inscricoes' ? open ? 'authCheck' : 'authLock' : 'calendar'}/>{item.category === 'inscricoes' ? open ? 'Inscrições abertas' : 'Inscrições encerradas' : comp.rodada_atual ? 'Rodada ' + comp.rodada_atual : 'Programação'}</div>
-      {item.category === 'inscricoes' && open && <button type="button" className="cpm-button cpm-button-primary" onClick={() => onNav('subscription', comp.id)}><CpmIcon name="ticket"/>Inscrever time<CpmIcon name="arrow"/></button>}
+    {comp && item.category === 'comunicado' && <section className="cpm-editorial-context" aria-label="Competição relacionada">
+      <div className="cpm-editorial-context-name"><span><CpmIcon name="matchBell"/></span><h2>{compName}</h2></div>
+      <div className="cpm-editorial-context-status"><CpmIcon name="calendar"/>{comp.rodada_atual ? 'Rodada ' + comp.rodada_atual : 'Programação'}</div>
     </section>}
     {children}
     {destination && <button type="button" className="cpm-editorial-destination" onClick={() => onNav(destination.page, destination.id)}><CpmIcon name={destination.icon}/><span>{destination.label}</span><CpmIcon name="arrow"/></button>}

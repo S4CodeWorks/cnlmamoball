@@ -10,7 +10,7 @@ export const NAV_ITEMS = [
 
 export function resolveActive(page: Page): string | null {
   if (['home', 'tournaments', 'jogos', 'news', 'more'].includes(page)) return page;
-  if (['profile', 'saved', 'subscription', 'rules', 'support', 'search', 'admin', 'settings'].includes(page)) return 'more';
+  if (['profile', 'saved', 'rules', 'support', 'search', 'admin', 'settings'].includes(page)) return 'more';
   if (page === 'match') return 'jogos';
   if (page === 'club') return 'tournaments';
   if (page === 'article') return 'news';

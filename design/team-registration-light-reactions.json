@@ -1,0 +1,431 @@
+[
+  {
+    "source": "104:3442",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:3442\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:3448\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:3703",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:3703\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:3711\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:3863",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:3863\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:3869\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:4097",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:4097\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:4105\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:4412",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:4412\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:4437\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:4510",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:4510\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:4660\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:4764",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:4764\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:4789\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:4862",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:4862\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:5012\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:5109",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:5109\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:5157\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:5223",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:5223\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:5420\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:5533",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:5533\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:5581\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "104:5647",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"104:5647\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"104:5844\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9132",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9132\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9133",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9133\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10010\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9246",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9246\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9443\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "I105:9231;104:3344",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"I105:9231;104:3344\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:11030\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9563",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9563\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9876\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9564",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9564\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10010\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9661",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9661\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10522\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9635",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9635\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10271\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9653",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9653\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10188\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9662",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9662\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10445\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "I105:9646;104:3361",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"I105:9646;104:3361\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10105\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "I105:9652;104:3364",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"I105:9652;104:3364\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10811\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:9876",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:9876\",\"reactions\":[{\"trigger\":{\"type\":\"AFTER_TIMEOUT\",\"timeout\":1},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10077",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10077\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10162",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10162\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10161",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10161\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10245",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10245\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10333",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10333\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10330",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10330\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10369\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10312",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10312\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10420",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10420\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10493",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10493\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10494",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10494\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10522",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10522\",\"reactions\":[{\"trigger\":{\"type\":\"AFTER_TIMEOUT\",\"timeout\":1},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9811\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:10887",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:10887\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9588\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:11080",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:11080\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  },
+  {
+    "source": "105:11079",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"nodeId\":\"105:11079\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+        }
+      ]
+    }
+  }
+]

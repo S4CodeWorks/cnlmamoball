@@ -6,7 +6,6 @@ export const contentType = 'image/png';
 
 const CATEGORY_LABEL: Record<string, string> = {
   noticia: 'Notícia',
-  inscricoes: 'Inscrições abertas',
   comunicado: 'Comunicado',
   resultado: 'Resultado de jogo',
 };

@@ -6,7 +6,7 @@ import type { NewsItem } from '@/lib/types';
 import { pathForPage } from '@/lib/routes';
 
 type Navigate = (page:string,param?:string|number|null)=>void;
-const categories = { noticia:'Notícia', inscricoes:'Inscrições', comunicado:'Comunicado', resultado:'Resultado' };
+const categories = { noticia:'Notícia', comunicado:'Comunicado', resultado:'Resultado' };
 
 function readingTime(news:NewsItem) {
  const text=(news.body||'').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,'').replace(/<[^>]*>|&[^;\s]+;/g,' ').trim();

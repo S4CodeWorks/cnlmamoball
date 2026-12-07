@@ -1,0 +1,19 @@
+{
+  "README.md": "62a441662bd026308334e09935d97a760528cff7b12f7b6b6606d565715e3008",
+  "applied-migration.sql": "152dce6c4790a02c8c27f86167966b2c0603816ab306c840cf991b9c91447fb8",
+  "before/functions.sql": "b47b3a1c39128b35c716dde0eec51b1b3a609c80a053783ea84bbca81e89bce5",
+  "before/metadata.json": "8e6895f8f08bbea2adf7dba1c6ce470c6b94e1e1b1100a250b75b653d3e19c1e",
+  "before/policies.sql": "3e2333b9a7bbf66de33cc6029fc133f9dd09025498b67c34dfd1866183c063ce",
+  "before/rls-review.md": "b4abcb569c7961f309324ebdfc0ec9d873963fccbcc517c95121562c2122ba99",
+  "before/structure.md": "b68ae8cf558c57cd54468a7cee70862333df9f62c82df05a93127262e1671382",
+  "functions.sql": "96a5b425a962ecc383f228dd695f666833cf43e49e63e9ae8ad65e3e366efc16",
+  "grants.sql": "7b03e8e4d01cd6c0bf783e19fc69ad2377e8ede4899e6621415003f224a73056",
+  "metadata.json": "05ddbbd0db7bd2c315cc81ee9ddf429f6d2d49fb01cf4a1fcb06be44a5ac5ee0",
+  "policies.sql": "051d236c8ed7c19342f8aa0fd02108172baf6691f15fec311b67ba89aa7f2039",
+  "rls-review.md": "69210d2d593ea48308222d13ca79d3a813a83b3f0cba463c1469463584a51e71",
+  "structure.md": "e3c6bfb7e979bd7baa3729da8fc5abde3540df7a77cf9628f823e5051e9752c3",
+  "test-results.json": "d8835b99c7aa8f0fe44fea7469a0ab7a0b7851c8850e3026f9dd0f3015d182e2",
+  "tests/security-after.sql": "632071dc4fb2b111c7af5805297171ffa3183d0a880fa06804e23985776fde22",
+  "tests/security-before.sql": "6e41f4bf538b19ee160e44aabad6a5e389623a5beeb682c74b0c3bbcafb61b76",
+  "tests/security-fixtures.sql": "46b20bf88c2a1b1f0d64f685f08f7b9646e4e675610cec2a31c00248a4d30ac8"
+}

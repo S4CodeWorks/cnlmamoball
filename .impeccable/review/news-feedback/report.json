@@ -1,0 +1,768 @@
+{
+  "captures": [
+    {
+      "name": "light-list-1440",
+      "width": 1440,
+      "height": 983,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-1440",
+      "width": 1440,
+      "height": 820,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-1024",
+      "width": 1024,
+      "height": 983,
+      "geometry": {
+        "width": 960,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-1024",
+      "width": 1024,
+      "height": 820,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-2560",
+      "width": 2560,
+      "height": 983,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-2560",
+      "width": 2560,
+      "height": 820,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-768",
+      "width": 768,
+      "height": 987,
+      "geometry": {
+        "width": 720,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-768",
+      "width": 768,
+      "height": 700,
+      "geometry": {
+        "width": 720,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-390",
+      "width": 390,
+      "height": 971,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-390",
+      "width": 390,
+      "height": 732,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-320",
+      "width": 320,
+      "height": 1123,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-320",
+      "width": 320,
+      "height": 820,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-empty-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-filter-empty-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-loading-1440",
+      "width": 1440,
+      "height": 784,
+      "geometry": {
+        "width": 1280,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-missing-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-no-cover-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-no-body-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news2-normal-1440",
+      "width": 1440,
+      "height": 769,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news3-normal-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news3-closed-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news4-normal-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-empty-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-filter-empty-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-list-loading-390",
+      "width": 390,
+      "height": 736,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-missing-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-no-cover-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-no-body-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news1-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news2-normal-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news3-normal-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news3-closed-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-article-news4-normal-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-long-list-320",
+      "width": 320,
+      "height": 1323,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-long-article-320",
+      "width": 320,
+      "height": 980,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-320",
+      "width": 320,
+      "height": 1000,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-768",
+      "width": 768,
+      "height": 1000,
+      "geometry": {
+        "width": 720,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-1024",
+      "width": 1024,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-undo-2560",
+      "width": 2560,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-success-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-restored-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-copied-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-pending-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-error-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-warning-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-info-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-long-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-success-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-restored-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-copied-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-pending-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-error-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-warning-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-info-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-feedback-long-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-320",
+      "width": 320,
+      "height": 1000,
+      "geometry": {
+        "width": 288,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-768",
+      "width": 768,
+      "height": 1000,
+      "geometry": {
+        "width": 720,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-1024",
+      "width": 1024,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-undo-2560",
+      "width": 2560,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-success-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-restored-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-copied-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-pending-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-error-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-warning-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-info-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-long-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-success-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-restored-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-copied-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-pending-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-error-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-warning-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-info-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-feedback-long-1440",
+      "width": 1440,
+      "height": 1000,
+      "geometry": {
+        "width": 832,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "light-selector-open-390",
+      "width": 390,
+      "height": 971,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    },
+    {
+      "name": "dark-save-error-real-operation-390",
+      "width": 390,
+      "height": 1000,
+      "geometry": {
+        "width": 358,
+        "font": "Manrope, sans-serif"
+      }
+    }
+  ],
+  "checks": [
+    "Category filtering/counts, keyboard menu Escape/focus return, correct article and related match navigation",
+    "Intercepted authenticated storage: pending, failure rollback, retry, removal and real restoration; no production writes",
+    "Clipboard confirms after successful copy; native sharing cancellation stays silent",
+    "Hover pauses dismissal, success expires, persistent error blocks queued arrivals, focused Escape dismisses",
+    "Guest declined storage keeps session state and truthful acknowledgement"
+  ],
+  "errors": []
+}

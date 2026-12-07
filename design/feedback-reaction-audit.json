@@ -1,0 +1,486 @@
+[
+  {
+    "source": "I84:22685;84:15866",
+    "destination": "84:22698",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22685;84:15866",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22698",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22723;84:15913",
+    "destination": "84:22738",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22723;84:15913",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22738",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "84:22710",
+    "destination": "84:22721",
+    "delay": 1600,
+    "native": {
+      "nodeId": "84:22710",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 1600
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22721",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "84:22738",
+    "destination": "84:22749",
+    "delay": 1200,
+    "native": {
+      "nodeId": "84:22738",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 1200
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22749",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22685;84:15862",
+    "destination": "84:22761",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22685;84:15862",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22761",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22700;84:15875",
+    "destination": "84:22761",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22700;84:15875",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22761",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22723;84:15909",
+    "destination": "84:22761",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22723;84:15909",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22761",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22751;84:15852",
+    "destination": "84:22761",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22751;84:15852",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22761",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22773;84:16101",
+    "destination": "84:22786",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22773;84:16101",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22786",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22811;84:16148",
+    "destination": "84:22826",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22811;84:16148",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22826",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "84:22798",
+    "destination": "84:22809",
+    "delay": 1600,
+    "native": {
+      "nodeId": "84:22798",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 1600
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22809",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "84:22826",
+    "destination": "84:22837",
+    "delay": 1200,
+    "native": {
+      "nodeId": "84:22826",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "AFTER_TIMEOUT",
+            "timeout": 1200
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22837",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22773;84:16097",
+    "destination": "84:22849",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22773;84:16097",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22849",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22788;84:16110",
+    "destination": "84:22849",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22788;84:16110",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22849",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22811;84:16144",
+    "destination": "84:22849",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22811;84:16144",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22849",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "I84:22839;84:16087",
+    "destination": "84:22849",
+    "delay": null,
+    "native": {
+      "nodeId": "I84:22839;84:16087",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "84:22849",
+              "navigation": "NAVIGATE",
+              "transition": {
+                "type": "DISSOLVE",
+                "easing": {
+                  "type": "EASE_OUT"
+                },
+                "duration": 0.11999999731779099
+              },
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

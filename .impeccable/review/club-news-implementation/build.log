@@ -1,0 +1,40 @@
+
+> cpm-mamoball@1.0.0 build
+> next build
+
+▲ Next.js 16.2.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.7s
+  Running TypeScript ...
+  Finished TypeScript in 10.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/10) ...
+  Generating static pages using 7 workers (2/10) 
+  Generating static pages using 7 workers (4/10) 
+  Generating static pages using 7 workers (7/10) 
+✓ Generating static pages using 7 workers (10/10) in 406ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /admin
+├ ƒ /api/notify
+├ ○ /avisos
+├ ƒ /avisos/[id]
+├ ƒ /clube/[id]
+├ ƒ /clube/-/opengraph-image
+├ ○ /entrar
+├ ƒ /noticia/[id]
+├ ƒ /noticia/-/opengraph-image
+├ ○ /noticias
+├ ƒ /partida/[id]
+├ ƒ /partida/-/opengraph-image
+└ ○ /salvos
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

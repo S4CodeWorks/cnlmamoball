@@ -1,17 +1,25 @@
 import { supabase } from './supabase';
 
-export type NoticeDestination = 'jogos' | 'tournaments' | 'club' | 'article' | 'subscription' | 'rules' | 'saved';
+export type NoticeDestination = 'jogos' | 'tournaments' | 'club' | 'article' | 'rules' | 'saved';
 export interface Announcement {
  id:string; title:string; excerpt:string; body:string; destination:NoticeDestination|null;
  destination_id:string|null; published_at:string|null; created_at:string; created_by:string|null;
 }
+type AnnouncementRow = Omit<Announcement, 'destination'> & { destination: NoticeDestination | 'subscription' | null };
+
+function rowToAnnouncement(row: AnnouncementRow): Announcement {
+ if (row.destination === 'subscription') return { ...row, destination: null, destination_id: null };
+ const { destination, ...notice } = row;
+ return { ...notice, destination };
+}
+
 export async function fetchAnnouncements(staff=false,signal?:AbortSignal):Promise<Announcement[]> {
  const rows:Announcement[]=[];
  for(let offset=0;;offset+=200){
   let q=supabase.from('announcements').select('*').order('published_at',{ascending:false,nullsFirst:false}).order('id').range(offset,offset+199);
   if(!staff)q=q.not('published_at','is',null).lte('published_at',new Date().toISOString());
   if(signal)q=q.abortSignal(signal);
-  const {data,error}=await q;if(error)throw error;rows.push(...(data??[]) as Announcement[]);if((data?.length??0)<200)return rows;
+  const {data,error}=await q;if(error)throw error;rows.push(...((data ?? []) as AnnouncementRow[]).map(rowToAnnouncement));if((data?.length??0)<200)return rows;
  }
 }
 export async function fetchAnnouncementReads(userId:string,signal?:AbortSignal){

@@ -2,7 +2,8 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 const assets = {
- registrationClipboard:'registration/104-3318', registrationRoster:'registration/109-11450', registrationCaptain:'registration/109-11489', registrationTag:'registration/109-11493', registrationHash:'registration/104-3330', registrationMention:'registration/109-11507', registrationEdit:'registration/104-3321', registrationTrash:'registration/104-3324', registrationPlus:'registration/104-3327', registrationSend:'registration/109-11496', registrationUndo:'registration/109-11499', registrationLock:'registration/109-11503',
+ settingsSun:'settings/112-19003', settingsDevice:'settings/112-19007', settingsLogout:'settings/112-19010',
+ registrationEdit:'registration/104-3321', registrationTrash:'registration/104-3324',
  feedbackProgress: 'feedback-progress',
  matchAssist: 'match/64-42513', matchShare: 'match/21-24682', matchBell: 'match/21-24678', matchBall: 'match/21-24674',
  authMail: 'auth/54-8007', authLock: 'auth/54-8011', authEye: 'auth/54-8015', authEyeOff: 'auth/54-8018',

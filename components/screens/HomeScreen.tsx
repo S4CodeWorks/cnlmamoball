@@ -6,43 +6,39 @@ import { useData } from '@/contexts/DataContext';
 import { CpmAction, CpmIcon, CpmPopover, type CpmIconName } from '@/components/ui/CpmUi';
 import { Crest } from '@/components/ui/Crest';
 import { HomeNews } from '@/components/ui/HomeNews';
-import { fetchMatches, fetchStandings, fetchMatchesForCompetitions, fetchApprovedInscricoesForCompetitions, type Competition, type Inscricao } from '@/lib/db';
+import { fetchMatches, fetchStandings, fetchMatchesForCompetitions, type Competition } from '@/lib/db';
 import { buildHomeFeed, type FeaturedMoment } from '@/lib/homeFeed';
 import type { Match, Standing } from '@/lib/types';
 import { matchDate } from '@/lib/matchDate';
 export { matchDate } from '@/lib/matchDate';
 
 interface Props { onNav:(page:string,param?:string|number|null,extra?:string|null)=>void; }
-interface FeedData { matches:Match[]; standings:Standing[]; inscricoes:Inscricao[]; }
-const EMPTY: FeedData = {matches:[],standings:[],inscricoes:[]};
-function ago(iso:string|null) {
- if(!iso||Number.isNaN(Date.parse(iso)))return 'Inscrição aprovada';
- const minutes=Math.max(0,Math.floor((Date.now()-Date.parse(iso))/60000));
- return minutes<1?'Aprovado agora':minutes<60?'Aprovado há '+minutes+'min':minutes<1440?'Aprovado há '+Math.floor(minutes/60)+'h':'Aprovado há '+Math.floor(minutes/1440)+'d';
-}
+interface FeedData { matches:Match[]; standings:Standing[]; }
+const EMPTY: FeedData = {matches:[],standings:[]};
 function Team({id}:{id:string}) {
  const {clubById}=useData();const club=clubById(id);
  return <div className="cpm-feature-team"><div className="cpm-feature-emblem"><Crest id={id} size={50} height={56}/></div><span>{club?.nome||'Clube a definir'}</span></div>;
 }
 function Feature({moment,onNav}:{moment:FeaturedMoment;onNav:Props['onNav']}) {
  if(moment.kind==='none')return <FeatureState kind="empty" onRetry={()=>onNav('tournaments')}/>;
- const approval=moment.kind==='inscricao',scheduled=moment.kind==='upcoming',match=!approval?moment.match:null;
- const date=match?matchDate(match):null;
- const draw=!approval&&!scheduled&&!match?.is_wo&&match?.scoreH!=null&&match?.scoreA!=null&&match.scoreH===match.scoreA;
- const status=approval?'Novo time':scheduled?'Agendado':match?.is_wo?'W.O.':draw?'Empate':'Final';
- return <article className={'cpm-feature '+(approval?'cpm-feature-approved':scheduled?'cpm-feature-upcoming':'cpm-feature-result')} aria-label={approval?'Time aprovado':scheduled?'Próximo jogo em destaque':'Resultado em destaque'}>
+ const scheduled = moment.kind === 'upcoming';
+ const { match } = moment;
+ const date = matchDate(match);
+ const draw = !scheduled && !match.is_wo && match.scoreH != null && match.scoreA != null && match.scoreH === match.scoreA;
+ const status = scheduled ? 'Agendado' : match.is_wo ? 'W.O.' : draw ? 'Empate' : 'Final';
+ return <article className={'cpm-feature '+(scheduled?'cpm-feature-upcoming':'cpm-feature-result')} aria-label={scheduled?'Próximo jogo em destaque':'Resultado em destaque'}>
   <div className="cpm-feature-context"><div className="cpm-feature-competition"><CpmIcon name="eventTrophy"/><h2>{moment.competition.nome}</h2></div><span className="cpm-feature-state"><CpmIcon name={scheduled?'calendar':'eventCheck'}/><span>{status}</span></span></div>
-  {approval?<div className="cpm-approved-team"><span className="cpm-team-initials">{moment.inscricao.tag}</span><div><h3>{moment.inscricao.nome}</h3><p><CpmIcon name="check"/>Inscrição aprovada</p></div></div>:<div className="cpm-feature-match">
-   <Team id={moment.match.home}/>
-   <div className="cpm-feature-score" aria-label={scheduled?'Agendamento':match?.is_wo?'W.O.':String(match?.scoreH??'—')+' a '+String(match?.scoreA??'—')}>
-    {scheduled?<><span className="cpm-schedule-day">{date?.day} {date?.month==='DATA'?'':date?.month}</span><span className="cpm-schedule-time">{date?.time}</span>{date?.weekday&&<span className="cpm-caption">{date.weekday}</span>}</>:match?.is_wo?<span>W.O.</span>:<span>{match?.scoreH??'—'} – {match?.scoreA??'—'}</span>}
-   </div><Team id={moment.match.away}/>
-  </div>}
+  <div className="cpm-feature-match">
+   <Team id={match.home}/>
+   <div className="cpm-feature-score" aria-label={scheduled?'Agendamento':match.is_wo?'W.O.':String(match.scoreH??'—')+' a '+String(match.scoreA??'—')}>
+    {scheduled?<><span className="cpm-schedule-day">{date.day} {date.month==='DATA'?'':date.month}</span><span className="cpm-schedule-time">{date.time}</span>{date.weekday&&<span className="cpm-caption">{date.weekday}</span>}</>:match.is_wo?<span>W.O.</span>:<span>{match.scoreH??'—'} – {match.scoreA??'—'}</span>}
+   </div><Team id={match.away}/>
+  </div>
   <div className="cpm-feature-divider"/>
   <div className="cpm-feature-footer"><div className="cpm-event-metadata">
-   {!approval&&!scheduled&&<div className="cpm-event-calendar"><span>{date?.day}</span><span>{date?.month}</span></div>}
-   <div className="cpm-event-detail">{approval?<span>{ago(moment.inscricao.reviewed_at)}</span>:<><span>{match?.rodada?'Rodada '+match.rodada:match?.stage||'Rodada a definir'}</span>{!scheduled&&<span className="cpm-caption cpm-event-time"><CpmIcon name="eventClock"/>{date?.time}</span>}</>}</div>
-  </div><CpmAction primary onClick={()=>approval?onNav('tournaments',moment.competition.id):onNav('match',moment.match.id)}>{approval?'Ver competição':scheduled?'Ver confronto':'Ver partida'}<CpmIcon name="eventArrow"/></CpmAction></div>
+   {!scheduled&&<div className="cpm-event-calendar"><span>{date.day}</span><span>{date.month}</span></div>}
+   <div className="cpm-event-detail"><span>{match.rodada?'Rodada '+match.rodada:match.stage||'Rodada a definir'}</span>{!scheduled&&<span className="cpm-caption cpm-event-time"><CpmIcon name="eventClock"/>{date.time}</span>}</div>
+  </div><CpmAction primary onClick={()=>onNav('match',match.id)}>{scheduled?'Ver confronto':'Ver partida'}<CpmIcon name="eventArrow"/></CpmAction></div>
  </article>;
 }
 function FeatureState({kind,onRetry}:{kind:'loading'|'error'|'empty';onRetry:()=>void}) {
@@ -92,8 +88,8 @@ export function HomeScreen({onNav}:Props) {
   if(!needsFetch)return;
   let cancelled=false;
   const timer=setTimeout(()=>{if(!cancelled){cancelled=true;setResource({key,data:EMPTY,error:'Não foi possível carregar.'});}},12000);
-  const query=hasFavorites?Promise.all([fetchMatchesForCompetitions(favIds),fetchStandings(favIds[0]),fetchApprovedInscricoesForCompetitions(favIds)]):Promise.all([fetchMatches(selectedId!),fetchStandings(selectedId!),Promise.resolve([] as Inscricao[])]);
-  query.then(([matches,standings,inscricoes])=>{if(!cancelled)setResource({key,data:{matches,standings,inscricoes},error:null});}).catch(()=>{if(!cancelled)setResource({key,data:EMPTY,error:'Não foi possível carregar.'});}).finally(()=>clearTimeout(timer));
+  const query=hasFavorites?Promise.all([fetchMatchesForCompetitions(favIds),fetchStandings(favIds[0])]):Promise.all([fetchMatches(selectedId!),fetchStandings(selectedId!)]);
+  query.then(([matches,standings])=>{if(!cancelled)setResource({key,data:{matches,standings},error:null});}).catch(()=>{if(!cancelled)setResource({key,data:EMPTY,error:'Não foi possível carregar.'});}).finally(()=>clearTimeout(timer));
   return()=>{cancelled=true;clearTimeout(timer);};
   // key captures the actual ordered competition IDs and retry attempt.
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -101,11 +97,11 @@ export function HomeScreen({onNav}:Props) {
  const current=resource?.key===key?resource:null;
  const loading=data.initialLoad||(needsFetch&&!current);
  const error=data.error||(needsFetch?current?.error:null);
- const feedData=needsFetch?current?.data??EMPTY:{matches:data.matches,standings:data.standings,inscricoes:[]};
- const feed=useMemo(()=>buildHomeFeed({competitions,matches:feedData.matches,approvedInscricoes:hasFavorites?feedData.inscricoes:[]}),[competitions,feedData.matches,feedData.inscricoes,hasFavorites]);
+ const feedData=needsFetch?current?.data??EMPTY:{matches:data.matches,standings:data.standings};
+ const feed=useMemo(()=>buildHomeFeed({competitions,matches:feedData.matches}),[competitions,feedData.matches]);
  const competition=competitions.find(c=>c.id===(hasFavorites?favIds[0]:selectedId));
  const retryLoad=()=>{if(needsFetch)setRetry(value=>value+1);if(data.error||!needsFetch)data.refresh();};
- const featureKey=loading?'loading':error?'error':feed.featured.kind==='none'?'empty':feed.featured.kind==='inscricao'?'approval:'+feed.featured.inscricao.id:feed.featured.kind+':'+feed.featured.match.id;
+ const featureKey=loading?'loading':error?'error':feed.featured.kind==='none'?'empty':feed.featured.kind+':'+feed.featured.match.id;
  return <div className="cpm-home">
   <h1 className="cpm-sr-only">Jogos, resultados e classificação CPM MamoBall</h1>
   <div className="cpm-home-context">{hasFavorites?<div className="cpm-saved-context"><CpmIcon name="bookmark"/><span>Competições salvas</span><span className="cpm-saved-count">{favIds.length}</span></div>:<div className="cpm-competition-controls">

@@ -1,0 +1,3148 @@
+{
+  "figwrightSnapshot": 2,
+  "nodeId": "111:6667",
+  "capturedAt": "2026-10-11T03:08:54.514Z",
+  "context": {
+    "nodes": [
+      {
+        "id": "111:6667",
+        "name": "Inscrição · Dark · 1440 · Enviada / Dark",
+        "type": "FRAME",
+        "x": 3142,
+        "y": 5200,
+        "width": 1440,
+        "height": 748,
+        "layout": {
+          "mode": "VERTICAL",
+          "paddingTop": 0,
+          "paddingRight": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "itemSpacing": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "layoutWrap": "NO_WRAP",
+          "strokesIncludedInLayout": true
+        },
+        "constraints": {
+          "horizontal": "MIN",
+          "vertical": "MIN"
+        },
+        "clipsContent": true,
+        "boundVariables": {
+          "itemSpacing": [
+            "VariableID:2:22"
+          ],
+          "paddingLeft": [
+            "VariableID:2:22"
+          ],
+          "paddingTop": [
+            "VariableID:2:22"
+          ],
+          "paddingRight": [
+            "VariableID:2:22"
+          ],
+          "paddingBottom": [
+            "VariableID:2:22"
+          ],
+          "fills": [
+            "VariableID:2:79"
+          ]
+        },
+        "fill": "fill_g6yfam",
+        "children": [
+          {
+            "id": "111:6668",
+            "name": "Header / CPM",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 88,
+            "strokeWeight": "mixed",
+            "strokeWeights": {
+              "top": 0,
+              "right": 0,
+              "bottom": 1,
+              "left": 0
+            },
+            "strokeAlign": "INSIDE",
+            "layout": {
+              "mode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingRight": 32,
+              "paddingBottom": 0,
+              "paddingLeft": 32,
+              "itemSpacing": 8,
+              "primaryAxisAlignItems": "CENTER",
+              "counterAxisAlignItems": "CENTER",
+              "layoutWrap": "NO_WRAP",
+              "strokesIncludedInLayout": true
+            },
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "FIXED",
+            "layoutAlign": "STRETCH",
+            "clipsContent": false,
+            "boundVariables": {
+              "itemSpacing": [
+                "VariableID:2:24"
+              ],
+              "paddingLeft": [
+                "VariableID:2:28"
+              ],
+              "paddingTop": [
+                "VariableID:2:22"
+              ],
+              "paddingRight": [
+                "VariableID:2:28"
+              ],
+              "paddingBottom": [
+                "VariableID:2:22"
+              ],
+              "fills": [
+                "VariableID:2:80"
+              ],
+              "strokes": [
+                "VariableID:2:87"
+              ]
+            },
+            "componentProperties": {
+              "Layout": {
+                "type": "VARIANT",
+                "value": "Desktop"
+              },
+              "Account": {
+                "type": "VARIANT",
+                "value": "Guest"
+              }
+            },
+            "mainComponentId": "8:6824",
+            "mainComponent": {
+              "id": "8:6824",
+              "name": "Layout=Desktop, Account=Guest",
+              "key": "705aaf2e4f0c7c0a6ff59af64a0531d5c7424e54",
+              "componentSetId": "8:6823",
+              "componentSetName": "Header / CPM"
+            },
+            "fill": "fill_1vdm7fv",
+            "stroke": "stroke_1mckdsb",
+            "children": [
+              {
+                "id": "I111:6668;8:6825",
+                "name": "Content / max 1280",
+                "type": "FRAME",
+                "x": 80,
+                "y": -0.5,
+                "width": 1280,
+                "height": 88,
+                "fills": [],
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "itemSpacing": 24,
+                  "primaryAxisAlignItems": "SPACE_BETWEEN",
+                  "counterAxisAlignItems": "CENTER",
+                  "layoutWrap": "NO_WRAP",
+                  "strokesIncludedInLayout": true
+                },
+                "layoutSizingHorizontal": "FILL",
+                "layoutSizingVertical": "FIXED",
+                "layoutAlign": "STRETCH",
+                "maxWidth": 1280,
+                "clipsContent": true,
+                "boundVariables": {
+                  "itemSpacing": [
+                    "VariableID:2:27"
+                  ],
+                  "paddingLeft": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingTop": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingRight": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingBottom": [
+                    "VariableID:2:22"
+                  ],
+                  "maxWidth": [
+                    "VariableID:2:74"
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "I111:6668;8:6826",
+                    "name": "Brand / Desktop lockup",
+                    "type": "INSTANCE",
+                    "x": 0,
+                    "y": 8,
+                    "width": 201,
+                    "height": 72,
+                    "fills": [],
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "itemSpacing": 8,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "HUG",
+                    "layoutSizingVertical": "FIXED",
+                    "clipsContent": false,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:24"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:22"
+                      ]
+                    },
+                    "mainComponentId": "8:6697",
+                    "mainComponent": {
+                      "id": "8:6697",
+                      "name": "Brand / Desktop lockup",
+                      "key": "5205380b92f07eaa87ff9b6a2efd0ee00a7235ee"
+                    },
+                    "children": [
+                      {
+                        "id": "I111:6668;8:6826;8:6698",
+                        "name": "Brand / Official logo",
+                        "type": "INSTANCE",
+                        "x": 0,
+                        "y": 0,
+                        "width": 72,
+                        "height": 72,
+                        "layoutSizingHorizontal": "FIXED",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "mainComponentId": "2:108",
+                        "mainComponent": {
+                          "id": "2:108",
+                          "name": "Brand / Official logo",
+                          "key": "371c40d34fecb8eeb543c11f4339fd6d98a05be8"
+                        },
+                        "fill": "fill_16zfsl5",
+                        "children": [
+                          {
+                            "id": "I111:6668;8:6826;8:6698;2:107",
+                            "name": "CPM / Official logo · original JPG",
+                            "type": "RECTANGLE",
+                            "x": 0,
+                            "y": 0,
+                            "width": 72,
+                            "height": 72,
+                            "constraints": {
+                              "horizontal": "SCALE",
+                              "vertical": "SCALE"
+                            },
+                            "fill": "fill_1r7ub26"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6826;8:6699",
+                        "name": "Name and league",
+                        "type": "FRAME",
+                        "x": 80,
+                        "y": 14,
+                        "width": 121,
+                        "height": 44,
+                        "fills": [],
+                        "layout": {
+                          "mode": "VERTICAL",
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "itemSpacing": 0,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "MIN",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "HUG",
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ]
+                        },
+                        "children": [
+                          {
+                            "id": "I111:6668;8:6826;8:6700",
+                            "name": "CPM MamoBall",
+                            "type": "TEXT",
+                            "x": 0,
+                            "y": 0,
+                            "width": 121,
+                            "height": 28,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "CPM MamoBall",
+                            "styleIds": {
+                              "text": "S:cf9ea3d4fc6355a51063396ad6778ec956074140"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:50"
+                              ],
+                              "fontFamily": [
+                                "VariableID:4:2929"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:45"
+                              ]
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_uhr8uu"
+                          },
+                          {
+                            "id": "I111:6668;8:6826;8:6701",
+                            "name": "Campeonato Paulista",
+                            "type": "TEXT",
+                            "x": 0,
+                            "y": 28,
+                            "width": 119,
+                            "height": 16,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Campeonato Paulista",
+                            "styleIds": {
+                              "text": "S:dd3e53afd1a443d9aa33abeace318c6bd90ff2d5"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:84"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:47"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:42"
+                              ]
+                            },
+                            "fill": "fill_jx8es1",
+                            "textStyle": "text_njfkum"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "I111:6668;8:6827",
+                    "name": "Primary navigation",
+                    "type": "FRAME",
+                    "x": 426.5,
+                    "y": 22,
+                    "width": 445,
+                    "height": 44,
+                    "fills": [],
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "itemSpacing": 4,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "HUG",
+                    "layoutSizingVertical": "FIXED",
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:23"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:22"
+                      ],
+                      "height": [
+                        "VariableID:2:75"
+                      ]
+                    },
+                    "children": [
+                      {
+                        "id": "I111:6668;8:6828",
+                        "name": "Início",
+                        "type": "INSTANCE",
+                        "x": 0,
+                        "y": 0,
+                        "width": 67,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:4": {
+                            "type": "TEXT",
+                            "value": "Início"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6707",
+                        "mainComponent": {
+                          "id": "8:6707",
+                          "name": "State=Default",
+                          "key": "e12caadc4719f1ec3fae1a5acd6a4fbaeee32d48",
+                          "componentSetId": "8:6706",
+                          "componentSetName": "Navigation / Item"
+                        },
+                        "children": [
+                          {
+                            "id": "I111:6668;8:6828;8:6708",
+                            "name": "Início",
+                            "type": "TEXT",
+                            "x": 16,
+                            "y": 12,
+                            "width": 35,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Início",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "componentPropertyReferences": {
+                              "characters": "Label#2:4"
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6829",
+                        "name": "Jogos",
+                        "type": "INSTANCE",
+                        "x": 71,
+                        "y": 0,
+                        "width": 72,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:4": {
+                            "type": "TEXT",
+                            "value": "Jogos"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6707",
+                        "mainComponent": {
+                          "id": "8:6707",
+                          "name": "State=Default",
+                          "key": "e12caadc4719f1ec3fae1a5acd6a4fbaeee32d48",
+                          "componentSetId": "8:6706",
+                          "componentSetName": "Navigation / Item"
+                        },
+                        "deduped": true,
+                        "textOverrides": [
+                          {
+                            "name": "Início",
+                            "characters": "Jogos"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6830",
+                        "name": "Classificação",
+                        "type": "INSTANCE",
+                        "x": 147,
+                        "y": 0,
+                        "width": 121,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:4": {
+                            "type": "TEXT",
+                            "value": "Classificação"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6707",
+                        "mainComponent": {
+                          "id": "8:6707",
+                          "name": "State=Default",
+                          "key": "e12caadc4719f1ec3fae1a5acd6a4fbaeee32d48",
+                          "componentSetId": "8:6706",
+                          "componentSetName": "Navigation / Item"
+                        },
+                        "deduped": true,
+                        "textOverrides": [
+                          {
+                            "name": "Início",
+                            "characters": "Classificação"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6831",
+                        "name": "Notícias",
+                        "type": "INSTANCE",
+                        "x": 272,
+                        "y": 0,
+                        "width": 86,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:4": {
+                            "type": "TEXT",
+                            "value": "Notícias"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6707",
+                        "mainComponent": {
+                          "id": "8:6707",
+                          "name": "State=Default",
+                          "key": "e12caadc4719f1ec3fae1a5acd6a4fbaeee32d48",
+                          "componentSetId": "8:6706",
+                          "componentSetName": "Navigation / Item"
+                        },
+                        "deduped": true,
+                        "textOverrides": [
+                          {
+                            "name": "Início",
+                            "characters": "Notícias"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6832",
+                        "name": "Mais",
+                        "type": "INSTANCE",
+                        "x": 362,
+                        "y": 0,
+                        "width": 83,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 12,
+                          "paddingBottom": 0,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ]
+                        },
+                        "componentProperties": {
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6974",
+                        "mainComponent": {
+                          "id": "8:6974",
+                          "name": "State=Default",
+                          "key": "fd00ac1168a793023b076a727bf27c8e38ff054f",
+                          "componentSetId": "8:6973",
+                          "componentSetName": "Navigation / More"
+                        },
+                        "children": [
+                          {
+                            "id": "I111:6668;8:6832;8:6975",
+                            "name": "Mais",
+                            "type": "TEXT",
+                            "x": 12,
+                            "y": 12,
+                            "width": 31,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Mais",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_f1n477"
+                          },
+                          {
+                            "id": "I111:6668;8:6832;8:6976",
+                            "name": "Icon / registration-chevron · Dark",
+                            "type": "INSTANCE",
+                            "x": 51,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5166",
+                            "mainComponent": {
+                              "id": "111:5166",
+                              "name": "Icon / registration-chevron · Dark",
+                              "key": "39f9e1b3256bafb06964a2be2596b1735bdf6f5a"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6668;8:6832;8:6976;111:5167",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 5,
+                                "y": 7.5,
+                                "width": 10,
+                                "height": 5,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "I111:6668;8:6833",
+                    "name": "Search and account",
+                    "type": "FRAME",
+                    "x": 1097,
+                    "y": 22,
+                    "width": 183,
+                    "height": 44,
+                    "fills": [],
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "itemSpacing": 12,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "HUG",
+                    "layoutSizingVertical": "FIXED",
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:25"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:22"
+                      ],
+                      "height": [
+                        "VariableID:2:75"
+                      ]
+                    },
+                    "children": [
+                      {
+                        "id": "I111:6668;8:6834",
+                        "name": "Buscar",
+                        "type": "INSTANCE",
+                        "x": 0,
+                        "y": 0,
+                        "width": 98,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 12,
+                          "paddingBottom": 0,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "fills": [
+                            "VariableID:2:82"
+                          ]
+                        },
+                        "componentProperties": {
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6945",
+                        "mainComponent": {
+                          "id": "8:6945",
+                          "name": "State=Default",
+                          "key": "2a36caec2f87f79f40e5e4072cb4767e8e328f88",
+                          "componentSetId": "8:6944",
+                          "componentSetName": "Search / Desktop"
+                        },
+                        "fill": "fill_1lhawfu",
+                        "children": [
+                          {
+                            "id": "I111:6668;8:6834;8:6946",
+                            "name": "Icon / registration-search · Dark",
+                            "type": "INSTANCE",
+                            "x": 12,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5159",
+                            "mainComponent": {
+                              "id": "111:5159",
+                              "name": "Icon / registration-search · Dark",
+                              "key": "c4e302ac64f182cddc311d2e4271b7be4bb74311"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6668;8:6834;8:6946;111:5160",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 3.3333334922790527,
+                                "y": 3.3333334922790527,
+                                "width": 10.833333015441895,
+                                "height": 10.833333015441895,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              },
+                              {
+                                "id": "I111:6668;8:6834;8:6946;111:5161",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 13.333333015441895,
+                                "y": 13.333333015441895,
+                                "width": 3.3333332538604736,
+                                "height": 3.3333332538604736,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "I111:6668;8:6834;8:6947",
+                            "name": "Buscar",
+                            "type": "TEXT",
+                            "x": 40,
+                            "y": 12,
+                            "width": 46,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Buscar",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I111:6668;8:6835",
+                        "name": "Entrar",
+                        "type": "INSTANCE",
+                        "x": 110,
+                        "y": 0,
+                        "width": 73,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "fills": [
+                            "VariableID:2:89"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:10": {
+                            "type": "TEXT",
+                            "value": "Entrar"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6720",
+                        "mainComponent": {
+                          "id": "8:6720",
+                          "name": "State=Default",
+                          "key": "491ecab419faff888172b60dd7e4d83104fc45c5",
+                          "componentSetId": "8:6719",
+                          "componentSetName": "Action / Primary"
+                        },
+                        "deduped": true,
+                        "textOverrides": [
+                          {
+                            "name": "Entrar",
+                            "characters": "Entrar"
+                          }
+                        ],
+                        "fill": "fill_19zce09"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "111:6669",
+            "name": "Content gutter",
+            "type": "FRAME",
+            "x": 0,
+            "y": 88,
+            "width": 1440,
+            "height": 660,
+            "fills": [],
+            "layout": {
+              "mode": "VERTICAL",
+              "paddingTop": 32,
+              "paddingRight": 80,
+              "paddingBottom": 32,
+              "paddingLeft": 80,
+              "itemSpacing": 24,
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "CENTER",
+              "layoutWrap": "NO_WRAP",
+              "strokesIncludedInLayout": true
+            },
+            "layoutSizingHorizontal": "FILL",
+            "layoutSizingVertical": "HUG",
+            "layoutAlign": "STRETCH",
+            "clipsContent": true,
+            "boundVariables": {
+              "itemSpacing": [
+                "VariableID:2:27"
+              ],
+              "paddingTop": [
+                "VariableID:2:28"
+              ],
+              "paddingBottom": [
+                "VariableID:2:28"
+              ]
+            },
+            "children": [
+              {
+                "id": "111:6670",
+                "name": "Inscrição / content",
+                "type": "FRAME",
+                "x": 240,
+                "y": 32,
+                "width": 960,
+                "height": 596,
+                "fills": [],
+                "layout": {
+                  "mode": "VERTICAL",
+                  "paddingTop": 0,
+                  "paddingRight": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "itemSpacing": 24,
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "MIN",
+                  "layoutWrap": "NO_WRAP",
+                  "strokesIncludedInLayout": true
+                },
+                "layoutSizingHorizontal": "FILL",
+                "layoutSizingVertical": "HUG",
+                "layoutAlign": "STRETCH",
+                "maxWidth": 960,
+                "clipsContent": true,
+                "boundVariables": {
+                  "itemSpacing": [
+                    "VariableID:2:27"
+                  ],
+                  "paddingLeft": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingTop": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingRight": [
+                    "VariableID:2:22"
+                  ],
+                  "paddingBottom": [
+                    "VariableID:2:22"
+                  ]
+                },
+                "children": [
+                  {
+                    "id": "111:6671",
+                    "name": "Voltar",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 0,
+                    "width": 91,
+                    "height": 44,
+                    "cornerRadius": 12,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 12,
+                      "paddingRight": 12,
+                      "paddingBottom": 12,
+                      "paddingLeft": 12,
+                      "itemSpacing": 8,
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "HUG",
+                    "layoutSizingVertical": "HUG",
+                    "minHeight": 44,
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:24"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:25"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:25"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:25"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:25"
+                      ],
+                      "topLeftRadius": [
+                        "VariableID:2:32"
+                      ],
+                      "topRightRadius": [
+                        "VariableID:2:32"
+                      ],
+                      "bottomLeftRadius": [
+                        "VariableID:2:32"
+                      ],
+                      "bottomRightRadius": [
+                        "VariableID:2:32"
+                      ],
+                      "fills": [
+                        "VariableID:2:92"
+                      ]
+                    },
+                    "fill": "fill_tdtch4",
+                    "children": [
+                      {
+                        "id": "111:6672",
+                        "name": "Icon / registration-back · Dark",
+                        "type": "INSTANCE",
+                        "x": 12,
+                        "y": 12,
+                        "width": 20,
+                        "height": 20,
+                        "layoutSizingHorizontal": "FIXED",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": true,
+                        "mainComponentId": "111:5157",
+                        "mainComponent": {
+                          "id": "111:5157",
+                          "name": "Icon / registration-back · Dark",
+                          "key": "5aa22c15232da34812a11882e875c87ae20758ef"
+                        },
+                        "fill": "fill_16zfsl5",
+                        "children": [
+                          {
+                            "id": "I111:6672;111:5158",
+                            "name": "Vector",
+                            "type": "VECTOR",
+                            "x": 3.3333332538604736,
+                            "y": 5,
+                            "width": 13.333333015441895,
+                            "height": 10,
+                            "fills": [],
+                            "strokeWeight": 1.7999999523162842,
+                            "strokeAlign": "CENTER",
+                            "strokeCap": "ROUND",
+                            "strokeJoin": "ROUND",
+                            "constraints": {
+                              "horizontal": "SCALE",
+                              "vertical": "SCALE"
+                            },
+                            "boundVariables": {
+                              "strokes": [
+                                "VariableID:2:84"
+                              ]
+                            },
+                            "stroke": "fill_jx8es1"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6673",
+                        "name": "Voltar",
+                        "type": "TEXT",
+                        "x": 40,
+                        "y": 12,
+                        "width": 39,
+                        "height": 20,
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "HUG",
+                        "characters": "Voltar",
+                        "styleIds": {
+                          "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                        },
+                        "boundVariables": {
+                          "fills": [
+                            "VariableID:2:93"
+                          ],
+                          "lineHeight": [
+                            "VariableID:2:48"
+                          ],
+                          "fontFamily": [
+                            "VariableID:2:55"
+                          ],
+                          "fontSize": [
+                            "VariableID:2:43"
+                          ]
+                        },
+                        "fill": "fill_1o1iywn",
+                        "textStyle": "text_f1n477"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "111:6674",
+                    "name": "Heading + competition",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 68,
+                    "width": 960,
+                    "height": 44,
+                    "fills": [],
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "itemSpacing": 16,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "FILL",
+                    "layoutSizingVertical": "HUG",
+                    "layoutAlign": "STRETCH",
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:26"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:22"
+                      ]
+                    },
+                    "children": [
+                      {
+                        "id": "111:6675",
+                        "name": "Inscrever time",
+                        "type": "TEXT",
+                        "x": 0,
+                        "y": 2,
+                        "width": 773,
+                        "height": 40,
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutGrow": 1,
+                        "characters": "Inscrever time",
+                        "textAutoResize": "HEIGHT",
+                        "styleIds": {
+                          "text": "S:5a694d6a01c8f2d9ca99a83a8664fb6ad9fb732c"
+                        },
+                        "boundVariables": {
+                          "fills": [
+                            "VariableID:2:83"
+                          ],
+                          "lineHeight": [
+                            "VariableID:2:51"
+                          ],
+                          "fontFamily": [
+                            "VariableID:4:2929"
+                          ],
+                          "fontSize": [
+                            "VariableID:2:46"
+                          ]
+                        },
+                        "fill": "fill_1sw46nm",
+                        "textStyle": "text_1ozj29v"
+                      },
+                      {
+                        "id": "111:6676",
+                        "name": "Liga Paulista 2026",
+                        "type": "FRAME",
+                        "x": 789,
+                        "y": 0,
+                        "width": 171,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 12,
+                          "paddingRight": 12,
+                          "paddingBottom": 12,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "CENTER",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "HUG",
+                        "minHeight": 44,
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:25"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "fills": [
+                            "VariableID:2:92"
+                          ]
+                        },
+                        "fill": "fill_tdtch4",
+                        "children": [
+                          {
+                            "id": "111:6677",
+                            "name": "Icon / registration-trophy · Dark",
+                            "type": "INSTANCE",
+                            "x": 12,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5173",
+                            "mainComponent": {
+                              "id": "111:5173",
+                              "name": "Icon / registration-trophy · Dark",
+                              "key": "c1a857eaf632fab16691205ae08006244da1ecf2"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6677;111:5174",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 6.6666669845581055,
+                                "y": 2.500000238418579,
+                                "width": 6.666666507720947,
+                                "height": 9.166666030883789,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              },
+                              {
+                                "id": "I111:6677;111:5175",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 3.3333334922790527,
+                                "y": 4.1666669845581055,
+                                "width": 13.333333015441895,
+                                "height": 13.333333015441895,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "111:6678",
+                            "name": "Liga Paulista 2026",
+                            "type": "TEXT",
+                            "x": 40,
+                            "y": 12,
+                            "width": 119,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Liga Paulista 2026",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:93"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1o1iywn",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "111:6679",
+                    "name": "Progress",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 136,
+                    "width": 960,
+                    "height": 44,
+                    "fills": [],
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "paddingTop": 0,
+                      "paddingRight": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "itemSpacing": 8,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "CENTER",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "FILL",
+                    "layoutSizingVertical": "HUG",
+                    "layoutAlign": "STRETCH",
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:24"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:22"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:22"
+                      ]
+                    },
+                    "children": [
+                      {
+                        "id": "111:6680",
+                        "name": "Lista",
+                        "type": "FRAME",
+                        "x": 0,
+                        "y": 0,
+                        "width": 296,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 12,
+                          "paddingRight": 12,
+                          "paddingBottom": 12,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutGrow": 1,
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:25"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "fills": [
+                            "VariableID:7:6679"
+                          ]
+                        },
+                        "fill": "fill_lpb706",
+                        "children": [
+                          {
+                            "id": "111:6681",
+                            "name": "Icon / registration-check · Dark",
+                            "type": "INSTANCE",
+                            "x": 12,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5168",
+                            "mainComponent": {
+                              "id": "111:5168",
+                              "name": "Icon / registration-check · Dark",
+                              "key": "53bcaa57fa5140a4cd56f6bfe390d2565a411737"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6681;111:5169",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 4.1666669845581055,
+                                "y": 5,
+                                "width": 11.666666030883789,
+                                "height": 8.333333015441895,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "111:6682",
+                            "name": "Lista",
+                            "type": "TEXT",
+                            "x": 40,
+                            "y": 12,
+                            "width": 32,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Lista",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:84"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_jx8es1",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6683",
+                        "name": "Icon / registration-arrow · Dark",
+                        "type": "INSTANCE",
+                        "x": 304,
+                        "y": 12,
+                        "width": 20,
+                        "height": 20,
+                        "layoutSizingHorizontal": "FIXED",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": true,
+                        "mainComponentId": "111:5164",
+                        "mainComponent": {
+                          "id": "111:5164",
+                          "name": "Icon / registration-arrow · Dark",
+                          "key": "935702daa0515dfe4ee6f9e0a5b8481cd3beaf76"
+                        },
+                        "fill": "fill_16zfsl5",
+                        "children": [
+                          {
+                            "id": "I111:6683;111:5165",
+                            "name": "Vector",
+                            "type": "VECTOR",
+                            "x": 4.1666669845581055,
+                            "y": 5.833333492279053,
+                            "width": 11.666666030883789,
+                            "height": 8.333333015441895,
+                            "fills": [],
+                            "strokeWeight": 1.4999998807907104,
+                            "strokeAlign": "CENTER",
+                            "strokeCap": "ROUND",
+                            "strokeJoin": "ROUND",
+                            "constraints": {
+                              "horizontal": "SCALE",
+                              "vertical": "SCALE"
+                            },
+                            "boundVariables": {
+                              "strokes": [
+                                "VariableID:2:83"
+                              ]
+                            },
+                            "stroke": "fill_1sw46nm"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6684",
+                        "name": "Elenco",
+                        "type": "FRAME",
+                        "x": 332,
+                        "y": 0,
+                        "width": 296,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 12,
+                          "paddingRight": 12,
+                          "paddingBottom": 12,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutGrow": 1,
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:25"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "fills": [
+                            "VariableID:7:6679"
+                          ]
+                        },
+                        "fill": "fill_lpb706",
+                        "children": [
+                          {
+                            "id": "111:6685",
+                            "name": "Icon / registration-check · Dark",
+                            "type": "INSTANCE",
+                            "x": 12,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5168",
+                            "mainComponent": {
+                              "id": "111:5168",
+                              "name": "Icon / registration-check · Dark",
+                              "key": "53bcaa57fa5140a4cd56f6bfe390d2565a411737"
+                            },
+                            "deduped": true,
+                            "fill": "fill_16zfsl5"
+                          },
+                          {
+                            "id": "111:6686",
+                            "name": "Elenco",
+                            "type": "TEXT",
+                            "x": 40,
+                            "y": 12,
+                            "width": 45,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Elenco",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:84"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_jx8es1",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6687",
+                        "name": "Icon / registration-arrow · Dark",
+                        "type": "INSTANCE",
+                        "x": 636,
+                        "y": 12,
+                        "width": 20,
+                        "height": 20,
+                        "layoutSizingHorizontal": "FIXED",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": true,
+                        "mainComponentId": "111:5164",
+                        "mainComponent": {
+                          "id": "111:5164",
+                          "name": "Icon / registration-arrow · Dark",
+                          "key": "935702daa0515dfe4ee6f9e0a5b8481cd3beaf76"
+                        },
+                        "deduped": true,
+                        "fill": "fill_16zfsl5"
+                      },
+                      {
+                        "id": "111:6688",
+                        "name": "Envio",
+                        "type": "FRAME",
+                        "x": 664,
+                        "y": 0,
+                        "width": 296,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 12,
+                          "paddingRight": 12,
+                          "paddingBottom": 12,
+                          "paddingLeft": 12,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutGrow": 1,
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:25"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:32"
+                          ],
+                          "fills": [
+                            "VariableID:2:92"
+                          ]
+                        },
+                        "fill": "fill_tdtch4",
+                        "children": [
+                          {
+                            "id": "111:6689",
+                            "name": "Icon / registration-check · Dark",
+                            "type": "INSTANCE",
+                            "x": 12,
+                            "y": 12,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5168",
+                            "mainComponent": {
+                              "id": "111:5168",
+                              "name": "Icon / registration-check · Dark",
+                              "key": "53bcaa57fa5140a4cd56f6bfe390d2565a411737"
+                            },
+                            "deduped": true,
+                            "fill": "fill_16zfsl5"
+                          },
+                          {
+                            "id": "111:6690",
+                            "name": "Envio",
+                            "type": "TEXT",
+                            "x": 40,
+                            "y": 12,
+                            "width": 36,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Envio",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:93"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1o1iywn",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "111:6691",
+                    "name": "Submission / success",
+                    "type": "FRAME",
+                    "x": 0,
+                    "y": 204,
+                    "width": 960,
+                    "height": 392,
+                    "cornerRadius": 16,
+                    "layout": {
+                      "mode": "VERTICAL",
+                      "paddingTop": 32,
+                      "paddingRight": 32,
+                      "paddingBottom": 32,
+                      "paddingLeft": 32,
+                      "itemSpacing": 24,
+                      "primaryAxisAlignItems": "MIN",
+                      "counterAxisAlignItems": "MIN",
+                      "layoutWrap": "NO_WRAP",
+                      "strokesIncludedInLayout": true
+                    },
+                    "layoutSizingHorizontal": "FILL",
+                    "layoutSizingVertical": "HUG",
+                    "layoutAlign": "STRETCH",
+                    "clipsContent": true,
+                    "boundVariables": {
+                      "itemSpacing": [
+                        "VariableID:2:27"
+                      ],
+                      "paddingLeft": [
+                        "VariableID:2:28"
+                      ],
+                      "paddingTop": [
+                        "VariableID:2:28"
+                      ],
+                      "paddingRight": [
+                        "VariableID:2:28"
+                      ],
+                      "paddingBottom": [
+                        "VariableID:2:28"
+                      ],
+                      "topLeftRadius": [
+                        "VariableID:2:33"
+                      ],
+                      "topRightRadius": [
+                        "VariableID:2:33"
+                      ],
+                      "bottomLeftRadius": [
+                        "VariableID:2:33"
+                      ],
+                      "bottomRightRadius": [
+                        "VariableID:2:33"
+                      ],
+                      "fills": [
+                        "VariableID:7:6679"
+                      ]
+                    },
+                    "fill": "fill_lpb706",
+                    "children": [
+                      {
+                        "id": "111:6692",
+                        "name": "Status mark",
+                        "type": "FRAME",
+                        "x": 32,
+                        "y": 32,
+                        "width": 52,
+                        "height": 52,
+                        "cornerRadius": 16,
+                        "layout": {
+                          "mode": "VERTICAL",
+                          "paddingTop": 16,
+                          "paddingRight": 16,
+                          "paddingBottom": 16,
+                          "paddingLeft": 16,
+                          "itemSpacing": 0,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "MIN",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "HUG",
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:26"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:33"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:33"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:33"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:33"
+                          ],
+                          "fills": [
+                            "VariableID:2:92"
+                          ]
+                        },
+                        "fill": "fill_tdtch4",
+                        "children": [
+                          {
+                            "id": "111:6693",
+                            "name": "Icon / registration-check · Dark",
+                            "type": "INSTANCE",
+                            "x": 16,
+                            "y": 16,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5168",
+                            "mainComponent": {
+                              "id": "111:5168",
+                              "name": "Icon / registration-check · Dark",
+                              "key": "53bcaa57fa5140a4cd56f6bfe390d2565a411737"
+                            },
+                            "deduped": true,
+                            "fill": "fill_16zfsl5"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6694",
+                        "name": "Inscrição enviada",
+                        "type": "TEXT",
+                        "x": 32,
+                        "y": 108,
+                        "width": 896,
+                        "height": 40,
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutAlign": "STRETCH",
+                        "characters": "Inscrição enviada",
+                        "textAutoResize": "HEIGHT",
+                        "styleIds": {
+                          "text": "S:5a694d6a01c8f2d9ca99a83a8664fb6ad9fb732c"
+                        },
+                        "boundVariables": {
+                          "fills": [
+                            "VariableID:2:83"
+                          ],
+                          "lineHeight": [
+                            "VariableID:2:51"
+                          ],
+                          "fontFamily": [
+                            "VariableID:4:2929"
+                          ],
+                          "fontSize": [
+                            "VariableID:2:46"
+                          ]
+                        },
+                        "fill": "fill_1sw46nm",
+                        "textStyle": "text_1ozj29v"
+                      },
+                      {
+                        "id": "111:6695",
+                        "name": "Real Crime · RC",
+                        "type": "FRAME",
+                        "x": 32,
+                        "y": 172,
+                        "width": 896,
+                        "height": 32,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "itemSpacing": 12,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutAlign": "STRETCH",
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:25"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ]
+                        },
+                        "children": [
+                          {
+                            "id": "111:6696",
+                            "name": "Icon / registration-shield · Dark",
+                            "type": "INSTANCE",
+                            "x": 0,
+                            "y": 6,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5152",
+                            "mainComponent": {
+                              "id": "111:5152",
+                              "name": "Icon / registration-shield · Dark",
+                              "key": "bda0c1389f0f13d6e2c0def3d5912bca301592a1"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6696;111:5153",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 3.3333332538604736,
+                                "y": 2.5,
+                                "width": 13.333333015441895,
+                                "height": 15.416666984558105,
+                                "fills": [],
+                                "strokeWeight": 1.7999999523162842,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:84"
+                                  ]
+                                },
+                                "stroke": "fill_jx8es1"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "111:6697",
+                            "name": "Real Crime · RC",
+                            "type": "TEXT",
+                            "x": 32,
+                            "y": 0,
+                            "width": 150,
+                            "height": 32,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Real Crime · RC",
+                            "styleIds": {
+                              "text": "S:48d537e5c76438555977e7e694058fb9173c5e98"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:3:1132"
+                              ],
+                              "fontFamily": [
+                                "VariableID:4:2929"
+                              ],
+                              "fontSize": [
+                                "VariableID:3:1131"
+                              ]
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_1wfchkh"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6698",
+                        "name": "Status facts",
+                        "type": "FRAME",
+                        "x": 32,
+                        "y": 228,
+                        "width": 896,
+                        "height": 20,
+                        "fills": [],
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "itemSpacing": 16,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutAlign": "STRETCH",
+                        "clipsContent": true,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ]
+                        },
+                        "children": [
+                          {
+                            "id": "111:6699",
+                            "name": "Icon / registration-roster · Dark",
+                            "type": "INSTANCE",
+                            "x": 0,
+                            "y": 0,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:4769",
+                            "mainComponent": {
+                              "id": "111:4769",
+                              "name": "Icon / registration-roster · Dark",
+                              "key": "fa37a121625f86d23e5fda4e5b218ff5a96d07f1"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6699;111:4770",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 5,
+                                "y": 3.5,
+                                "width": 5,
+                                "height": 5,
+                                "fills": [],
+                                "strokeWeight": 1.5,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              },
+                              {
+                                "id": "I111:6699;111:4771",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 2.5,
+                                "y": 3.799999952316284,
+                                "width": 15.000123023986816,
+                                "height": 13.199999809265137,
+                                "fills": [],
+                                "strokeWeight": 1.5,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "111:6700",
+                            "name": "8 jogadores",
+                            "type": "TEXT",
+                            "x": 36,
+                            "y": 0,
+                            "width": 78,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "8 jogadores",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:83"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1sw46nm",
+                            "textStyle": "text_f1n477"
+                          },
+                          {
+                            "id": "111:6701",
+                            "name": "Icon / registration-clock · Dark",
+                            "type": "INSTANCE",
+                            "x": 130,
+                            "y": 0,
+                            "width": 20,
+                            "height": 20,
+                            "layoutSizingHorizontal": "FIXED",
+                            "layoutSizingVertical": "FIXED",
+                            "clipsContent": true,
+                            "mainComponentId": "111:5170",
+                            "mainComponent": {
+                              "id": "111:5170",
+                              "name": "Icon / registration-clock · Dark",
+                              "key": "1cf9442d3c4f16a9446454e51250d5a353ff98ee"
+                            },
+                            "fill": "fill_16zfsl5",
+                            "children": [
+                              {
+                                "id": "I111:6701;111:5171",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 2.500000238418579,
+                                "y": 2.500000238418579,
+                                "width": 15,
+                                "height": 15,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              },
+                              {
+                                "id": "I111:6701;111:5172",
+                                "name": "Vector",
+                                "type": "VECTOR",
+                                "x": 10,
+                                "y": 5.833333492279053,
+                                "width": 2.5,
+                                "height": 5.8333330154418945,
+                                "fills": [],
+                                "strokeWeight": 1.4999998807907104,
+                                "strokeAlign": "CENTER",
+                                "strokeCap": "ROUND",
+                                "strokeJoin": "ROUND",
+                                "constraints": {
+                                  "horizontal": "SCALE",
+                                  "vertical": "SCALE"
+                                },
+                                "boundVariables": {
+                                  "strokes": [
+                                    "VariableID:2:83"
+                                  ]
+                                },
+                                "stroke": "fill_1sw46nm"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "111:6702",
+                            "name": "Em análise",
+                            "type": "TEXT",
+                            "x": 166,
+                            "y": 0,
+                            "width": 70,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Em análise",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:93"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "fill": "fill_1o1iywn",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "111:6703",
+                        "name": "Liga Paulista 2026",
+                        "type": "TEXT",
+                        "x": 32,
+                        "y": 272,
+                        "width": 896,
+                        "height": 20,
+                        "layoutSizingHorizontal": "FILL",
+                        "layoutSizingVertical": "HUG",
+                        "layoutAlign": "STRETCH",
+                        "characters": "Liga Paulista 2026",
+                        "textAutoResize": "HEIGHT",
+                        "styleIds": {
+                          "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                        },
+                        "boundVariables": {
+                          "fills": [
+                            "VariableID:2:84"
+                          ],
+                          "lineHeight": [
+                            "VariableID:2:48"
+                          ],
+                          "fontFamily": [
+                            "VariableID:2:55"
+                          ],
+                          "fontSize": [
+                            "VariableID:2:43"
+                          ]
+                        },
+                        "fill": "fill_jx8es1",
+                        "textStyle": "text_f1n477"
+                      },
+                      {
+                        "id": "111:6704",
+                        "name": "Ver jogos",
+                        "type": "INSTANCE",
+                        "x": 32,
+                        "y": 316,
+                        "width": 93,
+                        "height": 44,
+                        "cornerRadius": 12,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "paddingTop": 0,
+                          "paddingRight": 16,
+                          "paddingBottom": 0,
+                          "paddingLeft": 16,
+                          "itemSpacing": 8,
+                          "primaryAxisAlignItems": "MIN",
+                          "counterAxisAlignItems": "CENTER",
+                          "layoutWrap": "NO_WRAP",
+                          "strokesIncludedInLayout": true
+                        },
+                        "layoutSizingHorizontal": "HUG",
+                        "layoutSizingVertical": "FIXED",
+                        "clipsContent": false,
+                        "boundVariables": {
+                          "itemSpacing": [
+                            "VariableID:2:24"
+                          ],
+                          "paddingLeft": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingTop": [
+                            "VariableID:2:22"
+                          ],
+                          "paddingRight": [
+                            "VariableID:2:26"
+                          ],
+                          "paddingBottom": [
+                            "VariableID:2:22"
+                          ],
+                          "height": [
+                            "VariableID:2:75"
+                          ],
+                          "topLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "topRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomLeftRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "bottomRightRadius": [
+                            "VariableID:2:76"
+                          ],
+                          "fills": [
+                            "VariableID:2:89"
+                          ]
+                        },
+                        "componentProperties": {
+                          "Label#2:10": {
+                            "type": "TEXT",
+                            "value": "Ver jogos"
+                          },
+                          "State": {
+                            "type": "VARIANT",
+                            "value": "Default"
+                          }
+                        },
+                        "mainComponentId": "8:6720",
+                        "mainComponent": {
+                          "id": "8:6720",
+                          "name": "State=Default",
+                          "key": "491ecab419faff888172b60dd7e4d83104fc45c5",
+                          "componentSetId": "8:6719",
+                          "componentSetName": "Action / Primary"
+                        },
+                        "fill": "fill_19zce09",
+                        "children": [
+                          {
+                            "id": "I111:6704;8:6721",
+                            "name": "Entrar",
+                            "type": "TEXT",
+                            "x": 16,
+                            "y": 12,
+                            "width": 61,
+                            "height": 20,
+                            "layoutSizingHorizontal": "HUG",
+                            "layoutSizingVertical": "HUG",
+                            "characters": "Ver jogos",
+                            "styleIds": {
+                              "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2"
+                            },
+                            "boundVariables": {
+                              "fills": [
+                                "VariableID:2:85"
+                              ],
+                              "lineHeight": [
+                                "VariableID:2:48"
+                              ],
+                              "fontFamily": [
+                                "VariableID:2:55"
+                              ],
+                              "fontSize": [
+                                "VariableID:2:43"
+                              ]
+                            },
+                            "componentPropertyReferences": {
+                              "characters": "Label#2:10"
+                            },
+                            "fill": "fill_ot2k69",
+                            "textStyle": "text_f1n477"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variables": {
+      "VariableID:2:22": {
+        "name": "space/0",
+        "type": "FLOAT"
+      },
+      "VariableID:2:79": {
+        "name": "surface/page",
+        "type": "COLOR"
+      },
+      "VariableID:2:24": {
+        "name": "space/2",
+        "type": "FLOAT"
+      },
+      "VariableID:2:28": {
+        "name": "space/8",
+        "type": "FLOAT"
+      },
+      "VariableID:2:80": {
+        "name": "surface/header",
+        "type": "COLOR"
+      },
+      "VariableID:2:87": {
+        "name": "border/subtle",
+        "type": "COLOR"
+      },
+      "VariableID:2:27": {
+        "name": "space/6",
+        "type": "FLOAT"
+      },
+      "VariableID:2:74": {
+        "name": "layout/content-max",
+        "type": "FLOAT"
+      },
+      "VariableID:2:83": {
+        "name": "text/primary",
+        "type": "COLOR"
+      },
+      "VariableID:2:50": {
+        "name": "type/line/brand",
+        "type": "FLOAT"
+      },
+      "VariableID:4:2929": {
+        "name": "type/family/display",
+        "type": "STRING"
+      },
+      "VariableID:2:45": {
+        "name": "type/size/brand",
+        "type": "FLOAT"
+      },
+      "VariableID:2:84": {
+        "name": "text/secondary",
+        "type": "COLOR"
+      },
+      "VariableID:2:47": {
+        "name": "type/line/caption",
+        "type": "FLOAT"
+      },
+      "VariableID:2:55": {
+        "name": "type/family",
+        "type": "STRING"
+      },
+      "VariableID:2:42": {
+        "name": "type/size/caption",
+        "type": "FLOAT"
+      },
+      "VariableID:2:23": {
+        "name": "space/1",
+        "type": "FLOAT"
+      },
+      "VariableID:2:75": {
+        "name": "control/min-height",
+        "type": "FLOAT"
+      },
+      "VariableID:2:26": {
+        "name": "space/4",
+        "type": "FLOAT"
+      },
+      "VariableID:2:76": {
+        "name": "control/radius",
+        "type": "FLOAT"
+      },
+      "VariableID:2:48": {
+        "name": "type/line/label",
+        "type": "FLOAT"
+      },
+      "VariableID:2:43": {
+        "name": "type/size/label",
+        "type": "FLOAT"
+      },
+      "VariableID:2:25": {
+        "name": "space/3",
+        "type": "FLOAT"
+      },
+      "VariableID:2:82": {
+        "name": "surface/subtle",
+        "type": "COLOR"
+      },
+      "VariableID:2:89": {
+        "name": "action/primary",
+        "type": "COLOR"
+      },
+      "VariableID:2:32": {
+        "name": "radius/md",
+        "type": "FLOAT"
+      },
+      "VariableID:2:92": {
+        "name": "nav/active-bg",
+        "type": "COLOR"
+      },
+      "VariableID:2:93": {
+        "name": "nav/active-text",
+        "type": "COLOR"
+      },
+      "VariableID:2:51": {
+        "name": "type/line/title",
+        "type": "FLOAT"
+      },
+      "VariableID:2:46": {
+        "name": "type/size/title",
+        "type": "FLOAT"
+      },
+      "VariableID:7:6679": {
+        "name": "surface/card",
+        "type": "COLOR"
+      },
+      "VariableID:2:33": {
+        "name": "radius/lg",
+        "type": "FLOAT"
+      },
+      "VariableID:3:1132": {
+        "name": "type/line/section",
+        "type": "FLOAT"
+      },
+      "VariableID:3:1131": {
+        "name": "type/size/section",
+        "type": "FLOAT"
+      },
+      "VariableID:2:85": {
+        "name": "text/on-action",
+        "type": "COLOR"
+      }
+    },
+    "globalVars": {
+      "styles": {
+        "fill_g6yfam": [
+          {
+            "type": "SOLID",
+            "color": "#0C1017"
+          }
+        ],
+        "fill_1vdm7fv": [
+          {
+            "type": "SOLID",
+            "color": "#111824"
+          }
+        ],
+        "stroke_1mckdsb": [
+          {
+            "type": "SOLID",
+            "color": "#33445B"
+          }
+        ],
+        "fill_16zfsl5": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "visible": false
+          }
+        ],
+        "fill_1r7ub26": [
+          {
+            "type": "IMAGE",
+            "scaleMode": "FILL"
+          }
+        ],
+        "fill_1sw46nm": [
+          {
+            "type": "SOLID",
+            "color": "#EDF2F9"
+          }
+        ],
+        "text_uhr8uu": {
+          "fontFamily": "Barlow Condensed",
+          "fontStyle": "SemiBold",
+          "fontSize": 24,
+          "lineHeight": {
+            "value": 28,
+            "unit": "PIXELS"
+          }
+        },
+        "fill_jx8es1": [
+          {
+            "type": "SOLID",
+            "color": "#B8C4D6"
+          }
+        ],
+        "text_njfkum": {
+          "fontFamily": "Manrope",
+          "fontStyle": "Regular",
+          "fontSize": 12,
+          "fontVariationSettings": {
+            "wght": 400
+          },
+          "lineHeight": {
+            "value": 16,
+            "unit": "PIXELS"
+          }
+        },
+        "text_f1n477": {
+          "fontFamily": "Manrope",
+          "fontStyle": "Medium",
+          "fontSize": 14,
+          "fontVariationSettings": {
+            "wght": 500
+          },
+          "lineHeight": {
+            "value": 20,
+            "unit": "PIXELS"
+          }
+        },
+        "fill_1lhawfu": [
+          {
+            "type": "SOLID",
+            "color": "#202D40"
+          }
+        ],
+        "fill_19zce09": [
+          {
+            "type": "SOLID",
+            "color": "#7BAAFF"
+          }
+        ],
+        "fill_tdtch4": [
+          {
+            "type": "SOLID",
+            "color": "#203F6A"
+          }
+        ],
+        "fill_1o1iywn": [
+          {
+            "type": "SOLID",
+            "color": "#C5DCFF"
+          }
+        ],
+        "text_1ozj29v": {
+          "fontFamily": "Barlow Condensed",
+          "fontStyle": "SemiBold",
+          "fontSize": 32,
+          "lineHeight": {
+            "value": 40,
+            "unit": "PIXELS"
+          }
+        },
+        "fill_lpb706": [
+          {
+            "type": "SOLID",
+            "color": "#151E2B"
+          }
+        ],
+        "text_1wfchkh": {
+          "fontFamily": "Barlow Condensed",
+          "fontStyle": "SemiBold",
+          "fontSize": 28,
+          "lineHeight": {
+            "value": 32,
+            "unit": "PIXELS"
+          }
+        },
+        "fill_ot2k69": [
+          {
+            "type": "SOLID",
+            "color": "#0B1628"
+          }
+        ]
+      }
+    },
+    "metrics": {
+      "nodeCount": 73,
+      "maxDepth": 7,
+      "styleCount": 18,
+      "tokenCount": 35,
+      "inlineSizeKb": 50.83,
+      "dedupedSizeKb": 43.1
+    }
+  }
+}

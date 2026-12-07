@@ -1,0 +1,270 @@
+{
+  "componentSet": {
+    "ok": true,
+    "nodeId": "110:12506",
+    "name": "Inscrição / Captain correction",
+    "type": "COMPONENT_SET"
+  },
+  "variants": {
+    "Default": {
+      "component": "110:12490",
+      "button": "110:12488",
+      "label": "110:12489"
+    },
+    "Hover": {
+      "component": "110:12495",
+      "button": "110:12493",
+      "label": "110:12494"
+    },
+    "Focus": {
+      "component": "110:12500",
+      "button": "110:12498",
+      "label": "110:12499"
+    },
+    "Disabled": {
+      "component": "110:12505",
+      "button": "110:12503",
+      "label": "110:12504"
+    }
+  },
+  "changes": [
+    {
+      "id": "104:3532",
+      "parent": "104:3510",
+      "root": "104:3448",
+      "instance": "110:12507",
+      "button": "I110:12507;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "104:3950",
+      "parent": "104:3928",
+      "root": "104:3869",
+      "instance": "110:12511",
+      "button": "I110:12511;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "104:4487",
+      "parent": "104:4469",
+      "root": "104:4437",
+      "instance": "110:12515",
+      "button": "I110:12515;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "104:4839",
+      "parent": "104:4821",
+      "root": "104:4789",
+      "instance": "110:12519",
+      "button": "I110:12519;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "104:5200",
+      "parent": "104:5182",
+      "root": "104:5157",
+      "instance": "110:12523",
+      "button": "I110:12523;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "104:5624",
+      "parent": "104:5606",
+      "root": "104:5581",
+      "instance": "110:12527",
+      "button": "I110:12527;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:6888",
+      "parent": "105:6866",
+      "root": "105:6820",
+      "instance": "110:12531",
+      "button": "I110:12531;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:7117",
+      "parent": "105:7095",
+      "root": "105:7049",
+      "instance": "110:12535",
+      "button": "I110:12535;110:12503",
+      "state": "Disabled"
+    },
+    {
+      "id": "105:7587",
+      "parent": "105:7565",
+      "root": "105:7503",
+      "instance": "110:12539",
+      "button": "I110:12539;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:7908",
+      "parent": "105:7890",
+      "root": "105:7858",
+      "instance": "110:12543",
+      "button": "I110:12543;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:8143",
+      "parent": "105:8125",
+      "root": "105:8093",
+      "instance": "110:12547",
+      "button": "I110:12547;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:8372",
+      "parent": "105:8354",
+      "root": "105:8322",
+      "instance": "110:12551",
+      "button": "I110:12551;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:8627",
+      "parent": "105:8609",
+      "root": "105:8577",
+      "instance": "110:12555",
+      "button": "I110:12555;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:8904",
+      "parent": "105:8886",
+      "root": "105:8854",
+      "instance": "110:12559",
+      "button": "I110:12559;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:9223",
+      "parent": "105:9205",
+      "root": "105:9180",
+      "instance": "110:12563",
+      "button": "I110:12563;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:9638",
+      "parent": "105:9620",
+      "root": "105:9588",
+      "instance": "110:12567",
+      "button": "I110:12567;110:12488",
+      "state": "Default"
+    },
+    {
+      "id": "105:10572",
+      "parent": "105:10554",
+      "root": "105:10522",
+      "instance": "110:12571",
+      "button": "I110:12571;110:12503",
+      "state": "Disabled"
+    },
+    {
+      "id": "105:10861",
+      "parent": "105:10843",
+      "root": "105:10811",
+      "instance": "110:12575",
+      "button": "I110:12575;110:12488",
+      "state": "Default"
+    }
+  ],
+  "desktopPicker": {
+    "root": "110:12582",
+    "back": "110:12593",
+    "cancel": "110:12644",
+    "choose": "110:12623",
+    "other": "110:12641"
+  },
+  "reactions": [
+    {
+      "nodeId": "I110:12563;110:12488",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"I110:12563;110:12488\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"110:12582\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "I110:12567;110:12488",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"I110:12567;110:12488\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10271\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "I110:12575;110:12488",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"I110:12575;110:12488\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:10271\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "110:12593",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"110:12593\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "110:12644",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"110:12644\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "110:12623",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"nodeId\":\"110:12623\",\"reactions\":[{\"trigger\":{\"type\":\"ON_CLICK\"},\"actions\":[{\"type\":\"NODE\",\"destinationId\":\"105:9180\",\"navigation\":\"NAVIGATE\",\"transition\":{\"type\":\"DISSOLVE\",\"easing\":{\"type\":\"EASE_OUT\"},\"duration\":0.11999999731779099},\"resetVideoPosition\":false,\"resetScrollPosition\":true}]}]}"
+          }
+        ]
+      }
+    }
+  ],
+  "coverage": {
+    "updatedRoots": 18,
+    "nativeSnapshots": 24,
+    "png": 14,
+    "principalWidths": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      2560
+    ]
+  },
+  "componentSetBounds": {
+    "x": 0,
+    "y": 1800,
+    "width": 358,
+    "height": 272
+  }
+}

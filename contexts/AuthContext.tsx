@@ -126,9 +126,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const updateNick = useCallback(async (nick: string) => {
     const { data: { user }, error: authError } = await supabase.auth.getUser();
     if (authError || !user) throw authError ?? new Error('Entre novamente');
-    const { error } = await supabase.from('profiles').update({ nick }).eq('id', user.id);
+    const { data, error } = await supabase.from('profiles').update({ nick }).eq('id', user.id).select('nick,role').single();
     if (error) throw error;
-    setState(s => s.profile ? { ...s, profile: { ...s.profile, nick } } : s);
+    if (!data) throw new Error('Perfil não encontrado');
+    setState(s => ({ ...s, profile: { nick: data.nick, role: data.role } }));
   }, []);
 
   return (

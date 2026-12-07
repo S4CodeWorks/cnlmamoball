@@ -1,0 +1,18 @@
+{
+  "httpStatus": 200,
+  "competitions": [
+    {
+      "id": "cpm-serie-a-2026",
+      "nome": "CPM Serie A",
+      "edicao": "2026",
+      "status": "inscricoes"
+    },
+    {
+      "id": "serie-b-teste-2026",
+      "nome": "serie b teste",
+      "edicao": "2026",
+      "status": "planejado"
+    }
+  ],
+  "scope": "Read-only public competition lookup; no authenticated write."
+}

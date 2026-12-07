@@ -1,0 +1,1541 @@
+{
+  "date": "2026-10-08",
+  "scope": "Figma native action feedback; no runtime/database changes",
+  "pages": [
+    {
+      "ok": true,
+      "nodeId": "84:15701",
+      "name": "Feedback · Components",
+      "type": "PAGE"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:15702",
+      "name": "Feedback · Light",
+      "type": "PAGE"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:15703",
+      "name": "Feedback · Dark",
+      "type": "PAGE"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:15704",
+      "name": "Feedback · Interações",
+      "type": "PAGE"
+    }
+  ],
+  "masters": [
+    {
+      "id": "84:15742",
+      "tx": "84:15736",
+      "act": "84:15737",
+      "close": "84:15739",
+      "spec": {
+        "kind": "Undo",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15752",
+      "tx": "84:15748",
+      "act": null,
+      "close": "84:15749",
+      "spec": {
+        "kind": "Success",
+        "message": "Partida salva",
+        "icon": "2:888"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15762",
+      "tx": "84:15758",
+      "act": null,
+      "close": "84:15759",
+      "spec": {
+        "kind": "Restored",
+        "message": "Item restaurado",
+        "icon": "54:8911"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15776",
+      "tx": "84:15772",
+      "act": null,
+      "close": "84:15773",
+      "spec": {
+        "kind": "Copied",
+        "message": "Link copiado",
+        "icon": "21:24682"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15785",
+      "tx": "84:15782",
+      "act": null,
+      "close": null,
+      "spec": {
+        "kind": "Pending",
+        "message": "Salvando…",
+        "icon": "84:15724",
+        "pending": true
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15798",
+      "tx": "84:15792",
+      "act": "84:15793",
+      "close": "84:15795",
+      "spec": {
+        "kind": "Error",
+        "message": "Não foi possível salvar",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15810",
+      "tx": "84:15804",
+      "act": "84:15805",
+      "close": "84:15807",
+      "spec": {
+        "kind": "Warning",
+        "message": "Permissão bloqueada",
+        "icon": "54:8034",
+        "action": "Ver ajustes"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15820",
+      "tx": "84:15816",
+      "act": null,
+      "close": "84:15817",
+      "spec": {
+        "kind": "Info",
+        "message": "Salvo nesta sessão",
+        "icon": "54:8031"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15832",
+      "tx": "84:15826",
+      "act": "84:15827",
+      "close": "84:15829",
+      "spec": {
+        "kind": "Focus",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer",
+        "focus": true
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15845",
+      "tx": "84:15839",
+      "act": "84:15840",
+      "close": "84:15842",
+      "spec": {
+        "kind": "Long",
+        "message": "Não foi possível restaurar a competição nos seus salvos",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 440,
+      "d": false
+    },
+    {
+      "id": "84:15855",
+      "tx": "84:15851",
+      "act": null,
+      "close": "84:15852",
+      "spec": {
+        "kind": "Success",
+        "message": "Partida salva",
+        "icon": "2:888"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15868",
+      "tx": "84:15861",
+      "act": "84:15866",
+      "close": "84:15862",
+      "spec": {
+        "kind": "Undo",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15878",
+      "tx": "84:15874",
+      "act": null,
+      "close": "84:15875",
+      "spec": {
+        "kind": "Restored",
+        "message": "Item restaurado",
+        "icon": "54:8911"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15892",
+      "tx": "84:15888",
+      "act": null,
+      "close": "84:15889",
+      "spec": {
+        "kind": "Copied",
+        "message": "Link copiado",
+        "icon": "21:24682"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15901",
+      "tx": "84:15898",
+      "act": null,
+      "close": null,
+      "spec": {
+        "kind": "Pending",
+        "message": "Salvando…",
+        "icon": "84:15724",
+        "pending": true
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15915",
+      "tx": "84:15908",
+      "act": "84:15913",
+      "close": "84:15909",
+      "spec": {
+        "kind": "Error",
+        "message": "Não foi possível salvar",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15928",
+      "tx": "84:15921",
+      "act": "84:15926",
+      "close": "84:15922",
+      "spec": {
+        "kind": "Warning",
+        "message": "Permissão bloqueada",
+        "icon": "54:8034",
+        "action": "Ver ajustes"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15938",
+      "tx": "84:15934",
+      "act": null,
+      "close": "84:15935",
+      "spec": {
+        "kind": "Info",
+        "message": "Salvo nesta sessão",
+        "icon": "54:8031"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15951",
+      "tx": "84:15944",
+      "act": "84:15949",
+      "close": "84:15945",
+      "spec": {
+        "kind": "Focus",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer",
+        "focus": true
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15965",
+      "tx": "84:15958",
+      "act": "84:15963",
+      "close": "84:15959",
+      "spec": {
+        "kind": "Long",
+        "message": "Não foi possível restaurar a competição nos seus salvos",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 358,
+      "d": false
+    },
+    {
+      "id": "84:15975",
+      "tx": "84:15971",
+      "act": null,
+      "close": "84:15972",
+      "spec": {
+        "kind": "Success",
+        "message": "Partida salva",
+        "icon": "2:888"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:15987",
+      "tx": "84:15981",
+      "act": "84:15982",
+      "close": "84:15984",
+      "spec": {
+        "kind": "Undo",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:15997",
+      "tx": "84:15993",
+      "act": null,
+      "close": "84:15994",
+      "spec": {
+        "kind": "Restored",
+        "message": "Item restaurado",
+        "icon": "54:8911"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16011",
+      "tx": "84:16007",
+      "act": null,
+      "close": "84:16008",
+      "spec": {
+        "kind": "Copied",
+        "message": "Link copiado",
+        "icon": "21:24682"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16020",
+      "tx": "84:16017",
+      "act": null,
+      "close": null,
+      "spec": {
+        "kind": "Pending",
+        "message": "Salvando…",
+        "icon": "84:15724",
+        "pending": true
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16033",
+      "tx": "84:16027",
+      "act": "84:16028",
+      "close": "84:16030",
+      "spec": {
+        "kind": "Error",
+        "message": "Não foi possível salvar",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16045",
+      "tx": "84:16039",
+      "act": "84:16040",
+      "close": "84:16042",
+      "spec": {
+        "kind": "Warning",
+        "message": "Permissão bloqueada",
+        "icon": "54:8034",
+        "action": "Ver ajustes"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16055",
+      "tx": "84:16051",
+      "act": null,
+      "close": "84:16052",
+      "spec": {
+        "kind": "Info",
+        "message": "Salvo nesta sessão",
+        "icon": "54:8031"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16067",
+      "tx": "84:16061",
+      "act": "84:16062",
+      "close": "84:16064",
+      "spec": {
+        "kind": "Focus",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer",
+        "focus": true
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16080",
+      "tx": "84:16074",
+      "act": "84:16075",
+      "close": "84:16077",
+      "spec": {
+        "kind": "Long",
+        "message": "Não foi possível restaurar a competição nos seus salvos",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 440,
+      "d": true
+    },
+    {
+      "id": "84:16090",
+      "tx": "84:16086",
+      "act": null,
+      "close": "84:16087",
+      "spec": {
+        "kind": "Success",
+        "message": "Partida salva",
+        "icon": "2:888"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16103",
+      "tx": "84:16096",
+      "act": "84:16101",
+      "close": "84:16097",
+      "spec": {
+        "kind": "Undo",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16113",
+      "tx": "84:16109",
+      "act": null,
+      "close": "84:16110",
+      "spec": {
+        "kind": "Restored",
+        "message": "Item restaurado",
+        "icon": "54:8911"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16127",
+      "tx": "84:16123",
+      "act": null,
+      "close": "84:16124",
+      "spec": {
+        "kind": "Copied",
+        "message": "Link copiado",
+        "icon": "21:24682"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16136",
+      "tx": "84:16133",
+      "act": null,
+      "close": null,
+      "spec": {
+        "kind": "Pending",
+        "message": "Salvando…",
+        "icon": "84:15724",
+        "pending": true
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16150",
+      "tx": "84:16143",
+      "act": "84:16148",
+      "close": "84:16144",
+      "spec": {
+        "kind": "Error",
+        "message": "Não foi possível salvar",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16163",
+      "tx": "84:16156",
+      "act": "84:16161",
+      "close": "84:16157",
+      "spec": {
+        "kind": "Warning",
+        "message": "Permissão bloqueada",
+        "icon": "54:8034",
+        "action": "Ver ajustes"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16173",
+      "tx": "84:16169",
+      "act": null,
+      "close": "84:16170",
+      "spec": {
+        "kind": "Info",
+        "message": "Salvo nesta sessão",
+        "icon": "54:8031"
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16186",
+      "tx": "84:16179",
+      "act": "84:16184",
+      "close": "84:16180",
+      "spec": {
+        "kind": "Focus",
+        "message": "Removido dos salvos",
+        "icon": "2:888",
+        "action": "Desfazer",
+        "focus": true
+      },
+      "width": 358,
+      "d": true
+    },
+    {
+      "id": "84:16200",
+      "tx": "84:16193",
+      "act": "84:16198",
+      "close": "84:16194",
+      "spec": {
+        "kind": "Long",
+        "message": "Não foi possível restaurar a competição nos seus salvos",
+        "icon": "54:8028",
+        "action": "Tentar de novo"
+      },
+      "width": 358,
+      "d": true
+    }
+  ],
+  "sets": [
+    {
+      "ok": true,
+      "nodeId": "84:16201",
+      "name": "Feedback / Light / Wide",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:16202",
+      "name": "Feedback / Light / Compact",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:16203",
+      "name": "Feedback / Dark / Wide",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "ok": true,
+      "nodeId": "84:16204",
+      "name": "Feedback / Dark / Compact",
+      "type": "COMPONENT_SET"
+    }
+  ],
+  "boards": [
+    {
+      "root": "84:16206",
+      "d": false,
+      "width": 488,
+      "name": "Salvos e favoritos"
+    },
+    {
+      "root": "84:16322",
+      "d": false,
+      "width": 488,
+      "name": "Avisos e compartilhamento"
+    },
+    {
+      "root": "84:16446",
+      "d": false,
+      "width": 488,
+      "name": "Conta e inscrição"
+    },
+    {
+      "root": "84:16558",
+      "d": false,
+      "width": 488,
+      "name": "Admin · publicações e partidas"
+    },
+    {
+      "root": "84:16660",
+      "d": false,
+      "width": 488,
+      "name": "Admin · clubes e competições"
+    },
+    {
+      "root": "84:16766",
+      "d": false,
+      "width": 488,
+      "name": "Detalhes e limites"
+    },
+    {
+      "root": "84:16933",
+      "d": false,
+      "width": 406,
+      "name": "Salvos e favoritos"
+    },
+    {
+      "root": "84:17054",
+      "d": false,
+      "width": 406,
+      "name": "Avisos e compartilhamento"
+    },
+    {
+      "root": "84:17302",
+      "d": false,
+      "width": 406,
+      "name": "Conta e inscrição"
+    },
+    {
+      "root": "84:17417",
+      "d": false,
+      "width": 406,
+      "name": "Admin · publicações e partidas"
+    },
+    {
+      "root": "84:17519",
+      "d": false,
+      "width": 406,
+      "name": "Admin · clubes e competições"
+    },
+    {
+      "root": "84:17626",
+      "d": false,
+      "width": 406,
+      "name": "Detalhes e limites"
+    },
+    {
+      "root": "84:17740",
+      "d": true,
+      "width": 488,
+      "name": "Salvos e favoritos"
+    },
+    {
+      "root": "84:17856",
+      "d": true,
+      "width": 488,
+      "name": "Avisos e compartilhamento"
+    },
+    {
+      "root": "84:17980",
+      "d": true,
+      "width": 488,
+      "name": "Conta e inscrição"
+    },
+    {
+      "root": "84:18092",
+      "d": true,
+      "width": 488,
+      "name": "Admin · publicações e partidas"
+    },
+    {
+      "root": "84:18194",
+      "d": true,
+      "width": 488,
+      "name": "Admin · clubes e competições"
+    },
+    {
+      "root": "84:18300",
+      "d": true,
+      "width": 488,
+      "name": "Detalhes e limites"
+    },
+    {
+      "root": "84:18411",
+      "d": true,
+      "width": 406,
+      "name": "Salvos e favoritos"
+    },
+    {
+      "root": "84:18532",
+      "d": true,
+      "width": 406,
+      "name": "Avisos e compartilhamento"
+    },
+    {
+      "root": "84:18660",
+      "d": true,
+      "width": 406,
+      "name": "Conta e inscrição"
+    },
+    {
+      "root": "84:18775",
+      "d": true,
+      "width": 406,
+      "name": "Admin · publicações e partidas"
+    },
+    {
+      "root": "84:18877",
+      "d": true,
+      "width": 406,
+      "name": "Admin · clubes e competições"
+    },
+    {
+      "root": "84:18984",
+      "d": true,
+      "width": 406,
+      "name": "Detalhes e limites"
+    },
+    {
+      "root": "84:22918",
+      "d": false,
+      "width": 488,
+      "name": "Interação e formulário"
+    },
+    {
+      "root": "84:22984",
+      "d": false,
+      "width": 406,
+      "name": "Interação e formulário"
+    },
+    {
+      "root": "84:23053",
+      "d": true,
+      "width": 488,
+      "name": "Interação e formulário"
+    },
+    {
+      "root": "84:23119",
+      "d": true,
+      "width": 406,
+      "name": "Interação e formulário"
+    }
+  ],
+  "scenes": [
+    {
+      "root": "84:19295",
+      "toast": "84:19478",
+      "width": 320,
+      "height": 740,
+      "d": false,
+      "kind": "Long",
+      "base": "64:43663"
+    },
+    {
+      "root": "84:19493",
+      "toast": "84:19676",
+      "width": 390,
+      "height": 844,
+      "d": false,
+      "kind": "Undo",
+      "base": "64:43481"
+    },
+    {
+      "root": "84:19689",
+      "toast": "84:19872",
+      "width": 768,
+      "height": 1024,
+      "d": false,
+      "kind": "Success",
+      "base": "64:43845"
+    },
+    {
+      "root": "84:19882",
+      "toast": "84:20200",
+      "width": 1024,
+      "height": 900,
+      "d": false,
+      "kind": "Success",
+      "base": "64:44027"
+    },
+    {
+      "root": "84:20210",
+      "toast": "84:20528",
+      "width": 1440,
+      "height": 1000,
+      "d": false,
+      "kind": "Success",
+      "base": "64:43164"
+    },
+    {
+      "root": "84:20538",
+      "toast": "84:20856",
+      "width": 2560,
+      "height": 1080,
+      "d": false,
+      "kind": "Success",
+      "base": "64:44344"
+    },
+    {
+      "root": "84:20866",
+      "toast": "84:21140",
+      "width": 320,
+      "height": 740,
+      "d": true,
+      "kind": "Long",
+      "base": "65:54009"
+    },
+    {
+      "root": "84:21158",
+      "toast": "84:21341",
+      "width": 390,
+      "height": 844,
+      "d": true,
+      "kind": "Undo",
+      "base": "65:53670"
+    },
+    {
+      "root": "84:21354",
+      "toast": "84:21537",
+      "width": 768,
+      "height": 1024,
+      "d": true,
+      "kind": "Success",
+      "base": "65:54348"
+    },
+    {
+      "root": "84:21547",
+      "toast": "84:21947",
+      "width": 1024,
+      "height": 900,
+      "d": true,
+      "kind": "Success",
+      "base": "65:54687"
+    },
+    {
+      "root": "84:21957",
+      "toast": "84:22345",
+      "width": 1440,
+      "height": 1000,
+      "d": true,
+      "kind": "Success",
+      "base": "65:51836"
+    },
+    {
+      "root": "84:22355",
+      "toast": "84:22673",
+      "width": 2560,
+      "height": 1080,
+      "d": true,
+      "kind": "Success",
+      "base": "65:55279"
+    }
+  ],
+  "stages": [
+    {
+      "root": "84:22683",
+      "toast": "84:22685",
+      "act": "I84:22685;84:15866",
+      "close": "I84:22685;84:15862",
+      "d": false,
+      "kind": "Undo",
+      "name": "Removed"
+    },
+    {
+      "root": "84:22698",
+      "toast": "84:22700",
+      "act": null,
+      "close": "I84:22700;84:15875",
+      "d": false,
+      "kind": "Restored",
+      "name": "Restored"
+    },
+    {
+      "root": "84:22710",
+      "toast": "84:22712",
+      "act": null,
+      "close": null,
+      "d": false,
+      "kind": "Pending",
+      "name": "Saving"
+    },
+    {
+      "root": "84:22721",
+      "toast": "84:22723",
+      "act": "I84:22723;84:15913",
+      "close": "I84:22723;84:15909",
+      "d": false,
+      "kind": "Error",
+      "name": "Failed"
+    },
+    {
+      "root": "84:22738",
+      "toast": "84:22740",
+      "act": null,
+      "close": null,
+      "d": false,
+      "kind": "Pending",
+      "name": "Retrying"
+    },
+    {
+      "root": "84:22749",
+      "toast": "84:22751",
+      "act": null,
+      "close": "I84:22751;84:15852",
+      "d": false,
+      "kind": "Success",
+      "name": "Saved"
+    },
+    {
+      "root": "84:22761",
+      "toast": null,
+      "act": null,
+      "close": null,
+      "d": false,
+      "kind": null,
+      "name": "Dismissed"
+    },
+    {
+      "root": "84:22771",
+      "toast": "84:22773",
+      "act": "I84:22773;84:16101",
+      "close": "I84:22773;84:16097",
+      "d": true,
+      "kind": "Undo",
+      "name": "Removed"
+    },
+    {
+      "root": "84:22786",
+      "toast": "84:22788",
+      "act": null,
+      "close": "I84:22788;84:16110",
+      "d": true,
+      "kind": "Restored",
+      "name": "Restored"
+    },
+    {
+      "root": "84:22798",
+      "toast": "84:22800",
+      "act": null,
+      "close": null,
+      "d": true,
+      "kind": "Pending",
+      "name": "Saving"
+    },
+    {
+      "root": "84:22809",
+      "toast": "84:22811",
+      "act": "I84:22811;84:16148",
+      "close": "I84:22811;84:16144",
+      "d": true,
+      "kind": "Error",
+      "name": "Failed"
+    },
+    {
+      "root": "84:22826",
+      "toast": "84:22828",
+      "act": null,
+      "close": null,
+      "d": true,
+      "kind": "Pending",
+      "name": "Retrying"
+    },
+    {
+      "root": "84:22837",
+      "toast": "84:22839",
+      "act": null,
+      "close": "I84:22839;84:16087",
+      "d": true,
+      "kind": "Success",
+      "name": "Saved"
+    },
+    {
+      "root": "84:22849",
+      "toast": null,
+      "act": null,
+      "close": null,
+      "d": true,
+      "kind": null,
+      "name": "Dismissed"
+    }
+  ],
+  "reactions": [
+    {
+      "source": "I84:22685;84:15866",
+      "destination": "84:22698",
+      "delay": null
+    },
+    {
+      "source": "I84:22723;84:15913",
+      "destination": "84:22738",
+      "delay": null
+    },
+    {
+      "source": "84:22710",
+      "destination": "84:22721",
+      "delay": 1600
+    },
+    {
+      "source": "84:22738",
+      "destination": "84:22749",
+      "delay": 1200
+    },
+    {
+      "source": "I84:22685;84:15862",
+      "destination": "84:22761",
+      "delay": null
+    },
+    {
+      "source": "I84:22700;84:15875",
+      "destination": "84:22761",
+      "delay": null
+    },
+    {
+      "source": "I84:22723;84:15909",
+      "destination": "84:22761",
+      "delay": null
+    },
+    {
+      "source": "I84:22751;84:15852",
+      "destination": "84:22761",
+      "delay": null
+    },
+    {
+      "source": "I84:22773;84:16101",
+      "destination": "84:22786",
+      "delay": null
+    },
+    {
+      "source": "I84:22811;84:16148",
+      "destination": "84:22826",
+      "delay": null
+    },
+    {
+      "source": "84:22798",
+      "destination": "84:22809",
+      "delay": 1600
+    },
+    {
+      "source": "84:22826",
+      "destination": "84:22837",
+      "delay": 1200
+    },
+    {
+      "source": "I84:22773;84:16097",
+      "destination": "84:22849",
+      "delay": null
+    },
+    {
+      "source": "I84:22788;84:16110",
+      "destination": "84:22849",
+      "delay": null
+    },
+    {
+      "source": "I84:22811;84:16144",
+      "destination": "84:22849",
+      "delay": null
+    },
+    {
+      "source": "I84:22839;84:16087",
+      "destination": "84:22849",
+      "delay": null
+    }
+  ],
+  "catalog": [
+    [
+      "Salvos e favoritos",
+      [
+        [
+          "Success",
+          "Partida salva"
+        ],
+        [
+          "Success",
+          "Notícia salva"
+        ],
+        [
+          "Success",
+          "Clube favoritado"
+        ],
+        [
+          "Success",
+          "Competição favoritada"
+        ],
+        [
+          "Undo",
+          "Removido dos salvos",
+          "Desfazer"
+        ],
+        [
+          "Undo",
+          "Clube removido dos favoritos",
+          "Desfazer"
+        ],
+        [
+          "Undo",
+          "Competição removida dos favoritos",
+          "Desfazer"
+        ],
+        [
+          "Restored",
+          "Item restaurado"
+        ],
+        [
+          "Error",
+          "Não foi possível remover",
+          "Tentar de novo"
+        ],
+        [
+          "Error",
+          "Não foi possível restaurar",
+          "Tentar de novo"
+        ]
+      ]
+    ],
+    [
+      "Avisos e compartilhamento",
+      [
+        [
+          "Success",
+          "Lembrete salvo"
+        ],
+        [
+          "Undo",
+          "Lembrete removido",
+          "Desfazer"
+        ],
+        [
+          "Success",
+          "Aviso marcado como lido"
+        ],
+        [
+          "Success",
+          "Avisos marcados como lidos"
+        ],
+        [
+          "Error",
+          "Não foi possível salvar a leitura",
+          "Tentar de novo"
+        ],
+        [
+          "Copied",
+          "Link copiado"
+        ],
+        [
+          "Error",
+          "Não foi possível compartilhar",
+          "Tentar de novo"
+        ],
+        [
+          "Warning",
+          "Permissão bloqueada",
+          "Ver ajustes"
+        ],
+        [
+          "Info",
+          "Salvo nesta sessão"
+        ],
+        [
+          "Pending",
+          "Salvando…"
+        ]
+      ]
+    ],
+    [
+      "Conta e inscrição",
+      [
+        [
+          "Success",
+          "Perfil atualizado"
+        ],
+        [
+          "Error",
+          "Não foi possível salvar o perfil",
+          "Tentar de novo"
+        ],
+        [
+          "Success",
+          "Você saiu da conta"
+        ],
+        [
+          "Success",
+          "Conta excluída"
+        ],
+        [
+          "Error",
+          "Não foi possível excluir a conta",
+          "Tentar de novo"
+        ],
+        [
+          "Pending",
+          "Enviando inscrição…"
+        ],
+        [
+          "Success",
+          "Inscrição enviada"
+        ],
+        [
+          "Error",
+          "Não foi possível enviar a inscrição",
+          "Tentar de novo"
+        ],
+        [
+          "Pending",
+          "Enviando código…"
+        ],
+        [
+          "Success",
+          "Código reenviado"
+        ]
+      ]
+    ],
+    [
+      "Admin · publicações e partidas",
+      [
+        [
+          "Success",
+          "Rascunho salvo"
+        ],
+        [
+          "Success",
+          "Aviso publicado"
+        ],
+        [
+          "Success",
+          "Notícia publicada"
+        ],
+        [
+          "Success",
+          "Notícia removida"
+        ],
+        [
+          "Success",
+          "Partida criada"
+        ],
+        [
+          "Success",
+          "Partida atualizada"
+        ],
+        [
+          "Success",
+          "Resultado salvo"
+        ],
+        [
+          "Success",
+          "Partida removida"
+        ],
+        [
+          "Success",
+          "Confronto atualizado"
+        ],
+        [
+          "Success",
+          "Confronto removido"
+        ]
+      ]
+    ],
+    [
+      "Admin · clubes e competições",
+      [
+        [
+          "Success",
+          "Time aprovado"
+        ],
+        [
+          "Success",
+          "Inscrição recusada"
+        ],
+        [
+          "Success",
+          "Clube cadastrado"
+        ],
+        [
+          "Success",
+          "Clube atualizado"
+        ],
+        [
+          "Success",
+          "Clube removido"
+        ],
+        [
+          "Success",
+          "Jogador adicionado"
+        ],
+        [
+          "Success",
+          "Jogador atualizado"
+        ],
+        [
+          "Success",
+          "Jogador removido"
+        ],
+        [
+          "Success",
+          "Competição atualizada"
+        ],
+        [
+          "Error",
+          "Não foi possível processar a imagem",
+          "Escolher outra"
+        ]
+      ]
+    ],
+    [
+      "Detalhes e limites",
+      [
+        [
+          "Pending",
+          "Atualizando…"
+        ],
+        [
+          "Pending",
+          "Publicando…"
+        ],
+        [
+          "Error",
+          "Não foi possível salvar",
+          "Tentar de novo"
+        ],
+        [
+          "Long",
+          "Não foi possível restaurar a competição nos seus salvos",
+          "Tentar de novo"
+        ],
+        [
+          "Focus",
+          "Removido dos salvos",
+          "Desfazer"
+        ],
+        [
+          "Info",
+          "Item indisponível"
+        ],
+        [
+          "Success",
+          "Logo atualizado"
+        ],
+        [
+          "Success",
+          "Competição criada"
+        ],
+        [
+          "Success",
+          "Times inscritos"
+        ],
+        [
+          "Success",
+          "Times removidos"
+        ]
+      ]
+    ]
+  ],
+  "contrast": [
+    {
+      "theme": "Light",
+      "pair": [
+        "text/primary",
+        "surface/menu"
+      ],
+      "ratio": 18.309801922619403,
+      "ids": [
+        "VariableID:2:60",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "action/primary",
+        "surface/menu"
+      ],
+      "ratio": 5.746119480650922,
+      "ids": [
+        "VariableID:2:66",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "text/secondary",
+        "surface/menu"
+      ],
+      "ratio": 6.385767945878857,
+      "ids": [
+        "VariableID:2:61",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "action/primary",
+        "nav/active-bg"
+      ],
+      "ratio": 5.246783802556058,
+      "ids": [
+        "VariableID:2:66",
+        "VariableID:2:69"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "text/primary",
+        "surface/menu"
+      ],
+      "ratio": 12.716553154600767,
+      "ids": [
+        "VariableID:2:83",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "action/primary",
+        "surface/menu"
+      ],
+      "ratio": 6.154785820721473,
+      "ids": [
+        "VariableID:2:89",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "text/secondary",
+        "surface/menu"
+      ],
+      "ratio": 8.108938333860834,
+      "ids": [
+        "VariableID:2:84",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "action/primary",
+        "nav/active-bg"
+      ],
+      "ratio": 4.562434348530602,
+      "ids": [
+        "VariableID:2:89",
+        "VariableID:2:92"
+      ]
+    }
+  ],
+  "motion": {
+    "ok": true,
+    "result": {
+      "ok": true,
+      "nodeId": "84:22685",
+      "appliedStyleId": "AnimationPresetId:84:23213"
+    }
+  },
+  "iconProperties": {
+    "84:16201": {
+      "Undo": "Icon_Undo#84:161",
+      "Success": "Icon_Success#84:172",
+      "Restored": "Icon_Restored#84:183",
+      "Copied": "Icon_Copied#84:194",
+      "Pending": "Icon_Pending#84:205",
+      "Error": "Icon_Error#84:216",
+      "Warning": "Icon_Warning#84:227",
+      "Info": "Icon_Info#84:238",
+      "Focus": "Icon_Focus#84:249",
+      "Long": "Icon_Long#84:260"
+    },
+    "84:16202": {
+      "Success": "Icon_Success#84:271",
+      "Undo": "Icon_Undo#84:282",
+      "Restored": "Icon_Restored#84:293",
+      "Copied": "Icon_Copied#84:304",
+      "Pending": "Icon_Pending#84:315",
+      "Error": "Icon_Error#84:326",
+      "Warning": "Icon_Warning#84:337",
+      "Info": "Icon_Info#84:348",
+      "Focus": "Icon_Focus#84:359",
+      "Long": "Icon_Long#84:370"
+    },
+    "84:16203": {
+      "Success": "Icon_Success#84:381",
+      "Undo": "Icon_Undo#84:392",
+      "Restored": "Icon_Restored#84:403",
+      "Copied": "Icon_Copied#84:414",
+      "Pending": "Icon_Pending#84:425",
+      "Error": "Icon_Error#84:436",
+      "Warning": "Icon_Warning#84:447",
+      "Info": "Icon_Info#84:458",
+      "Focus": "Icon_Focus#84:469",
+      "Long": "Icon_Long#84:480"
+    },
+    "84:16204": {
+      "Success": "Icon_Success#84:491",
+      "Undo": "Icon_Undo#84:502",
+      "Restored": "Icon_Restored#84:513",
+      "Copied": "Icon_Copied#84:524",
+      "Pending": "Icon_Pending#84:535",
+      "Error": "Icon_Error#84:546",
+      "Warning": "Icon_Warning#84:557",
+      "Info": "Icon_Info#84:568",
+      "Focus": "Icon_Focus#84:579",
+      "Long": "Icon_Long#84:590"
+    }
+  },
+  "reviewFix": "Distinct per-Kind INSTANCE_SWAP properties prevent sibling default mutation in all four sets; all280 previous usage choices preserved."
+}

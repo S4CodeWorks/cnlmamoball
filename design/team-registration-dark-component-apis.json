@@ -1,0 +1,248 @@
+[
+  {
+    "id": "111:5215",
+    "name": "Inscrição / Player row / wide · Dark",
+    "type": "COMPONENT",
+    "properties": {
+      "Nick#104:0": {
+        "type": "TEXT",
+        "defaultValue": "ghsetw"
+      },
+      "ID#104:1": {
+        "type": "TEXT",
+        "defaultValue": "#jg1jfj"
+      },
+      "Captain#104:2": {
+        "type": "BOOLEAN",
+        "defaultValue": true
+      },
+      "Discord#104:3": {
+        "type": "TEXT",
+        "defaultValue": "1045866828573966448"
+      }
+    }
+  },
+  {
+    "id": "111:5239",
+    "name": "Inscrição / Player row / compact · Dark",
+    "type": "COMPONENT",
+    "properties": {
+      "Nick#104:4": {
+        "type": "TEXT",
+        "defaultValue": "ghsetw"
+      },
+      "ID#104:5": {
+        "type": "TEXT",
+        "defaultValue": "#jg1jfj"
+      },
+      "Captain#104:6": {
+        "type": "BOOLEAN",
+        "defaultValue": true
+      }
+    }
+  },
+  {
+    "id": "111:5265",
+    "name": "Inscrição / Paste panel / wide · Dark",
+    "type": "COMPONENT",
+    "properties": {
+      "Source#105:7": {
+        "type": "TEXT",
+        "defaultValue": "🛡️ Nome: Real Crime\n🏷️ Tag: RC\n💼 Capitão: <@1045866828573966448>\n🧩 Nick | ID | ID DC\n\n1. delirio #zre67j <@1248038921271775349>\n2. moneyfpaper #Vyl6r5 <@1551312291889283137>\n3. ghsetw #jg1jfj <@1045866828573966448>\n4. Px #ymh46j <@1439745811603914825>\n5. phTg #u3d1n2 <@1205997879378968607>\n6. rich #c8bs9a <@1465201469962719305>\n7. Sabuto #52g93c <@844768880543268865>\n8. neji #ulzl4v <@1054182137001168966>\n9."
+      }
+    }
+  },
+  {
+    "id": "111:5292",
+    "name": "Inscrição / Paste panel / compact · Dark",
+    "type": "COMPONENT",
+    "properties": {
+      "Source#105:8": {
+        "type": "TEXT",
+        "defaultValue": "🛡️ Nome: Real Crime\n🏷️ Tag: RC\n💼 Capitão: <@1045866828573966448>\n🧩 Nick | ID | ID DC\n\n1. delirio #zre67j <@1248038921271775349>\n2. moneyfpaper #Vyl6r5 <@1551312291889283137>\n3. ghsetw #jg1jfj <@1045866828573966448>\n4. Px #ymh46j <@1439745811603914825>\n5. phTg #u3d1n2 <@1205997879378968607>\n6. rich #c8bs9a <@1465201469962719305>\n7. Sabuto #52g93c <@844768880543268865>\n8. neji #ulzl4v <@1054182137001168966>\n9."
+      }
+    }
+  },
+  {
+    "id": "111:5316",
+    "name": "Inscrição / Field · Dark",
+    "type": "COMPONENT",
+    "properties": {
+      "Label#105:9": {
+        "type": "TEXT",
+        "defaultValue": "Nick *"
+      },
+      "Value#105:10": {
+        "type": "TEXT",
+        "defaultValue": "moneyfpaper"
+      }
+    }
+  },
+  {
+    "id": "111:5325",
+    "name": "Inscrição / Feedback undo · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:6036",
+    "name": "Inscrição / Captain correction · Dark",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "State": {
+        "type": "VARIANT",
+        "defaultValue": "Default",
+        "variantOptions": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    }
+  },
+  {
+    "id": "111:4754",
+    "name": "Icon / registration-clipboard · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4769",
+    "name": "Icon / registration-roster · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4783",
+    "name": "Icon / registration-captain · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5152",
+    "name": "Icon / registration-shield · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4810",
+    "name": "Icon / registration-tag · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4824",
+    "name": "Icon / registration-hash · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5154",
+    "name": "Icon / registration-user · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4849",
+    "name": "Icon / registration-mention · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4866",
+    "name": "Icon / registration-edit · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4879",
+    "name": "Icon / registration-trash · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4892",
+    "name": "Icon / registration-plus · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4905",
+    "name": "Icon / registration-send · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:4919",
+    "name": "Icon / registration-undo · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5157",
+    "name": "Icon / registration-back · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5159",
+    "name": "Icon / registration-search · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5162",
+    "name": "Icon / registration-menu · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5164",
+    "name": "Icon / registration-arrow · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5166",
+    "name": "Icon / registration-chevron · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5168",
+    "name": "Icon / registration-check · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5170",
+    "name": "Icon / registration-clock · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5173",
+    "name": "Icon / registration-trophy · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5176",
+    "name": "Icon / registration-alert · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5179",
+    "name": "Icon / registration-close · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  },
+  {
+    "id": "111:5057",
+    "name": "Icon / registration-lock · Dark",
+    "type": "COMPONENT",
+    "properties": {}
+  }
+]

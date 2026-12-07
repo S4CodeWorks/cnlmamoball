@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "app/globals.css"
+        ],
+        "createdAt": "2026-12-07T02:13:12.420Z",
+        "reason": "Agent: legacy .dh-nav-link uses a pre-existing bottom indicator for the active navigation link, not a card accent."
+      }
+    ]
+  }
+}

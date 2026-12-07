@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-08",
+  "typecheck": "npx tsc --noEmit: passed",
+  "lint": "targeted 11 files: passed; pre-existing LegacyClub/Misc lint issues outside this passing scope",
+  "build": "isolated npm run build -- --webpack: passed",
+  "buildDirectory": "/tmp/cpm-news-build-2xqdnor6",
+  "browserReport": ".impeccable/review/news-feedback/report.json",
+  "captures": 84,
+  "functionalGroups": 5,
+  "browserErrors": 0,
+  "authorInspectionRounds": 2,
+  "detector": "once; detector.json empty findings",
+  "data": "synthetic browser HTTP intercepts; no production writes",
+  "newsDark": "semantic fallback; no approved Dark drawing",
+  "deployment": "not performed",
+  "reviewFix": "save copy agreement: Not\u00edcia/Competi\u00e7\u00e3o/Partida salva, Clube salvo",
+  "postFixChecks": "TypeScript, targeted AppContext lint, isolated production build passed; full browser matrix84/5/0 passed with actual settled-operation message assertions"
+}

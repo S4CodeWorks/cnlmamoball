@@ -125,7 +125,10 @@ try {
       const test = await open('light', width, '/noticia/' + id, variant);
       if (variant !== 'missing' && variant !== 'error') await test.page.locator('.cpm-editorial-related-loading').waitFor({ state: 'detached' });
       await capture(test.page, 'light-article-' + id + '-' + variant + '-' + width);
-      if (variant === 'closed') assert.equal(await test.page.getByRole('button', { name: 'Inscrever time', exact: true }).count(), 0);
+      if (id === 'news3') {
+        assert.equal(await test.page.getByRole('button', { name: 'Inscrever time', exact: true }).count(), 0);
+        await test.page.getByRole('heading', { name: 'Inscrições da Liga Paulista', exact: true }).waitFor();
+      }
       if (id === 'news2') { await test.page.getByRole('button', { name: 'Ver partida', exact: true }).click(); await test.page.locator('.cpm-match-scoreboard').waitFor(); assert.match(test.page.url(), /partida\/124/); }
       await test.context.close();
     }

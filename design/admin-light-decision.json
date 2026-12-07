@@ -1,0 +1,159 @@
+{
+  "title": "CPM · Admin claro",
+  "question": "Três formas de organizar clubes, jogadores e elencos. O visual continua sendo o da CPM.",
+  "options": [
+    {
+      "id": "club-workspace",
+      "label": "Clube e elenco lado a lado",
+      "kicker": "THE ROLL",
+      "thesis": "Escolha o clube e gerencie o elenco sem trocar de página.",
+      "palette": [
+        "#FFFFFF",
+        "#11151B",
+        "#165DDE"
+      ],
+      "materials": [
+        "Lista de clubes",
+        "Elenco com ações por jogador"
+      ],
+      "viewport": "Navegação fixa, clubes à esquerda e elenco à direita. No celular, lista e detalhe em telas separadas.",
+      "risk": "Menos espaço para informações secundárias do clube.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {
+            "label": "Navegação",
+            "x": 0,
+            "y": 0,
+            "w": 2,
+            "h": 10
+          },
+          {
+            "label": "Clubes",
+            "x": 2,
+            "y": 1,
+            "w": 3,
+            "h": 9
+          },
+          {
+            "label": "Clube · elenco · capitão",
+            "x": 5,
+            "y": 1,
+            "w": 7,
+            "h": 9,
+            "accent": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "player-directory",
+      "label": "Jogadores em primeiro plano",
+      "thesis": "Uma lista central de jogadores, filtrada por clube e competição.",
+      "palette": [
+        "#FFFFFF",
+        "#11151B",
+        "#165DDE"
+      ],
+      "materials": [
+        "Busca de jogadores",
+        "Filtros por clube"
+      ],
+      "viewport": "Busca e filtros acima da lista de jogadores; editar abre um painel lateral.",
+      "risk": "Gerenciar um elenco inteiro exige selecionar o clube antes.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {
+            "label": "Navegação",
+            "x": 0,
+            "y": 0,
+            "w": 2,
+            "h": 10
+          },
+          {
+            "label": "Busca · clube · competição",
+            "x": 2,
+            "y": 0,
+            "w": 10,
+            "h": 2
+          },
+          {
+            "label": "Jogadores",
+            "x": 2,
+            "y": 2,
+            "w": 7,
+            "h": 8,
+            "accent": true
+          },
+          {
+            "label": "Editar jogador",
+            "x": 9,
+            "y": 2,
+            "w": 3,
+            "h": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "club-profile",
+      "label": "Cada clube tem sua área",
+      "thesis": "Abra um clube e navegue entre elenco, competições e dados.",
+      "palette": [
+        "#FFFFFF",
+        "#11151B",
+        "#165DDE"
+      ],
+      "materials": [
+        "Diretório de clubes",
+        "Página dedicada por clube"
+      ],
+      "viewport": "Diretório primeiro; ao abrir, o clube ocupa a área inteira com abas internas.",
+      "risk": "Trocar de clube exige voltar à lista.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {
+            "label": "Navegação",
+            "x": 0,
+            "y": 0,
+            "w": 2,
+            "h": 10
+          },
+          {
+            "label": "Clube · escudo · ações",
+            "x": 2,
+            "y": 0,
+            "w": 10,
+            "h": 2
+          },
+          {
+            "label": "Elenco · competições · dados",
+            "x": 2,
+            "y": 2,
+            "w": 10,
+            "h": 1
+          },
+          {
+            "label": "Elenco do clube",
+            "x": 2,
+            "y": 3,
+            "w": 10,
+            "h": 7,
+            "accent": true
+          }
+        ]
+      }
+    }
+  ],
+  "reroll": true,
+  "steer": true,
+  "buildPath": {
+    "value": "code",
+    "toggle": false
+  }
+}

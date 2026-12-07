@@ -88,7 +88,7 @@ export interface Scorer {
   jogos: number;
 }
 
-export type NewsCategory = 'noticia' | 'inscricoes' | 'comunicado' | 'resultado';
+export type NewsCategory = 'noticia' | 'comunicado' | 'resultado';
 
 export interface NewsItem {
   id: string;
@@ -119,7 +119,6 @@ export type Page =
   | 'notice'
   | 'profile'
   | 'settings'
-  | 'subscription'
   | 'rules'
   | 'support'
   | 'search'

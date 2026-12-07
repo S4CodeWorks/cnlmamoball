@@ -8,10 +8,10 @@
 
 import { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import type { Club, Standing, Match, Scorer, NewsItem } from '@/lib/types';
-import type { Competition, Inscricao } from '@/lib/db';
+import type { Competition } from '@/lib/db';
 import {
   fetchClubs, fetchCompetitions, fetchStandings,
-  fetchMatches, fetchScorers, fetchNews, fetchInscricoes,
+  fetchMatches, fetchScorers, fetchNews,
 } from '@/lib/db';
 
 interface DataState {
@@ -21,7 +21,6 @@ interface DataState {
   matches:      Match[];
   scorers:      Scorer[];
   news:         NewsItem[];
-  inscricoes:   Inscricao[];
   activeComp:   Competition | null;
   loading:      boolean;
   // true só até a primeira busca terminar — depois disso, telas com dado zero
@@ -56,11 +55,10 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
 
 async function fetchAll(): Promise<Omit<DataState, 'loading' | 'initialLoad' | 'error'>> {
   // Primeira rodada: tabelas independentes
-  const [clubsR, compsR, newsR, inscR] = await Promise.allSettled([
+  const [clubsR, compsR, newsR] = await Promise.allSettled([
     fetchClubs(),
     fetchCompetitions(),
     fetchNews(),
-    fetchInscricoes(),
   ]);
 
   if (clubsR.status === 'rejected') throw clubsR.reason;
@@ -69,7 +67,6 @@ async function fetchAll(): Promise<Omit<DataState, 'loading' | 'initialLoad' | '
   const clubs        = settled(clubsR,  []);
   const competitions = settled(compsR,  []);
   const news         = settled(newsR,   []);
-  const inscricoes   = settled(inscR,   []);
 
   // Competição ativa: primeira em andamento, senão a mais recente
   const active =
@@ -94,13 +91,13 @@ async function fetchAll(): Promise<Omit<DataState, 'loading' | 'initialLoad' | '
     scorers   = settled(scorR,  []);
   }
 
-  return { clubs, competitions, standings, matches, scorers, news, inscricoes, activeComp: active };
+  return { clubs, competitions, standings, matches, scorers, news, activeComp: active };
 }
 
 export function DataProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<DataState>({
     clubs: [], competitions: [], standings: [], matches: [],
-    scorers: [], news: [], inscricoes: [],
+    scorers: [], news: [],
     activeComp: null, loading: true, initialLoad: true, error: null,
   });
   const hasLoadedOnce = useRef(false);

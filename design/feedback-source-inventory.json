@@ -1,0 +1,615 @@
+{
+  "scope": "Existing action feedback call sites, parameterized errors and inline validation; source-only inventory, no live execution",
+  "entries": [
+    {
+      "source": "components/screens/MatchScreen.tsx",
+      "line": 194,
+      "code": "if (operationId.current === id) setFeedback({ id, message: reminder ? wasSaved ? 'Lembrete removido' : 'Lembrete salvo' : wasSaved ? 'Partida removida dos salvos' : 'Partida salva' });"
+    },
+    {
+      "source": "components/screens/MatchScreen.tsx",
+      "line": 195,
+      "code": "} catch { app.showError(new Error('Não foi possível salvar. Tente novamente.')); }"
+    },
+    {
+      "source": "components/screens/MatchScreen.tsx",
+      "line": 203,
+      "code": "if (result === 'copied') setFeedback({ id, message: 'Link copiado' });"
+    },
+    {
+      "source": "components/screens/MatchScreen.tsx",
+      "line": 204,
+      "code": "else if (result === 'failed') app.showError(new Error('Não foi possível compartilhar'));"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 65,
+      "code": "showError(error);"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 122,
+      "code": "showToast('Informe o nome da fase (2 a 48 caracteres).'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 125,
+      "code": "showToast('Fase e confronto precisam ter uma ordem válida.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 128,
+      "code": "showToast(form.is_bye ? 'BYE precisa ter somente o clube que avança.' : 'Defina os dois lados do confronto.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 130,
+      "code": "if (home.source_id && home.source_id === away.source_id) { showToast('As duas vagas não podem vir do mesmo confronto.'); return; }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 131,
+      "code": "if (home.club_id && home.club_id === away.club_id) { showToast('O mesmo clube não pode ocupar as duas vagas.'); return; }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 134,
+      "code": "showToast('A vaga precisa vir de um confronto de uma fase anterior.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 138,
+      "code": "showToast('O vencedor deste confronto já está ligado a outra vaga.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 141,
+      "code": "showToast('BYE exige um clube direto e não pode ter partidas vinculadas.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 147,
+      "code": "showToast('Jogo único aceita apenas uma partida por confronto.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 149,
+      "code": "if (secondId !== null && firstId === null) { showToast('Cadastre a ida antes de vincular a volta.'); return; }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 150,
+      "code": "if (firstId !== null && firstId === secondId) { showToast('Ida e volta precisam ser partidas diferentes.'); return; }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 154,
+      "code": "if (assignedMatches.some(match => blockedIds.has(match.id))) { showToast('Uma partida já está vinculada a outro confronto.'); return; }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 156,
+      "code": "showToast('As partidas vinculadas precisam envolver os dois clubes da vaga.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 160,
+      "code": "showToast('Ida e volta precisam envolver o mesmo par de clubes.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 180,
+      "code": "showToast(editingId ? 'Confronto atualizado.' : 'Confronto adicionado à chave.');"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 183,
+      "code": "} catch (error) { showError(error); }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 189,
+      "code": "showToast('Remova primeiro os confrontos que dependem desta vaga.'); return;"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 192,
+      "code": "try { await deleteBracketTie(tie.id); showToast('Confronto removido.'); await reload(); }"
+    },
+    {
+      "source": "components/screens/AdminBracketManager.tsx",
+      "line": 193,
+      "code": "catch (error) { showError(error); }"
+    },
+    {
+      "source": "components/screens/ClassificacaoScreen.tsx",
+      "line": 420,
+      "code": "if (result === 'copied') showToast('Link copiado');"
+    },
+    {
+      "source": "components/screens/ClassificacaoScreen.tsx",
+      "line": 421,
+      "code": "else if (result === 'failed') showToast('Não foi possível compartilhar');"
+    },
+    {
+      "source": "components/screens/ClassificacaoScreen.tsx",
+      "line": 425,
+      "code": "<CpmMenuItem icon=\"classificationBell\" onClick={() => { if (selected) toggleNotif(notificationKey); close(); showToast(notifications ? 'Notificações desativadas' : 'Notificações ativadas'); }}>"
+    },
+    {
+      "source": "components/screens/ClassificacaoScreen.tsx",
+      "line": 428,
+      "code": "<CpmMenuItem icon={favorite ? 'star' : 'star'} onClick={() => { if (selected) toggleFavComp(selected.id); close(); showToast(favorite ? 'Removida dos favoritos' : 'Adicionada aos favoritos'); }}>"
+    },
+    {
+      "source": "components/screens/LibraryScreens.tsx",
+      "line": 49,
+      "code": "const remove=async(key:string,label:string)=>{setRemoved({key,label});try{await app.setSavedKey(key,false);}catch{setRemoved(null);app.showError(new Error('Não foi possível remover. Tente novamente.'));}};"
+    },
+    {
+      "source": "components/screens/LibraryScreens.tsx",
+      "line": 50,
+      "code": "const undo=async()=>{if(!removed)return;const item=removed;setRemoved(null);try{await app.setSavedKey(item.key,true);}catch{app.showError(new Error('Não foi possível restaurar. Tente novamente.'));}};"
+    },
+    {
+      "source": "components/screens/LibraryScreens.tsx",
+      "line": 68,
+      "code": "{removed&&!failed&&<div className=\"cpm-library-undo\" role=\"status\"><CpmIcon name=\"authCheck\"/><span>Item removido</span><button type=\"button\" onClick={()=>void undo()}>Desfazer</button></div>}</main>;"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 150,
+      "code": "showToast('Perfil atualizado!');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 153,
+      "code": "showToast('Erro ao salvar: ' + (e instanceof Error ? e.message : String(e)), { variant: 'error' });"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 159,
+      "code": "showToast('Você saiu da sua conta');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 170,
+      "code": "showToast('Conta excluída com sucesso');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 173,
+      "code": "showToast('Erro ao excluir conta. Tente novamente.', { variant: 'error' });"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 208,
+      "code": "if (r === 'copied') showToast('Link copiado');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 209,
+      "code": "else if (r === 'failed') showToast('Não foi possível compartilhar');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 326,
+      "code": "if (!ok) showToast('Não foi possível ativar — verifique a permissão de notificações do navegador');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 449,
+      "code": "showToast('Preencha os campos obrigatórios destacados em vermelho');"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 453,
+      "code": "if (incompleta) { showToast('Cada jogador precisa de Nick e ID do jogo preenchidos'); return; }"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 454,
+      "code": "if (rosterDone < MIN_JOGADORES) { showToast(`O elenco precisa de pelo menos ${MIN_JOGADORES} jogadores completos`); return; }"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 455,
+      "code": "if (!agree) { showToast('Confirme que leu o regulamento'); return; }"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 466,
+      "code": "showToast(`ID já cadastrado em outro time: ${taken.join(', ')}`);"
+    },
+    {
+      "source": "components/screens/MiscScreens.tsx",
+      "line": 479,
+      "code": "showToast('Erro ao enviar inscrição. Tente novamente.', { variant: 'error' });"
+    },
+    {
+      "source": "components/screens/AdminAnnouncements.tsx",
+      "line": 13,
+      "code": "if((form.destination==='club'||form.destination==='article')&&!form.destination_id.trim()){showError(new Error('Informe o ID de destino'));return;}"
+    },
+    {
+      "source": "components/screens/AdminAnnouncements.tsx",
+      "line": 15,
+      "code": "try{await saveAnnouncement({title:form.title.trim(),excerpt:form.excerpt.trim(),body:form.body.trim(),destination:form.destination||null,destination_id:form.destination&&['club','article','jogos','tournaments','subscription'].includes(form.destination)?form.destination_id.trim()||null:null,published_at:publish?editing?.published_at??new Date().toISOString():null},editing?.id);setEditing(null);setForm(blank);setVersion(v=>v+1);library.refresh();showToast(publish?'Aviso publicado':'Rascunho salvo');}catch(e){showError(e);}finally{setBusy(false);}"
+    },
+    {
+      "source": "components/screens/AdminAnnouncements.tsx",
+      "line": 22,
+      "code": "{loading?<p role=\"status\">Carregando avisos…</p>:failed?<button className=\"btn btn-tonal\" onClick={()=>setVersion(v=>v+1)}>Tentar novamente</button>:!items.length?<p>Nenhum aviso criado.</p>:items.map(item=><div key={item.id} style={{padding:16,borderRadius:16,background:'var(--surface-c)',display:'flex',alignItems:'center',flexWrap:'wrap',gap:12}}><div style={{flex:1,minWidth:140}}><strong>{item.title}</strong><div style={{fontSize:12,color:'var(--on-surface-variant)'}}>{item.published_at?'Publicado':'Rascunho'}</div></div><button className=\"btn btn-tonal\" type=\"button\" onClick={()=>{setEditing(item);setForm({title:item.title,excerpt:item.excerpt,body:item.body,destination:item.destination??'',destination_id:item.destination_id??''});}}>Editar</button><button className=\"btn btn-outlined\" type=\"button\" disabled={busy} onClick={async()=>{if(!await confirm({title:'Excluir aviso?',confirmLabel:'Excluir',danger:true}))return;setBusy(true);try{await deleteAnnouncement(item.id);setVersion(v=>v+1);library.refresh();if(editing?.id===item.id){setEditing(null);setForm(blank);}}catch(e){showError(e);}finally{setBusy(false);}}}>Excluir</button></div>)}"
+    },
+    {
+      "source": "components/screens/AuthScreens.tsx",
+      "line": 84,
+      "code": "try{await task();}catch(err){if(alive.current){securityReset();setError(authMessage(err instanceof Error?err.message:'Não foi possível continuar. Tente novamente.'));}}finally{request.current=false;if(alive.current)setBusy(false);}"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 174,
+      "code": "showToast(action === 'aprovado' ? 'Time aprovado e criado!' : 'Inscrição recusada');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 181,
+      "code": "showError(e);"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 275,
+      "code": ".catch(() => showToast('Erro ao carregar jogadores', { variant: 'error' }))"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 296,
+      "code": "if (!form.nick || !form.game_id) { showToast('Nick e ID são obrigatórios'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 297,
+      "code": "if (players.length >= MAX_ROSTER) { showToast(`Limite de ${MAX_ROSTER} jogadores por time atingido`); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 301,
+      "code": "showToast('Jogador adicionado!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 303,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 308,
+      "code": "if (!editingPlayer || !form.nick || !form.game_id) { showToast('Nick e ID são obrigatórios'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 312,
+      "code": "showToast('Jogador atualizado!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 314,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 320,
+      "code": "try { await deletePlayer(p.id); showToast(`${p.nick} removido`); reload(); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 321,
+      "code": "catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 483,
+      "code": "} catch { showToast('Erro ao processar imagem', { variant: 'error' }); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 492,
+      "code": "showToast('Logo atualizado!'); refresh();"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 493,
+      "code": "} catch (err) { showError(err); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 532,
+      "code": "if (!clubForm.nome || !clubForm.tag) { showToast('Preencha nome e sigla'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 540,
+      "code": "showToast(`${clubForm.nome} cadastrado!`);"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 542,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 547,
+      "code": "if (!editingClub || !clubForm.nome || !clubForm.tag) { showToast('Preencha nome e sigla'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 553,
+      "code": "showToast('Clube atualizado!'); resetClubForm(); refresh();"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 554,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 565,
+      "code": "showToast(`${nome} removido`);"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 568,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1206,
+      "code": ".catch(() => showToast('Erro ao carregar partidas', { variant: 'error' }))"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1261,
+      "code": "if (!addForm.home_id || !addForm.away_id) { showToast('Selecione os dois times'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1262,
+      "code": "if (addForm.home_id === addForm.away_id) { showToast('Times não podem ser iguais'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1273,
+      "code": "showToast('Partida atualizada!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1276,
+      "code": "} catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1324,
+      "code": "showToast('Resultado salvo!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1336,
+      "code": "} catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1341,
+      "code": "if (!selectedComp) { showToast('Selecione uma competição'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1342,
+      "code": "if (!addForm.home_id || !addForm.away_id) { showToast('Selecione os dois times'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1343,
+      "code": "if (!addForm.dateISO) { showToast('Informe a data e horário'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1344,
+      "code": "if (addForm.home_id === addForm.away_id) { showToast('Times não podem ser iguais'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1356,
+      "code": "showToast('Partida criada!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1360,
+      "code": "} catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1372,
+      "code": "showToast('Partida removida');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1375,
+      "code": "catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1758,
+      "code": "if (!form.title.trim()) { showToast('Preencha o título'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1759,
+      "code": "if (!form.body.trim()) { showToast('Preencha o texto da notícia'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1760,
+      "code": "if (form.category === 'resultado' && !form.matchId) { showToast('Selecione a partida do card de resultado'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1761,
+      "code": "if (form.category === 'inscricoes' && !form.competitionId) { showToast('Selecione a competição do card de inscrição'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1774,
+      "code": "showToast('Notícia publicada!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1778,
+      "code": "showError(e);"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1784,
+      "code": "try { await deleteNews(id); showToast('Notícia removida'); refresh(); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1785,
+      "code": "catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1915,
+      "code": ".catch(() => showToast('Erro ao carregar clubes', { variant: 'error' }))"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1922,
+      "code": "catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1930,
+      "code": "catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1944,
+      "code": "showToast('Todos os times foram inscritos!');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1945,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1956,
+      "code": "showToast('Todos os times foram removidos');"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 1957,
+      "code": "} catch (e) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2089,
+      "code": "if (!form.nome) { showToast('Preencha o nome'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2096,
+      "code": "showToast(`${form.nome} criada!`);"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2098,
+      "code": "} catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2103,
+      "code": "if (!editId || !form.nome) { showToast('Preencha o nome'); return; }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2108,
+      "code": "showToast('Competição atualizada!'); resetComp(); refresh();"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2109,
+      "code": "} catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2115,
+      "code": "try { await deleteCompetition(id); showToast(`${nome} removida`); refresh(); }"
+    },
+    {
+      "source": "components/screens/AdminScreen.tsx",
+      "line": 2116,
+      "code": "catch (e: unknown) { showError(e); }"
+    },
+    {
+      "source": "components/screens/NewsScreen.tsx",
+      "line": 190,
+      "code": "onClick={() => { toggleBookmark(bk); showToast(isB ? 'Removido dos salvos' : 'Artigo salvo'); }} />"
+    },
+    {
+      "source": "components/screens/NewsScreen.tsx",
+      "line": 194,
+      "code": "if (r === 'copied') showToast('Link copiado');"
+    },
+    {
+      "source": "components/screens/NewsScreen.tsx",
+      "line": 195,
+      "code": "else if (r === 'failed') showToast('Não foi possível compartilhar');"
+    },
+    {
+      "source": "components/screens/NewsScreen.tsx",
+      "line": 206,
+      "code": "onClick={() => { toggleBookmark(bk); showToast(isB ? 'Removido dos salvos' : 'Artigo salvo'); }}>"
+    },
+    {
+      "source": "components/screens/ClubScreen.tsx",
+      "line": 93,
+      "code": "onClick={() => { toggleFav(c.id); showToast(isFav ? `${c.tag} removido dos favoritos` : `${c.tag} adicionado aos favoritos`); }} />"
+    },
+    {
+      "source": "components/screens/ClubScreen.tsx",
+      "line": 97,
+      "code": "if (r === 'copied') showToast('Link copiado');"
+    },
+    {
+      "source": "components/screens/ClubScreen.tsx",
+      "line": 98,
+      "code": "else if (r === 'failed') showToast('Não foi possível compartilhar');"
+    },
+    {
+      "source": "components/screens/ClubScreen.tsx",
+      "line": 248,
+      "code": "onClick={() => { toggleFav(c.id); showToast(isFav ? `${c.tag} removido dos favoritos` : `${c.tag} adicionado aos favoritos`); }}"
+    },
+    {
+      "source": "components/ui/DesktopHeader.tsx",
+      "line": 32,
+      "code": "<CpmMenuItem icon=\"user\" onClick={()=>{close();void signOut().then(()=>showToast('Até logo!'));}}>Sair da conta</CpmMenuItem>"
+    },
+    {
+      "source": "contexts/AppContext.tsx",
+      "line": 199,
+      "code": "const toggleKey=(key:string)=>{void setSavedKey(key,!keysRef.current.has(key)).catch(()=>showError(new Error('Não foi possível salvar. Tente novamente.')));};"
+    },
+    {
+      "source": "contexts/AppContext.tsx",
+      "line": 216,
+      "code": "showToast(e instanceof Error ? e.message : String(e), { variant: 'error' });"
+    },
+    {
+      "source": "contexts/LibraryContext.tsx",
+      "line": 31,
+      "code": "}catch(err){if(owner.current===uid)showError(new Error('Não foi possível salvar a leitura. Tente novamente.'));throw err;}"
+    }
+  ]
+}

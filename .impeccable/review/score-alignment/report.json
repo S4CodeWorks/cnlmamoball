@@ -1,0 +1,110 @@
+[
+  {
+    "theme": "light",
+    "width": 1440,
+    "path": "/clube/aurora",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "width": 1440,
+    "path": "/jogos",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "width": 768,
+    "path": "/clube/aurora",
+    "visible": false,
+    "leftGap": -702.359375,
+    "rightGap": 92,
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "width": 768,
+    "path": "/jogos",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "path": "/clube/aurora",
+    "visible": false,
+    "leftGap": -332.359375,
+    "rightGap": 84,
+    "overflow": false
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "path": "/jogos",
+    "visible": false,
+    "leftGap": -332.359375,
+    "rightGap": 84,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "path": "/clube/aurora",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "path": "/jogos",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 768,
+    "path": "/clube/aurora",
+    "visible": false,
+    "leftGap": -702.359375,
+    "rightGap": 92,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 768,
+    "path": "/jogos",
+    "visible": true,
+    "leftGap": 24,
+    "rightGap": 24,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "path": "/clube/aurora",
+    "visible": false,
+    "leftGap": -332.359375,
+    "rightGap": 84,
+    "overflow": false
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "path": "/jogos",
+    "visible": false,
+    "leftGap": -332.359375,
+    "rightGap": 84,
+    "overflow": false
+  }
+]

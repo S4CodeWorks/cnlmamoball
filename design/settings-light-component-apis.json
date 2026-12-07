@@ -1,0 +1,90 @@
+[
+  {
+    "id": "112:19037",
+    "name": "Settings / Switch · Light",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "State": {
+        "type": "VARIANT",
+        "defaultValue": "On",
+        "variantOptions": [
+          "On",
+          "Off",
+          "Loading",
+          "Disabled",
+          "Focus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "112:19113",
+    "name": "Settings / Theme choice · Light",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Theme": {
+        "type": "VARIANT",
+        "defaultValue": "Light",
+        "variantOptions": [
+          "Light",
+          "Dark",
+          "Auto"
+        ]
+      },
+      "State": {
+        "type": "VARIANT",
+        "defaultValue": "Default",
+        "variantOptions": [
+          "Default",
+          "Selected",
+          "Hover",
+          "Focus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "112:28703",
+    "name": "Settings / Delete confirmation · Light",
+    "type": "COMPONENT",
+    "properties": {
+      "Account email#112:12": {
+        "type": "TEXT",
+        "defaultValue": "delirio@exemplo.com"
+      }
+    }
+  },
+  {
+    "id": "54:8888",
+    "name": "Auth / Nick · Light",
+    "type": "COMPONENT",
+    "properties": {
+      "Value#54:20": {
+        "type": "TEXT",
+        "defaultValue": "Seu nick"
+      }
+    }
+  },
+  {
+    "id": "2:160",
+    "name": "Action / Primary",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Label#2:10": {
+        "type": "TEXT",
+        "defaultValue": "Entrar"
+      },
+      "State": {
+        "type": "VARIANT",
+        "defaultValue": "Default",
+        "variantOptions": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Disabled",
+          "Loading"
+        ]
+      }
+    }
+  }
+]

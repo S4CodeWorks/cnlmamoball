@@ -1,0 +1,2480 @@
+{
+  "date": "2026-10-08",
+  "pages": {
+    "light": "96:37664",
+    "components": "96:37665",
+    "states": "96:37666",
+    "prototype": "97:50811"
+  },
+  "scenes": [
+    {
+      "root": "96:39001",
+      "header": "96:39002",
+      "content": "96:39032",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 1440,
+      "identity": "96:39033",
+      "tabs": {
+        "Resumo": "I96:49940;96:37699",
+        "Jogos": "I96:49940;96:37703",
+        "Elenco": "I96:49940;96:37709"
+      },
+      "panel": "96:39078",
+      "height": 1325,
+      "nodes": 275,
+      "controls": {
+        "favorite": "I96:39033;96:37674",
+        "share": "I96:39033;96:37678",
+        "back": "I96:39033;96:37669",
+        "selector": "I96:39078;96:38615",
+        "openMatch": "I96:39078;96:38515"
+      },
+      "nodeCount": 275
+    },
+    {
+      "root": "96:39276",
+      "header": "96:39277",
+      "content": "96:39307",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 1440,
+      "identity": "96:39308",
+      "tabs": {
+        "Resumo": "I96:49956;96:49873",
+        "Jogos": "I96:49956;96:49877",
+        "Elenco": "I96:49956;96:49883"
+      },
+      "panel": "96:39353",
+      "height": 760,
+      "nodes": 149,
+      "controls": {
+        "favorite": "I96:39308;96:37674",
+        "share": "I96:39308;96:37678",
+        "back": "I96:39308;96:37669"
+      },
+      "nodeCount": 149
+    },
+    {
+      "root": "96:39425",
+      "header": "96:39426",
+      "content": "96:39456",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 1440,
+      "identity": "96:39457",
+      "tabs": {
+        "Resumo": "I96:49972;96:49890",
+        "Jogos": "I96:49972;96:49894",
+        "Elenco": "I96:49972;96:49900"
+      },
+      "panel": "96:39502",
+      "height": 917,
+      "nodes": 193,
+      "controls": {
+        "favorite": "I96:39457;96:37674",
+        "share": "I96:39457;96:37678",
+        "back": "I96:39457;96:37669"
+      },
+      "nodeCount": 193
+    },
+    {
+      "root": "96:39602",
+      "header": "96:39603",
+      "content": "96:39630",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 1024,
+      "identity": "96:39631",
+      "tabs": {
+        "Resumo": "I96:49988;96:37699",
+        "Jogos": "I96:49988;96:37703",
+        "Elenco": "I96:49988;96:37709"
+      },
+      "panel": "96:39676",
+      "height": 1501,
+      "nodes": 272,
+      "controls": {
+        "favorite": "I96:39631;96:37674",
+        "share": "I96:39631;96:37678",
+        "back": "I96:39631;96:37669",
+        "selector": "I96:39676;96:38615",
+        "openMatch": "I96:39676;96:38515"
+      },
+      "nodeCount": 266
+    },
+    {
+      "root": "96:39874",
+      "header": "96:39875",
+      "content": "96:39902",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 1024,
+      "identity": "96:39903",
+      "tabs": {
+        "Resumo": "I96:50004;96:49873",
+        "Jogos": "I96:50004;96:49877",
+        "Elenco": "I96:50004;96:49883"
+      },
+      "panel": "96:39948",
+      "height": 744,
+      "nodes": 146,
+      "controls": {
+        "favorite": "I96:39903;96:37674",
+        "share": "I96:39903;96:37678",
+        "back": "I96:39903;96:37669"
+      },
+      "nodeCount": 146
+    },
+    {
+      "root": "96:40020",
+      "header": "96:40021",
+      "content": "96:40048",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 1024,
+      "identity": "96:40049",
+      "tabs": {
+        "Resumo": "I96:50020;96:49890",
+        "Jogos": "I96:50020;96:49894",
+        "Elenco": "I96:50020;96:49900"
+      },
+      "panel": "96:40094",
+      "height": 901,
+      "nodes": 190,
+      "controls": {
+        "favorite": "I96:40049;96:37674",
+        "share": "I96:40049;96:37678",
+        "back": "I96:40049;96:37669"
+      },
+      "nodeCount": 190
+    },
+    {
+      "root": "96:40194",
+      "header": "96:40195",
+      "content": "96:40225",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 2560,
+      "identity": "96:40226",
+      "tabs": {
+        "Resumo": "I96:50036;96:37699",
+        "Jogos": "I96:50036;96:37703",
+        "Elenco": "I96:50036;96:37709"
+      },
+      "panel": "96:40271",
+      "height": 1325,
+      "nodes": 275,
+      "controls": {
+        "favorite": "I96:40226;96:37674",
+        "share": "I96:40226;96:37678",
+        "back": "I96:40226;96:37669",
+        "selector": "I96:40271;96:38615",
+        "openMatch": "I96:40271;96:38515"
+      },
+      "nodeCount": 275
+    },
+    {
+      "root": "96:40469",
+      "header": "96:40470",
+      "content": "96:40500",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 2560,
+      "identity": "96:40501",
+      "tabs": {
+        "Resumo": "I96:50052;96:49873",
+        "Jogos": "I96:50052;96:49877",
+        "Elenco": "I96:50052;96:49883"
+      },
+      "panel": "96:40546",
+      "height": 760,
+      "nodes": 149,
+      "controls": {
+        "favorite": "I96:40501;96:37674",
+        "share": "I96:40501;96:37678",
+        "back": "I96:40501;96:37669"
+      },
+      "nodeCount": 149
+    },
+    {
+      "root": "96:40618",
+      "header": "96:40619",
+      "content": "96:40649",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 2560,
+      "identity": "96:40650",
+      "tabs": {
+        "Resumo": "I96:50068;96:49890",
+        "Jogos": "I96:50068;96:49894",
+        "Elenco": "I96:50068;96:49900"
+      },
+      "panel": "96:40695",
+      "height": 917,
+      "nodes": 193,
+      "controls": {
+        "favorite": "I96:40650;96:37674",
+        "share": "I96:40650;96:37678",
+        "back": "I96:40650;96:37669"
+      },
+      "nodeCount": 193
+    },
+    {
+      "root": "96:40795",
+      "header": "96:40796",
+      "content": "96:40810",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 768,
+      "identity": "96:40811",
+      "tabs": {
+        "Resumo": "I96:50084;96:38116",
+        "Jogos": "I96:50084;96:38120",
+        "Elenco": "I96:50084;96:38126"
+      },
+      "panel": "96:40853",
+      "height": 1927,
+      "nodes": 250,
+      "controls": {
+        "favorite": "I96:40811;96:38094",
+        "share": "I96:40811;96:38097",
+        "back": "I96:40811;96:38090",
+        "selector": "I96:40853;96:38720",
+        "openMatch": "I96:40853;96:38714"
+      },
+      "nodeCount": 250
+    },
+    {
+      "root": "96:41045",
+      "header": "96:41046",
+      "content": "96:41060",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 768,
+      "identity": "96:41061",
+      "tabs": {
+        "Resumo": "I96:50100;96:49907",
+        "Jogos": "I96:50100;96:49911",
+        "Elenco": "I96:50100;96:49917"
+      },
+      "panel": "96:41103",
+      "height": 856,
+      "nodes": 122,
+      "controls": {
+        "favorite": "I96:41061;96:38094",
+        "share": "I96:41061;96:38097",
+        "back": "I96:41061;96:38090"
+      },
+      "nodeCount": 122
+    },
+    {
+      "root": "96:41167",
+      "header": "96:41168",
+      "content": "96:41182",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 768,
+      "identity": "96:41183",
+      "tabs": {
+        "Resumo": "I96:50116;96:49924",
+        "Jogos": "I96:50116;96:49928",
+        "Elenco": "I96:50116;96:49934"
+      },
+      "panel": "96:41225",
+      "height": 885,
+      "nodes": 154,
+      "controls": {
+        "favorite": "I96:41183;96:38094",
+        "share": "I96:41183;96:38097",
+        "back": "I96:41183;96:38090"
+      },
+      "nodeCount": 154
+    },
+    {
+      "root": "96:41305",
+      "header": "96:41306",
+      "content": "96:41320",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 390,
+      "identity": "96:41321",
+      "tabs": {
+        "Resumo": "I96:50132;96:38116",
+        "Jogos": "I96:50132;96:38120",
+        "Elenco": "I96:50132;96:38126"
+      },
+      "panel": "96:41363",
+      "height": 1931,
+      "nodes": 250,
+      "controls": {
+        "favorite": "I96:41321;96:38094",
+        "share": "I96:41321;96:38097",
+        "back": "I96:41321;96:38090",
+        "selector": "I96:41363;96:38720",
+        "openMatch": "I96:41363;96:38714"
+      },
+      "nodeCount": 250
+    },
+    {
+      "root": "96:41555",
+      "header": "96:41556",
+      "content": "96:41570",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 390,
+      "identity": "96:41571",
+      "tabs": {
+        "Resumo": "I96:50148;96:49907",
+        "Jogos": "I96:50148;96:49911",
+        "Elenco": "I96:50148;96:49917"
+      },
+      "panel": "96:41613",
+      "height": 840,
+      "nodes": 122,
+      "controls": {
+        "favorite": "I96:41571;96:38094",
+        "share": "I96:41571;96:38097",
+        "back": "I96:41571;96:38090"
+      },
+      "nodeCount": 122
+    },
+    {
+      "root": "96:41677",
+      "header": "96:41678",
+      "content": "96:41692",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 390,
+      "identity": "96:41693",
+      "tabs": {
+        "Resumo": "I96:50164;96:49924",
+        "Jogos": "I96:50164;96:49928",
+        "Elenco": "I96:50164;96:49934"
+      },
+      "panel": "96:41735",
+      "height": 869,
+      "nodes": 154,
+      "controls": {
+        "favorite": "I96:41693;96:38094",
+        "share": "I96:41693;96:38097",
+        "back": "I96:41693;96:38090"
+      },
+      "nodeCount": 154
+    },
+    {
+      "root": "96:41815",
+      "header": "96:41816",
+      "content": "96:41830",
+      "tab": "Resumo",
+      "variant": "default",
+      "width": 320,
+      "identity": "96:41831",
+      "tabs": {
+        "Resumo": "I96:50180;96:38116",
+        "Jogos": "I96:50180;96:38120",
+        "Elenco": "I96:50180;96:38126"
+      },
+      "panel": "96:41873",
+      "height": 1951,
+      "nodes": 250,
+      "controls": {
+        "favorite": "I96:41831;96:38094",
+        "share": "I96:41831;96:38097",
+        "back": "I96:41831;96:38090",
+        "selector": "I96:41873;96:38720",
+        "openMatch": "I96:41873;96:38714"
+      },
+      "nodeCount": 250
+    },
+    {
+      "root": "96:42065",
+      "header": "96:42066",
+      "content": "96:42080",
+      "tab": "Jogos",
+      "variant": "default",
+      "width": 320,
+      "identity": "96:42081",
+      "tabs": {
+        "Resumo": "I96:50196;96:49907",
+        "Jogos": "I96:50196;96:49911",
+        "Elenco": "I96:50196;96:49917"
+      },
+      "panel": "96:42123",
+      "height": 840,
+      "nodes": 122,
+      "controls": {
+        "favorite": "I96:42081;96:38094",
+        "share": "I96:42081;96:38097",
+        "back": "I96:42081;96:38090"
+      },
+      "nodeCount": 122
+    },
+    {
+      "root": "96:42187",
+      "header": "96:42188",
+      "content": "96:42202",
+      "tab": "Elenco",
+      "variant": "default",
+      "width": 320,
+      "identity": "96:42203",
+      "tabs": {
+        "Resumo": "I96:50212;96:49924",
+        "Jogos": "I96:50212;96:49928",
+        "Elenco": "I96:50212;96:49934"
+      },
+      "panel": "96:42245",
+      "height": 869,
+      "nodes": 154,
+      "controls": {
+        "favorite": "I96:42203;96:38094",
+        "share": "I96:42203;96:38097",
+        "back": "I96:42203;96:38090"
+      },
+      "nodeCount": 154
+    },
+    {
+      "root": "96:42325",
+      "header": "96:42326",
+      "content": "96:42356",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 1440,
+      "identity": "96:42357",
+      "tabs": {
+        "Resumo": "I96:50228;96:49873",
+        "Jogos": "I96:50228;96:49877",
+        "Elenco": "I96:50228;96:49883"
+      },
+      "panel": "96:42402",
+      "filters": {
+        "Próximos": "96:42404",
+        "Resultados": "96:42411"
+      },
+      "height": 1168,
+      "nodes": 233,
+      "controls": {
+        "favorite": "I96:42357;96:37674",
+        "share": "I96:42357;96:37678",
+        "back": "I96:42357;96:37669"
+      },
+      "nodeCount": 233
+    },
+    {
+      "root": "96:42558",
+      "header": "96:42559",
+      "content": "96:42573",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 390,
+      "identity": "96:42574",
+      "tabs": {
+        "Resumo": "I96:50244;96:49907",
+        "Jogos": "I96:50244;96:49911",
+        "Elenco": "I96:50244;96:49917"
+      },
+      "panel": "96:42616",
+      "filters": {
+        "Próximos": "96:42618",
+        "Resultados": "96:42625"
+      },
+      "height": 1440,
+      "nodes": 204,
+      "controls": {
+        "favorite": "I96:42574;96:38094",
+        "share": "I96:42574;96:38097",
+        "back": "I96:42574;96:38090"
+      },
+      "nodeCount": 204
+    },
+    {
+      "root": "96:42762",
+      "header": "96:42763",
+      "content": "96:42793",
+      "tab": "Resumo",
+      "variant": "empty",
+      "width": 1440,
+      "identity": "96:42794",
+      "tabs": {
+        "Resumo": "I96:50260;96:37699",
+        "Jogos": "I96:50260;96:37703",
+        "Elenco": "I96:50260;96:37709"
+      },
+      "panel": "96:42839",
+      "controls": {
+        "favorite": "I96:42794;96:37674",
+        "share": "I96:42794;96:37678",
+        "back": "I96:42794;96:37669",
+        "selector": "96:42869"
+      },
+      "height": 910,
+      "nodes": 161,
+      "nodeCount": 161
+    },
+    {
+      "root": "96:42923",
+      "header": "96:42924",
+      "content": "96:42938",
+      "tab": "Resumo",
+      "variant": "empty",
+      "width": 390,
+      "identity": "96:42939",
+      "tabs": {
+        "Resumo": "I96:50276;96:38116",
+        "Jogos": "I96:50276;96:38120",
+        "Elenco": "I96:50276;96:38126"
+      },
+      "panel": "96:42981",
+      "controls": {
+        "favorite": "I96:42939;96:38094",
+        "share": "I96:42939;96:38097",
+        "back": "I96:42939;96:38090",
+        "selector": "96:42996"
+      },
+      "height": 1258,
+      "nodes": 142,
+      "nodeCount": 142
+    },
+    {
+      "root": "96:43065",
+      "header": "96:43066",
+      "content": "96:43096",
+      "tab": "Jogos",
+      "variant": "empty",
+      "width": 1440,
+      "identity": "96:43097",
+      "tabs": {
+        "Resumo": "I96:50292;96:49873",
+        "Jogos": "I96:50292;96:49877",
+        "Elenco": "I96:50292;96:49883"
+      },
+      "panel": "96:43142",
+      "height": 524,
+      "nodes": 83,
+      "controls": {
+        "favorite": "I96:43097;96:37674",
+        "share": "I96:43097;96:37678",
+        "back": "I96:43097;96:37669"
+      },
+      "nodeCount": 83
+    },
+    {
+      "root": "96:43148",
+      "header": "96:43149",
+      "content": "96:43163",
+      "tab": "Jogos",
+      "variant": "empty",
+      "width": 390,
+      "identity": "96:43164",
+      "tabs": {
+        "Resumo": "I96:50308;96:49907",
+        "Jogos": "I96:50308;96:49911",
+        "Elenco": "I96:50308;96:49917"
+      },
+      "panel": "96:43206",
+      "height": 476,
+      "nodes": 64,
+      "controls": {
+        "favorite": "I96:43164;96:38094",
+        "share": "I96:43164;96:38097",
+        "back": "I96:43164;96:38090"
+      },
+      "nodeCount": 64
+    },
+    {
+      "root": "96:43212",
+      "header": "96:43213",
+      "content": "96:43243",
+      "tab": "Elenco",
+      "variant": "empty",
+      "width": 1440,
+      "identity": "96:43244",
+      "tabs": {
+        "Resumo": "I96:50324;96:49890",
+        "Jogos": "I96:50324;96:49894",
+        "Elenco": "I96:50324;96:49900"
+      },
+      "panel": "96:43289",
+      "height": 572,
+      "nodes": 89,
+      "controls": {
+        "favorite": "I96:43244;96:37674",
+        "share": "I96:43244;96:37678",
+        "back": "I96:43244;96:37669"
+      },
+      "nodeCount": 89
+    },
+    {
+      "root": "96:43301",
+      "header": "96:43302",
+      "content": "96:43316",
+      "tab": "Elenco",
+      "variant": "empty",
+      "width": 390,
+      "identity": "96:43317",
+      "tabs": {
+        "Resumo": "I96:50340;96:49924",
+        "Jogos": "I96:50340;96:49928",
+        "Elenco": "I96:50340;96:49934"
+      },
+      "panel": "96:43359",
+      "height": 524,
+      "nodes": 70,
+      "controls": {
+        "favorite": "I96:43317;96:38094",
+        "share": "I96:43317;96:38097",
+        "back": "I96:43317;96:38090"
+      },
+      "nodeCount": 70
+    },
+    {
+      "root": "96:43371",
+      "header": "96:43372",
+      "content": "96:43402",
+      "tab": "Resumo",
+      "variant": "no-comp",
+      "width": 1440,
+      "identity": "96:43403",
+      "tabs": {
+        "Resumo": "I96:50356;96:37699",
+        "Jogos": "I96:50356;96:37703",
+        "Elenco": "I96:50356;96:37709"
+      },
+      "panel": "96:43448",
+      "height": 524,
+      "nodes": 83,
+      "controls": {
+        "favorite": "I96:43403;96:37674",
+        "share": "I96:43403;96:37678",
+        "back": "I96:43403;96:37669"
+      },
+      "nodeCount": 83
+    },
+    {
+      "root": "96:43454",
+      "header": "96:43455",
+      "content": "96:43469",
+      "tab": "Resumo",
+      "variant": "no-comp",
+      "width": 390,
+      "identity": "96:43470",
+      "tabs": {
+        "Resumo": "I96:50372;96:38116",
+        "Jogos": "I96:50372;96:38120",
+        "Elenco": "I96:50372;96:38126"
+      },
+      "panel": "96:43512",
+      "height": 476,
+      "nodes": 64,
+      "controls": {
+        "favorite": "I96:43470;96:38094",
+        "share": "I96:43470;96:38097",
+        "back": "I96:43470;96:38090"
+      },
+      "nodeCount": 64
+    },
+    {
+      "root": "96:43518",
+      "header": "96:43519",
+      "content": "96:43549",
+      "tab": "Resumo",
+      "variant": "loading",
+      "width": 1440,
+      "height": 720,
+      "nodes": 44,
+      "tabs": {},
+      "controls": {},
+      "nodeCount": 44
+    },
+    {
+      "root": "96:43562",
+      "header": "96:43563",
+      "content": "96:43577",
+      "tab": "Resumo",
+      "variant": "loading",
+      "width": 390,
+      "height": 672,
+      "nodes": 28,
+      "tabs": {},
+      "controls": {},
+      "nodeCount": 28
+    },
+    {
+      "root": "96:43590",
+      "header": "96:43591",
+      "content": "96:43621",
+      "tab": "Resumo",
+      "variant": "error",
+      "width": 1440,
+      "back": "96:43622",
+      "state": "96:43626",
+      "height": 404,
+      "nodes": 46,
+      "tabs": {},
+      "controls": {
+        "back": "96:43622"
+      },
+      "nodeCount": 46
+    },
+    {
+      "root": "96:43636",
+      "header": "96:43637",
+      "content": "96:43651",
+      "tab": "Resumo",
+      "variant": "error",
+      "width": 390,
+      "back": "96:43652",
+      "state": "96:43655",
+      "height": 356,
+      "nodes": 29,
+      "tabs": {},
+      "controls": {
+        "back": "96:43652"
+      },
+      "nodeCount": 29
+    },
+    {
+      "root": "96:43665",
+      "header": "96:43666",
+      "content": "96:43696",
+      "tab": "Resumo",
+      "variant": "missing",
+      "width": 1440,
+      "back": "96:43697",
+      "state": "96:43701",
+      "height": 404,
+      "nodes": 46,
+      "tabs": {},
+      "controls": {
+        "back": "96:43697"
+      },
+      "nodeCount": 46
+    },
+    {
+      "root": "96:43711",
+      "header": "96:43712",
+      "content": "96:43726",
+      "tab": "Resumo",
+      "variant": "missing",
+      "width": 390,
+      "back": "96:43727",
+      "state": "96:43730",
+      "height": 356,
+      "nodes": 29,
+      "tabs": {},
+      "controls": {
+        "back": "96:43727"
+      },
+      "nodeCount": 29
+    },
+    {
+      "root": "96:43740",
+      "header": "96:43741",
+      "content": "96:43771",
+      "tab": "Resumo",
+      "variant": "saved",
+      "width": 1440,
+      "identity": "96:43772",
+      "tabs": {
+        "Resumo": "I96:50388;96:37699",
+        "Jogos": "I96:50388;96:37703",
+        "Elenco": "I96:50388;96:37709"
+      },
+      "panel": "96:43817",
+      "controls": {
+        "favorite": "96:43779",
+        "share": "96:43783",
+        "back": "96:43774",
+        "selector": "96:43961",
+        "openMatch": "96:43861"
+      },
+      "height": 1325,
+      "nodes": 284,
+      "feedback": "96:49783",
+      "nodeCount": 284
+    },
+    {
+      "root": "96:44015",
+      "header": "96:44016",
+      "content": "96:44030",
+      "tab": "Resumo",
+      "variant": "saved",
+      "width": 390,
+      "identity": "96:44031",
+      "tabs": {
+        "Resumo": "I96:50404;96:38116",
+        "Jogos": "I96:50404;96:38120",
+        "Elenco": "I96:50404;96:38126"
+      },
+      "panel": "96:44073",
+      "controls": {
+        "favorite": "96:44037",
+        "share": "96:44040",
+        "back": "96:44033",
+        "selector": "96:44123",
+        "openMatch": "96:44117"
+      },
+      "height": 1931,
+      "nodes": 259,
+      "feedback": "96:49793",
+      "nodeCount": 259
+    },
+    {
+      "root": "96:44265",
+      "header": "96:44266",
+      "content": "96:44296",
+      "tab": "Resumo",
+      "variant": "long",
+      "width": 1440,
+      "identity": "96:44297",
+      "tabs": {
+        "Resumo": "I96:50420;96:37699",
+        "Jogos": "I96:50420;96:37703",
+        "Elenco": "I96:50420;96:37709"
+      },
+      "panel": "96:44342",
+      "controls": {
+        "favorite": "96:44304",
+        "share": "96:44308",
+        "back": "96:44299",
+        "selector": "96:44486",
+        "openMatch": "96:44386"
+      },
+      "height": 1353,
+      "nodes": 275,
+      "nodeCount": 275
+    },
+    {
+      "root": "96:44540",
+      "header": "96:44541",
+      "content": "96:44555",
+      "tab": "Resumo",
+      "variant": "long",
+      "width": 390,
+      "identity": "96:44556",
+      "tabs": {
+        "Resumo": "I96:50436;96:38116",
+        "Jogos": "I96:50436;96:38120",
+        "Elenco": "I96:50436;96:38126"
+      },
+      "panel": "96:44598",
+      "controls": {
+        "favorite": "96:44562",
+        "share": "96:44565",
+        "back": "96:44558",
+        "selector": "96:44648",
+        "openMatch": "96:44642"
+      },
+      "height": 2035,
+      "nodes": 250,
+      "nodeCount": 250
+    },
+    {
+      "root": "96:44790",
+      "header": "96:44791",
+      "content": "96:44821",
+      "tab": "Elenco",
+      "variant": "long",
+      "width": 1440,
+      "identity": "96:44822",
+      "tabs": {
+        "Resumo": "I96:50452;96:49890",
+        "Jogos": "I96:50452;96:49894",
+        "Elenco": "I96:50452;96:49900"
+      },
+      "panel": "96:44867",
+      "height": 917,
+      "nodes": 177,
+      "controls": {
+        "favorite": "96:44829",
+        "share": "96:44833",
+        "back": "96:44824"
+      },
+      "nodeCount": 177
+    },
+    {
+      "root": "96:44967",
+      "header": "96:44968",
+      "content": "96:44982",
+      "tab": "Elenco",
+      "variant": "long",
+      "width": 390,
+      "identity": "96:44983",
+      "tabs": {
+        "Resumo": "I96:50468;96:49924",
+        "Jogos": "I96:50468;96:49928",
+        "Elenco": "I96:50468;96:49934"
+      },
+      "panel": "96:45025",
+      "height": 933,
+      "nodes": 138,
+      "controls": {
+        "favorite": "96:44989",
+        "share": "96:44992",
+        "back": "96:44985"
+      },
+      "nodeCount": 138
+    },
+    {
+      "root": "96:45105",
+      "header": "96:45106",
+      "content": "96:45136",
+      "tab": "Elenco",
+      "variant": "unknown",
+      "width": 1440,
+      "identity": "96:45137",
+      "tabs": {
+        "Resumo": "I96:50484;96:49890",
+        "Jogos": "I96:50484;96:49894",
+        "Elenco": "I96:50484;96:49900"
+      },
+      "panel": "96:45182",
+      "height": 917,
+      "nodes": 172,
+      "controls": {
+        "favorite": "I96:45137;96:37674",
+        "share": "I96:45137;96:37678",
+        "back": "I96:45137;96:37669"
+      },
+      "nodeCount": 172
+    },
+    {
+      "root": "96:45277",
+      "header": "96:45278",
+      "content": "96:45292",
+      "tab": "Elenco",
+      "variant": "unknown",
+      "width": 390,
+      "identity": "96:45293",
+      "tabs": {
+        "Resumo": "I96:50500;96:49924",
+        "Jogos": "I96:50500;96:49928",
+        "Elenco": "I96:50500;96:49934"
+      },
+      "panel": "96:45335",
+      "height": 869,
+      "nodes": 133,
+      "controls": {
+        "favorite": "I96:45293;96:38094",
+        "share": "I96:45293;96:38097",
+        "back": "I96:45293;96:38090"
+      },
+      "nodeCount": 133
+    },
+    {
+      "root": "96:45410",
+      "header": "96:45411",
+      "content": "96:45441",
+      "tab": "Resumo",
+      "variant": "live",
+      "width": 1440,
+      "identity": "96:45442",
+      "tabs": {
+        "Resumo": "I96:50516;96:37699",
+        "Jogos": "I96:50516;96:37703",
+        "Elenco": "I96:50516;96:37709"
+      },
+      "panel": "96:45487",
+      "controls": {
+        "favorite": "I96:45442;96:37674",
+        "share": "I96:45442;96:37678",
+        "back": "I96:45442;96:37669",
+        "selector": "96:45632",
+        "openMatch": "96:45532"
+      },
+      "height": 1325,
+      "nodes": 276,
+      "nodeCount": 276
+    },
+    {
+      "root": "96:45686",
+      "header": "96:45687",
+      "content": "96:45701",
+      "tab": "Resumo",
+      "variant": "live",
+      "width": 390,
+      "identity": "96:45702",
+      "tabs": {
+        "Resumo": "I96:50532;96:38116",
+        "Jogos": "I96:50532;96:38120",
+        "Elenco": "I96:50532;96:38126"
+      },
+      "panel": "96:45744",
+      "controls": {
+        "favorite": "I96:45702;96:38094",
+        "share": "I96:45702;96:38097",
+        "back": "I96:45702;96:38090",
+        "selector": "96:45795",
+        "openMatch": "96:45789"
+      },
+      "height": 1911,
+      "nodes": 251,
+      "nodeCount": 251
+    },
+    {
+      "root": "96:45937",
+      "header": "96:45938",
+      "content": "96:45968",
+      "tab": "Resumo",
+      "variant": "knockout-single",
+      "width": 1440,
+      "identity": "96:45969",
+      "tabs": {
+        "Resumo": "I96:50548;96:37699",
+        "Jogos": "I96:50548;96:37703",
+        "Elenco": "I96:50548;96:37709"
+      },
+      "panel": "96:46014",
+      "controls": {
+        "favorite": "I96:45969;96:37674",
+        "share": "I96:45969;96:37678",
+        "back": "I96:45969;96:37669",
+        "selector": "96:46064",
+        "openMatch": "96:46058"
+      },
+      "height": 825,
+      "nodes": 146,
+      "nodeCount": 146
+    },
+    {
+      "root": "96:46083",
+      "header": "96:46084",
+      "content": "96:46098",
+      "tab": "Resumo",
+      "variant": "knockout-single",
+      "width": 390,
+      "identity": "96:46099",
+      "tabs": {
+        "Resumo": "I96:50564;96:38116",
+        "Jogos": "I96:50564;96:38120",
+        "Elenco": "I96:50564;96:38126"
+      },
+      "panel": "96:46141",
+      "controls": {
+        "favorite": "I96:46099;96:38094",
+        "share": "I96:46099;96:38097",
+        "back": "I96:46099;96:38090",
+        "selector": "96:46191",
+        "openMatch": "96:46185"
+      },
+      "height": 1014,
+      "nodes": 127,
+      "nodeCount": 127
+    },
+    {
+      "root": "96:46210",
+      "header": "96:46211",
+      "content": "96:46241",
+      "tab": "Resumo",
+      "variant": "knockout-two",
+      "width": 1440,
+      "identity": "96:46242",
+      "tabs": {
+        "Resumo": "I96:50580;96:37699",
+        "Jogos": "I96:50580;96:37703",
+        "Elenco": "I96:50580;96:37709"
+      },
+      "panel": "96:46287",
+      "controls": {
+        "favorite": "I96:46242;96:37674",
+        "share": "I96:46242;96:37678",
+        "back": "I96:46242;96:37669",
+        "selector": "96:46370",
+        "openMatch": "96:46331"
+      },
+      "height": 1033,
+      "nodes": 179,
+      "nodeCount": 179
+    },
+    {
+      "root": "96:46389",
+      "header": "96:46390",
+      "content": "96:46404",
+      "tab": "Resumo",
+      "variant": "knockout-two",
+      "width": 390,
+      "identity": "96:46405",
+      "tabs": {
+        "Resumo": "I96:50596;96:38116",
+        "Jogos": "I96:50596;96:38120",
+        "Elenco": "I96:50596;96:38126"
+      },
+      "panel": "96:46447",
+      "controls": {
+        "favorite": "I96:46405;96:38094",
+        "share": "I96:46405;96:38097",
+        "back": "I96:46405;96:38090",
+        "selector": "96:46528",
+        "openMatch": "96:46491"
+      },
+      "height": 1286,
+      "nodes": 158,
+      "nodeCount": 158
+    },
+    {
+      "root": "96:46547",
+      "header": "96:46548",
+      "content": "96:46575",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 1024,
+      "identity": "96:46576",
+      "tabs": {
+        "Resumo": "I96:50612;96:49873",
+        "Jogos": "I96:50612;96:49877",
+        "Elenco": "I96:50612;96:49883"
+      },
+      "panel": "96:46621",
+      "filters": {
+        "Próximos": "96:46623",
+        "Resultados": "96:46630"
+      },
+      "height": 1152,
+      "nodes": 230,
+      "controls": {
+        "favorite": "I96:46576;96:37674",
+        "share": "I96:46576;96:37678",
+        "back": "I96:46576;96:37669"
+      },
+      "nodeCount": 230
+    },
+    {
+      "root": "96:46777",
+      "header": "96:46778",
+      "content": "96:46808",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 2560,
+      "identity": "96:46809",
+      "tabs": {
+        "Resumo": "I96:50628;96:49873",
+        "Jogos": "I96:50628;96:49877",
+        "Elenco": "I96:50628;96:49883"
+      },
+      "panel": "96:46854",
+      "filters": {
+        "Próximos": "96:46856",
+        "Resultados": "96:46863"
+      },
+      "height": 1168,
+      "nodes": 233,
+      "controls": {
+        "favorite": "I96:46809;96:37674",
+        "share": "I96:46809;96:37678",
+        "back": "I96:46809;96:37669"
+      },
+      "nodeCount": 233
+    },
+    {
+      "root": "96:47010",
+      "header": "96:47011",
+      "content": "96:47025",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 768,
+      "identity": "96:47026",
+      "tabs": {
+        "Resumo": "I96:50644;96:49907",
+        "Jogos": "I96:50644;96:49911",
+        "Elenco": "I96:50644;96:49917"
+      },
+      "panel": "96:47068",
+      "filters": {
+        "Próximos": "96:47070",
+        "Resultados": "96:47077"
+      },
+      "height": 1456,
+      "nodes": 204,
+      "controls": {
+        "favorite": "I96:47026;96:38094",
+        "share": "I96:47026;96:38097",
+        "back": "I96:47026;96:38090"
+      },
+      "nodeCount": 204
+    },
+    {
+      "root": "96:47214",
+      "header": "96:47215",
+      "content": "96:47229",
+      "tab": "Jogos",
+      "variant": "results",
+      "width": 320,
+      "identity": "96:47230",
+      "tabs": {
+        "Resumo": "I96:50660;96:49907",
+        "Jogos": "I96:50660;96:49911",
+        "Elenco": "I96:50660;96:49917"
+      },
+      "panel": "96:47272",
+      "filters": {
+        "Próximos": "96:47274",
+        "Resultados": "96:47281"
+      },
+      "height": 1440,
+      "nodes": 204,
+      "controls": {
+        "favorite": "I96:47230;96:38094",
+        "share": "I96:47230;96:38097",
+        "back": "I96:47230;96:38090"
+      },
+      "nodeCount": 204
+    },
+    {
+      "root": "96:48188",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "copied",
+      "height": 1325,
+      "nodes": 288,
+      "tabs": {
+        "Resumo": "I96:50676;96:37699",
+        "Jogos": "I96:50676;96:37703",
+        "Elenco": "I96:50676;96:37709"
+      },
+      "controls": {
+        "favorite": "I96:48192;96:37674",
+        "share": "I96:48192;96:37678",
+        "back": "I96:48192;96:37669",
+        "selector": "I96:48203;96:38615",
+        "openMatch": "I96:48203;96:38515"
+      },
+      "feedback": "96:49812",
+      "nodeCount": 288
+    },
+    {
+      "root": "96:48463",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "copied",
+      "height": 1931,
+      "nodes": 263,
+      "tabs": {
+        "Resumo": "I96:50692;96:38116",
+        "Jogos": "I96:50692;96:38120",
+        "Elenco": "I96:50692;96:38126"
+      },
+      "controls": {
+        "favorite": "I96:48474;96:38094",
+        "share": "I96:48474;96:38097",
+        "back": "I96:48474;96:38090",
+        "selector": "I96:48485;96:38720",
+        "openMatch": "I96:48485;96:38714"
+      },
+      "feedback": "96:49825",
+      "nodeCount": 263
+    },
+    {
+      "root": "96:48713",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "focus",
+      "height": 1329,
+      "nodes": 275,
+      "tabs": {
+        "Resumo": "I96:50708;96:37699",
+        "Jogos": "I96:50708;96:37703",
+        "Elenco": "I96:50708;96:37709"
+      },
+      "controls": {
+        "favorite": "I96:48717;96:37674",
+        "share": "I96:48717;96:37678",
+        "back": "I96:48717;96:37669",
+        "selector": "I96:48728;96:38615",
+        "openMatch": "I96:48728;96:38515"
+      },
+      "nodeCount": 275
+    },
+    {
+      "root": "96:48988",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "focus",
+      "height": 1935,
+      "nodes": 250,
+      "tabs": {
+        "Resumo": "I96:50724;96:38116",
+        "Jogos": "I96:50724;96:38120",
+        "Elenco": "I96:50724;96:38126"
+      },
+      "controls": {
+        "favorite": "I96:48999;96:38094",
+        "share": "I96:48999;96:38097",
+        "back": "I96:48999;96:38090",
+        "selector": "I96:49010;96:38720",
+        "openMatch": "I96:49010;96:38714"
+      },
+      "nodeCount": 250
+    },
+    {
+      "root": "96:49238",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "selector-open",
+      "height": 1325,
+      "nodes": 291,
+      "tabs": {
+        "Resumo": "I96:50740;96:37699",
+        "Jogos": "I96:50740;96:37703",
+        "Elenco": "I96:50740;96:37709"
+      },
+      "controls": {
+        "favorite": "I96:49242;96:37674",
+        "share": "I96:49242;96:37678",
+        "back": "I96:49242;96:37669",
+        "selector": "I96:49253;96:38615",
+        "openMatch": "I96:49253;96:38515"
+      },
+      "options": {
+        "default": "96:49841",
+        "knockout-single": "96:49846",
+        "knockout-two": "96:49851"
+      },
+      "menu": "96:49840",
+      "nodeCount": 291
+    },
+    {
+      "root": "96:49513",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "selector-open",
+      "height": 1931,
+      "nodes": 266,
+      "tabs": {
+        "Resumo": "I96:50756;96:38116",
+        "Jogos": "I96:50756;96:38120",
+        "Elenco": "I96:50756;96:38126"
+      },
+      "controls": {
+        "favorite": "I96:49524;96:38094",
+        "share": "I96:49524;96:38097",
+        "back": "I96:49524;96:38090",
+        "selector": "I96:49535;96:38720",
+        "openMatch": "I96:49535;96:38714"
+      },
+      "options": {
+        "default": "96:49857",
+        "knockout-single": "96:49862",
+        "knockout-two": "96:49867"
+      },
+      "menu": "96:49856",
+      "nodeCount": 266
+    },
+    {
+      "root": "97:50812",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "default",
+      "height": 1325,
+      "nodes": 275,
+      "tabs": {
+        "Resumo": "I97:50817;96:37699",
+        "Jogos": "I97:50817;96:37703",
+        "Elenco": "I97:50817;96:37709"
+      },
+      "controls": {
+        "favorite": "I97:50816;96:37674",
+        "share": "I97:50816;96:37678",
+        "back": "I97:50816;96:37669",
+        "selector": "I97:50818;96:38615",
+        "openMatch": "I97:50818;96:38515"
+      },
+      "options": {},
+      "nodeCount": 275
+    },
+    {
+      "root": "97:51087",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "default",
+      "height": 1931,
+      "nodes": 250,
+      "tabs": {
+        "Resumo": "I97:51099;96:38116",
+        "Jogos": "I97:51099;96:38120",
+        "Elenco": "I97:51099;96:38126"
+      },
+      "controls": {
+        "favorite": "I97:51098;96:38094",
+        "share": "I97:51098;96:38097",
+        "back": "I97:51098;96:38090",
+        "selector": "I97:51100;96:38720",
+        "openMatch": "I97:51100;96:38714"
+      },
+      "options": {},
+      "nodeCount": 250
+    },
+    {
+      "root": "97:51337",
+      "width": 1440,
+      "tab": "Jogos",
+      "variant": "default",
+      "height": 760,
+      "nodes": 149,
+      "tabs": {
+        "Resumo": "I97:51342;96:49873",
+        "Jogos": "I97:51342;96:49877",
+        "Elenco": "I97:51342;96:49883"
+      },
+      "controls": {
+        "favorite": "I97:51341;96:37674",
+        "share": "I97:51341;96:37678",
+        "back": "I97:51341;96:37669"
+      },
+      "options": {},
+      "nodeCount": 149
+    },
+    {
+      "root": "97:51486",
+      "width": 390,
+      "tab": "Jogos",
+      "variant": "default",
+      "height": 840,
+      "nodes": 122,
+      "tabs": {
+        "Resumo": "I97:51498;96:49907",
+        "Jogos": "I97:51498;96:49911",
+        "Elenco": "I97:51498;96:49917"
+      },
+      "controls": {
+        "favorite": "I97:51497;96:38094",
+        "share": "I97:51497;96:38097",
+        "back": "I97:51497;96:38090"
+      },
+      "options": {},
+      "nodeCount": 122
+    },
+    {
+      "root": "97:51608",
+      "width": 1440,
+      "tab": "Jogos",
+      "variant": "results",
+      "height": 1168,
+      "nodes": 233,
+      "tabs": {
+        "Resumo": "I97:51613;96:49873",
+        "Jogos": "I97:51613;96:49877",
+        "Elenco": "I97:51613;96:49883"
+      },
+      "controls": {
+        "favorite": "I97:51612;96:37674",
+        "share": "I97:51612;96:37678",
+        "back": "I97:51612;96:37669"
+      },
+      "options": {},
+      "nodeCount": 233
+    },
+    {
+      "root": "97:51841",
+      "width": 390,
+      "tab": "Jogos",
+      "variant": "results",
+      "height": 1440,
+      "nodes": 204,
+      "tabs": {
+        "Resumo": "I97:51853;96:49907",
+        "Jogos": "I97:51853;96:49911",
+        "Elenco": "I97:51853;96:49917"
+      },
+      "controls": {
+        "favorite": "I97:51852;96:38094",
+        "share": "I97:51852;96:38097",
+        "back": "I97:51852;96:38090"
+      },
+      "options": {},
+      "nodeCount": 204
+    },
+    {
+      "root": "97:52045",
+      "width": 1440,
+      "tab": "Elenco",
+      "variant": "default",
+      "height": 917,
+      "nodes": 193,
+      "tabs": {
+        "Resumo": "I97:52050;96:49890",
+        "Jogos": "I97:52050;96:49894",
+        "Elenco": "I97:52050;96:49900"
+      },
+      "controls": {
+        "favorite": "I97:52049;96:37674",
+        "share": "I97:52049;96:37678",
+        "back": "I97:52049;96:37669"
+      },
+      "options": {},
+      "nodeCount": 193
+    },
+    {
+      "root": "97:52238",
+      "width": 390,
+      "tab": "Elenco",
+      "variant": "default",
+      "height": 869,
+      "nodes": 154,
+      "tabs": {
+        "Resumo": "I97:52250;96:49924",
+        "Jogos": "I97:52250;96:49928",
+        "Elenco": "I97:52250;96:49934"
+      },
+      "controls": {
+        "favorite": "I97:52249;96:38094",
+        "share": "I97:52249;96:38097",
+        "back": "I97:52249;96:38090"
+      },
+      "options": {},
+      "nodeCount": 154
+    },
+    {
+      "root": "97:52392",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "saved",
+      "height": 1325,
+      "nodes": 284,
+      "tabs": {
+        "Resumo": "I97:52417;96:37699",
+        "Jogos": "I97:52417;96:37703",
+        "Elenco": "I97:52417;96:37709"
+      },
+      "controls": {
+        "favorite": "97:52402",
+        "share": "97:52405",
+        "back": "97:52398",
+        "selector": "97:52439",
+        "openMatch": "97:52424"
+      },
+      "feedback": "97:52478",
+      "options": {},
+      "nodeCount": 284
+    },
+    {
+      "root": "97:52676",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "saved",
+      "height": 1931,
+      "nodes": 259,
+      "tabs": {
+        "Resumo": "I97:52705;96:38116",
+        "Jogos": "I97:52705;96:38120",
+        "Elenco": "I97:52705;96:38126"
+      },
+      "controls": {
+        "favorite": "97:52692",
+        "share": "97:52694",
+        "back": "97:52689",
+        "selector": "97:52717",
+        "openMatch": "97:52712"
+      },
+      "feedback": "97:52766",
+      "options": {},
+      "nodeCount": 259
+    },
+    {
+      "root": "97:52935",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "copied",
+      "height": 1325,
+      "nodes": 288,
+      "tabs": {
+        "Resumo": "I97:52940;96:37699",
+        "Jogos": "I97:52940;96:37703",
+        "Elenco": "I97:52940;96:37709"
+      },
+      "controls": {
+        "favorite": "I97:52939;96:37674",
+        "share": "I97:52939;96:37678",
+        "back": "I97:52939;96:37669",
+        "selector": "I97:52941;96:38615",
+        "openMatch": "I97:52941;96:38515"
+      },
+      "feedback": "97:52942",
+      "options": {},
+      "nodeCount": 288
+    },
+    {
+      "root": "97:53223",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "copied",
+      "height": 1931,
+      "nodes": 263,
+      "tabs": {
+        "Resumo": "I97:53235;96:38116",
+        "Jogos": "I97:53235;96:38120",
+        "Elenco": "I97:53235;96:38126"
+      },
+      "controls": {
+        "favorite": "I97:53234;96:38094",
+        "share": "I97:53234;96:38097",
+        "back": "I97:53234;96:38090",
+        "selector": "I97:53236;96:38720",
+        "openMatch": "I97:53236;96:38714"
+      },
+      "feedback": "97:53237",
+      "options": {},
+      "nodeCount": 263
+    },
+    {
+      "root": "97:53486",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "selector-open",
+      "height": 1325,
+      "nodes": 291,
+      "tabs": {
+        "Resumo": "I97:53491;96:37699",
+        "Jogos": "I97:53491;96:37703",
+        "Elenco": "I97:53491;96:37709"
+      },
+      "controls": {
+        "favorite": "I97:53490;96:37674",
+        "share": "I97:53490;96:37678",
+        "back": "I97:53490;96:37669",
+        "selector": "I97:53492;96:38615",
+        "openMatch": "I97:53492;96:38515"
+      },
+      "options": {
+        "default": "97:53494",
+        "knockout-single": "97:53497",
+        "knockout-two": "97:53500"
+      },
+      "nodeCount": 291
+    },
+    {
+      "root": "97:53777",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "selector-open",
+      "height": 1931,
+      "nodes": 266,
+      "tabs": {
+        "Resumo": "I97:53789;96:38116",
+        "Jogos": "I97:53789;96:38120",
+        "Elenco": "I97:53789;96:38126"
+      },
+      "controls": {
+        "favorite": "I97:53788;96:38094",
+        "share": "I97:53788;96:38097",
+        "back": "I97:53788;96:38090",
+        "selector": "I97:53790;96:38720",
+        "openMatch": "I97:53790;96:38714"
+      },
+      "options": {
+        "default": "97:53792",
+        "knockout-single": "97:53795",
+        "knockout-two": "97:53798"
+      },
+      "nodeCount": 266
+    },
+    {
+      "root": "97:54043",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "knockout-single",
+      "height": 825,
+      "nodes": 146,
+      "tabs": {
+        "Resumo": "I97:54048;96:37699",
+        "Jogos": "I97:54048;96:37703",
+        "Elenco": "I97:54048;96:37709"
+      },
+      "controls": {
+        "favorite": "I97:54047;96:37674",
+        "share": "I97:54047;96:37678",
+        "back": "I97:54047;96:37669",
+        "selector": "97:54060",
+        "openMatch": "97:54055"
+      },
+      "options": {},
+      "nodeCount": 146
+    },
+    {
+      "root": "97:54189",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "knockout-single",
+      "height": 1014,
+      "nodes": 127,
+      "tabs": {
+        "Resumo": "I97:54201;96:38116",
+        "Jogos": "I97:54201;96:38120",
+        "Elenco": "I97:54201;96:38126"
+      },
+      "controls": {
+        "favorite": "I97:54200;96:38094",
+        "share": "I97:54200;96:38097",
+        "back": "I97:54200;96:38090",
+        "selector": "97:54213",
+        "openMatch": "97:54208"
+      },
+      "options": {},
+      "nodeCount": 127
+    },
+    {
+      "root": "97:54316",
+      "width": 1440,
+      "tab": "Resumo",
+      "variant": "knockout-two",
+      "height": 1033,
+      "nodes": 179,
+      "tabs": {
+        "Resumo": "I97:54321;96:37699",
+        "Jogos": "I97:54321;96:37703",
+        "Elenco": "I97:54321;96:37709"
+      },
+      "controls": {
+        "favorite": "I97:54320;96:37674",
+        "share": "I97:54320;96:37678",
+        "back": "I97:54320;96:37669",
+        "selector": "97:54337",
+        "openMatch": "97:54328"
+      },
+      "options": {},
+      "nodeCount": 179
+    },
+    {
+      "root": "97:54495",
+      "width": 390,
+      "tab": "Resumo",
+      "variant": "knockout-two",
+      "height": 1286,
+      "nodes": 158,
+      "tabs": {
+        "Resumo": "I97:54507;96:38116",
+        "Jogos": "I97:54507;96:38120",
+        "Elenco": "I97:54507;96:38126"
+      },
+      "controls": {
+        "favorite": "I97:54506;96:38094",
+        "share": "I97:54506;96:38097",
+        "back": "I97:54506;96:38090",
+        "selector": "97:54523",
+        "openMatch": "97:54514"
+      },
+      "options": {},
+      "nodeCount": 158
+    },
+    {
+      "root": "97:54743",
+      "width": 1440,
+      "kind": "scheduled-reference",
+      "height": 1325,
+      "nodeCount": 233
+    },
+    {
+      "root": "97:54981",
+      "width": 390,
+      "kind": "scheduled-reference",
+      "height": 1000,
+      "nodeCount": 98
+    }
+  ],
+  "components": {
+    "identity-wide": "96:37696",
+    "tabs-wide": "96:37714",
+    "summary-wide": "96:38669",
+    "roster-wide": "96:38014",
+    "games-wide": "96:38935",
+    "identity-compact": "96:38114",
+    "tabs-compact": "96:38131",
+    "summary-compact": "96:38862",
+    "roster-compact": "96:38405",
+    "games-compact": "96:39000",
+    "player-wide": "96:47490",
+    "player-compact": "96:47907",
+    "tabs-Jogos-wide": "96:49888",
+    "tabs-Elenco-wide": "96:49905",
+    "tabs-Jogos-compact": "96:49922",
+    "tabs-Elenco-compact": "96:49939"
+  },
+  "api": {
+    "identity-wide": {
+      "id": "96:37696",
+      "name": "Clube / Identity / wide",
+      "type": "COMPONENT",
+      "properties": {
+        "Club#96:601": {
+          "type": "TEXT",
+          "defaultValue": "Aurora FC"
+        },
+        "Tag#96:602": {
+          "type": "TEXT",
+          "defaultValue": "AUR"
+        }
+      }
+    },
+    "identity-compact": {
+      "id": "96:38114",
+      "name": "Clube / Identity / compact",
+      "type": "COMPONENT",
+      "properties": {
+        "Club#96:603": {
+          "type": "TEXT",
+          "defaultValue": "Aurora FC"
+        },
+        "Tag#96:604": {
+          "type": "TEXT",
+          "defaultValue": "AUR"
+        }
+      }
+    },
+    "player-wide": {
+      "id": "96:47490",
+      "name": "Clube / Player row / wide",
+      "type": "COMPONENT",
+      "properties": {
+        "Nick#96:605": {
+          "type": "TEXT",
+          "defaultValue": "Atlas"
+        },
+        "GameID#96:606": {
+          "type": "TEXT",
+          "defaultValue": "#12345678"
+        },
+        "Position#96:607": {
+          "type": "TEXT",
+          "defaultValue": "GK"
+        },
+        "Captain#96:608": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Goals#96:609": {
+          "type": "TEXT",
+          "defaultValue": "4"
+        },
+        "Assists#96:610": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        }
+      }
+    },
+    "player-compact": {
+      "id": "96:47907",
+      "name": "Clube / Player row / compact",
+      "type": "COMPONENT",
+      "properties": {
+        "Nick#96:611": {
+          "type": "TEXT",
+          "defaultValue": "Atlas"
+        },
+        "GameID#96:612": {
+          "type": "TEXT",
+          "defaultValue": "#12345678"
+        },
+        "Position#96:613": {
+          "type": "TEXT",
+          "defaultValue": "GK"
+        },
+        "Captain#96:614": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Goals#96:615": {
+          "type": "TEXT",
+          "defaultValue": "4"
+        },
+        "Assists#96:616": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        }
+      }
+    },
+    "summary-wide": {
+      "id": "96:38669",
+      "name": "Clube / Resumo / wide",
+      "type": "COMPONENT",
+      "properties": {
+        "Position#96:617": {
+          "type": "TEXT",
+          "defaultValue": "3º"
+        },
+        "Points#96:618": {
+          "type": "TEXT",
+          "defaultValue": "10"
+        },
+        "Jogos#96:619": {
+          "type": "TEXT",
+          "defaultValue": "5"
+        },
+        "Vitórias#96:620": {
+          "type": "TEXT",
+          "defaultValue": "3"
+        },
+        "Empates#96:621": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "Derrotas#96:622": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "GoalSummary#96:623": {
+          "type": "TEXT",
+          "defaultValue": "9 pró · 5 contra"
+        },
+        "GoalDifference#96:624": {
+          "type": "TEXT",
+          "defaultValue": "+4 saldo"
+        }
+      }
+    },
+    "summary-compact": {
+      "id": "96:38862",
+      "name": "Clube / Resumo / compact",
+      "type": "COMPONENT",
+      "properties": {
+        "Position#96:625": {
+          "type": "TEXT",
+          "defaultValue": "3º"
+        },
+        "Points#96:626": {
+          "type": "TEXT",
+          "defaultValue": "10"
+        },
+        "Jogos#96:627": {
+          "type": "TEXT",
+          "defaultValue": "5"
+        },
+        "Vitórias#96:628": {
+          "type": "TEXT",
+          "defaultValue": "3"
+        },
+        "Empates#96:629": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "Derrotas#96:630": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "GoalSummary#96:631": {
+          "type": "TEXT",
+          "defaultValue": "9 pró · 5 contra"
+        },
+        "GoalDifference#96:632": {
+          "type": "TEXT",
+          "defaultValue": "+4 saldo"
+        }
+      }
+    }
+  },
+  "reactions": [
+    {
+      "node": "I96:49940;96:37703",
+      "destination": "96:39276"
+    },
+    {
+      "node": "I96:49940;96:37709",
+      "destination": "96:39425"
+    },
+    {
+      "node": "I96:49956;96:49873",
+      "destination": "96:39001"
+    },
+    {
+      "node": "I96:49956;96:49883",
+      "destination": "96:39425"
+    },
+    {
+      "node": "I96:49972;96:49890",
+      "destination": "96:39001"
+    },
+    {
+      "node": "I96:49972;96:49894",
+      "destination": "96:39276"
+    },
+    {
+      "node": "I96:49988;96:37703",
+      "destination": "96:39874"
+    },
+    {
+      "node": "I96:49988;96:37709",
+      "destination": "96:40020"
+    },
+    {
+      "node": "I96:50004;96:49873",
+      "destination": "96:39602"
+    },
+    {
+      "node": "I96:50004;96:49883",
+      "destination": "96:40020"
+    },
+    {
+      "node": "I96:50020;96:49890",
+      "destination": "96:39602"
+    },
+    {
+      "node": "I96:50020;96:49894",
+      "destination": "96:39874"
+    },
+    {
+      "node": "I96:50036;96:37703",
+      "destination": "96:40469"
+    },
+    {
+      "node": "I96:50036;96:37709",
+      "destination": "96:40618"
+    },
+    {
+      "node": "I96:50052;96:49873",
+      "destination": "96:40194"
+    },
+    {
+      "node": "I96:50052;96:49883",
+      "destination": "96:40618"
+    },
+    {
+      "node": "I96:50068;96:49890",
+      "destination": "96:40194"
+    },
+    {
+      "node": "I96:50068;96:49894",
+      "destination": "96:40469"
+    },
+    {
+      "node": "I96:50084;96:38120",
+      "destination": "96:41045"
+    },
+    {
+      "node": "I96:50084;96:38126",
+      "destination": "96:41167"
+    },
+    {
+      "node": "I96:50100;96:49907",
+      "destination": "96:40795"
+    },
+    {
+      "node": "I96:50100;96:49917",
+      "destination": "96:41167"
+    },
+    {
+      "node": "I96:50116;96:49924",
+      "destination": "96:40795"
+    },
+    {
+      "node": "I96:50116;96:49928",
+      "destination": "96:41045"
+    },
+    {
+      "node": "I96:50132;96:38120",
+      "destination": "96:41555"
+    },
+    {
+      "node": "I96:50132;96:38126",
+      "destination": "96:41677"
+    },
+    {
+      "node": "I96:50148;96:49907",
+      "destination": "96:41305"
+    },
+    {
+      "node": "I96:50148;96:49917",
+      "destination": "96:41677"
+    },
+    {
+      "node": "I96:50164;96:49924",
+      "destination": "96:41305"
+    },
+    {
+      "node": "I96:50164;96:49928",
+      "destination": "96:41555"
+    },
+    {
+      "node": "I96:50180;96:38120",
+      "destination": "96:42065"
+    },
+    {
+      "node": "I96:50180;96:38126",
+      "destination": "96:42187"
+    },
+    {
+      "node": "I96:50196;96:49907",
+      "destination": "96:41815"
+    },
+    {
+      "node": "I96:50196;96:49917",
+      "destination": "96:42187"
+    },
+    {
+      "node": "I96:50212;96:49924",
+      "destination": "96:41815"
+    },
+    {
+      "node": "I96:50212;96:49928",
+      "destination": "96:42065"
+    },
+    {
+      "node": "I97:50817;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:50817;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:50816;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:50816;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "I97:50818;96:38615",
+      "destination": "97:53486"
+    },
+    {
+      "node": "I97:51099;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:51099;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:51098;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:51098;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "I97:51100;96:38720",
+      "destination": "97:53777"
+    },
+    {
+      "node": "I97:51342;96:49873",
+      "destination": "97:50812"
+    },
+    {
+      "node": "I97:51342;96:49883",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:51343;96:38872",
+      "destination": "97:51608"
+    },
+    {
+      "node": "I97:51341;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:51341;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "I97:51498;96:49907",
+      "destination": "97:51087"
+    },
+    {
+      "node": "I97:51498;96:49917",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:51499;96:38945",
+      "destination": "97:51841"
+    },
+    {
+      "node": "I97:51497;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:51497;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "I97:51613;96:49873",
+      "destination": "97:50812"
+    },
+    {
+      "node": "I97:51613;96:49883",
+      "destination": "97:52045"
+    },
+    {
+      "node": "97:51616",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:51612;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:51612;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "I97:51853;96:49907",
+      "destination": "97:51087"
+    },
+    {
+      "node": "I97:51853;96:49917",
+      "destination": "97:52238"
+    },
+    {
+      "node": "97:51856",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:51852;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:51852;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "I97:52050;96:49890",
+      "destination": "97:50812"
+    },
+    {
+      "node": "I97:52050;96:49894",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:52049;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:52049;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "I97:52250;96:49924",
+      "destination": "97:51087"
+    },
+    {
+      "node": "I97:52250;96:49928",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:52249;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:52249;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "I97:52417;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:52417;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "97:52402",
+      "destination": "97:50812"
+    },
+    {
+      "node": "97:52405",
+      "destination": "97:52935"
+    },
+    {
+      "node": "97:52439",
+      "destination": "97:53486"
+    },
+    {
+      "node": "I97:52705;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:52705;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "97:52692",
+      "destination": "97:51087"
+    },
+    {
+      "node": "97:52694",
+      "destination": "97:53223"
+    },
+    {
+      "node": "97:52717",
+      "destination": "97:53777"
+    },
+    {
+      "node": "I97:52940;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:52940;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:52939;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:52941;96:38615",
+      "destination": "97:53486"
+    },
+    {
+      "node": "I97:53235;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:53235;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:53234;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:53236;96:38720",
+      "destination": "97:53777"
+    },
+    {
+      "node": "I97:53491;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:53491;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:53490;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:53490;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "97:53494",
+      "destination": "97:50812"
+    },
+    {
+      "node": "97:53497",
+      "destination": "97:54043"
+    },
+    {
+      "node": "97:53500",
+      "destination": "97:54316"
+    },
+    {
+      "node": "I97:53789;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:53789;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:53788;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:53788;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "97:53792",
+      "destination": "97:51087"
+    },
+    {
+      "node": "97:53795",
+      "destination": "97:54189"
+    },
+    {
+      "node": "97:53798",
+      "destination": "97:54495"
+    },
+    {
+      "node": "I97:54048;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:54048;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:54047;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:54047;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "97:54060",
+      "destination": "97:53486"
+    },
+    {
+      "node": "I97:54201;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:54201;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:54200;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:54200;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "97:54213",
+      "destination": "97:53777"
+    },
+    {
+      "node": "I97:54321;96:37703",
+      "destination": "97:51337"
+    },
+    {
+      "node": "I97:54321;96:37709",
+      "destination": "97:52045"
+    },
+    {
+      "node": "I97:54320;96:37674",
+      "destination": "97:52392"
+    },
+    {
+      "node": "I97:54320;96:37678",
+      "destination": "97:52935"
+    },
+    {
+      "node": "97:54337",
+      "destination": "97:53486"
+    },
+    {
+      "node": "I97:54507;96:38120",
+      "destination": "97:51486"
+    },
+    {
+      "node": "I97:54507;96:38126",
+      "destination": "97:52238"
+    },
+    {
+      "node": "I97:54506;96:38094",
+      "destination": "97:52676"
+    },
+    {
+      "node": "I97:54506;96:38097",
+      "destination": "97:53223"
+    },
+    {
+      "node": "97:54523",
+      "destination": "97:53777"
+    }
+  ],
+  "limits": [
+    "Native editable Figma only; no app/database changes",
+    "Synthetic sporting fixtures",
+    "Prototype pending real storage/share, filters and context persistence",
+    "KO prototypes isolated edition samples; tabs/favorite/share static on these samples",
+    "No penalties or unprovided club facts",
+    "No web detector: native Figma artifact"
+  ],
+  "clippingCandidates": [],
+  "captureRound": 2,
+  "reviewFixRound": 1
+}

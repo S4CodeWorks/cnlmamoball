@@ -23,7 +23,6 @@ import {
   createCompetition, updateCompetition, deleteCompetition,
   fetchMatches, createMatch, updateMatch, deleteMatch,
   createNews, deleteNews,
-  updateInscricaoStatus,
   fetchPlayers, createPlayer, updatePlayer, deletePlayer,
   fetchPlayerCompetitions, setPlayerCompetitions,
   fetchClubsInCompetition, enrollClubWithRoster, unenrollClubWithRoster,
@@ -60,11 +59,10 @@ function uniqueSlug(base: string, takenIds: string[]): string {
   return `${base}-${n}`;
 }
 
-type Section = 'dashboard' | 'inscricoes' | 'times' | 'partidas' | 'noticias' | 'competicoes' | 'avisos';
+type Section = 'dashboard' | 'times' | 'partidas' | 'noticias' | 'competicoes' | 'avisos';
 
 const SECTIONS: { id: Section; label: string; icon: string }[] = [
   { id: 'dashboard',   label: 'Início',      icon: 'dashboard' },
-  { id: 'inscricoes',  label: 'Inscrições',  icon: 'ticket' },
   { id: 'times',       label: 'Times',       icon: 'shield' },
   { id: 'partidas',    label: 'Partidas',    icon: 'ball' },
   { id: 'noticias',    label: 'Notícias',    icon: 'news' },
@@ -72,22 +70,21 @@ const SECTIONS: { id: Section; label: string; icon: string }[] = [
   { id: 'competicoes', label: 'Competições', icon: 'trophy' },
 ];
 
-function DashStat({ n, l, hot }: { n: string; l: string; hot?: boolean }) {
+function DashStat({ n, l }: { n: string; l: string }) {
   return (
-    <div style={{ padding: '16px 18px', borderRadius: 'var(--r-lg)', background: hot ? 'color-mix(in srgb, var(--live) 14%, var(--surface-c))' : 'var(--surface-c)', border: hot ? '1px solid color-mix(in srgb, var(--live) 26%, transparent)' : '1px solid transparent' }}>
-      <div className="mono tabular" style={{ fontSize: 22, fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1, color: hot ? 'var(--live)' : 'var(--on-surface)' }}>{n}</div>
+    <div style={{ padding: '16px 18px', borderRadius: 'var(--r-lg)', background: 'var(--surface-c)', border: '1px solid transparent' }}>
+      <div className="mono tabular" style={{ fontSize: 22, fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1, color: 'var(--on-surface)' }}>{n}</div>
       <div style={{ fontSize: 12, color: 'var(--on-surface-variant)', marginTop: 6 }}>{l}</div>
     </div>
   );
 }
 
-function AdminAction({ icon, label, sub, onClick, last, badge }: { icon: string; label: string; sub: string; onClick: () => void; last?: boolean; badge?: boolean }) {
+function AdminAction({ icon, label, sub, onClick, last }: { icon: string; label: string; sub: string; onClick: () => void; last?: boolean }) {
   return (
     <button onClick={onClick} className="tap"
       style={{ width: '100%', textAlign: 'left', display: 'grid', gridTemplateColumns: '44px 1fr 24px', alignItems: 'center', gap: 14, padding: '14px 16px', borderBottom: last ? 'none' : '1px solid var(--outline-variant)' }}>
-      <span style={{ width: 40, height: 40, borderRadius: 12, background: badge ? 'color-mix(in srgb, var(--live) 18%, transparent)' : 'var(--surface-c-high)', color: badge ? 'var(--live)' : 'var(--on-surface)', display: 'grid', placeItems: 'center', position: 'relative' }}>
+      <span style={{ width: 40, height: 40, borderRadius: 12, background: 'var(--surface-c-high)', color: 'var(--on-surface)', display: 'grid', placeItems: 'center' }}>
         {I[icon]}
-        {badge && <span style={{ position: 'absolute', top: -4, right: -4, background: 'var(--live)', color: '#fff', width: 16, height: 16, borderRadius: 999, fontSize: 10, fontWeight: 700, display: 'grid', placeItems: 'center', border: '2px solid var(--surface-c)' }}>!</span>}
       </span>
       <div>
         <div style={{ fontSize: 14.5, fontWeight: 600 }}>{label}</div>
@@ -101,8 +98,7 @@ function AdminAction({ icon, label, sub, onClick, last, badge }: { icon: string;
 // ── Dashboard ─────────────────────────────────────────────────────────────────
 
 function AdminDashboard({ onSection }: { onSection: (s: Section) => void }) {
-  const { clubs, matches, news, standings, inscricoes, activeComp } = useData();
-  const pendentes = inscricoes.filter(i => i.status === 'pendente').length;
+  const { clubs, matches, news, standings, activeComp } = useData();
   const semResultado = matches.filter(m => m.status === 'agendado').length;
 
   return (
@@ -126,120 +122,14 @@ function AdminDashboard({ onSection }: { onSection: (s: Section) => void }) {
         <DashStat n={String(clubs.length)}    l="Clubes cadastrados" />
         <DashStat n={String(standings.length)} l="Na classificação" />
         <DashStat n={String(matches.length)}  l="Partidas" />
-        <DashStat n={String(pendentes)}        l="Inscrições pendentes" hot={pendentes > 0} />
+        <DashStat n={String(news.length)} l="Notícias publicadas" />
       </div>
       <div className="eyebrow" style={{ padding: '12px 4px 10px' }}>AÇÕES RÁPIDAS</div>
       <div className="card-filled">
-        <AdminAction icon="ticket"  label="Aprovar inscrições"    sub={pendentes > 0 ? `${pendentes} pendentes` : 'Nenhuma pendente'} onClick={() => onSection('inscricoes')} badge={pendentes > 0} />
         <AdminAction icon="ball"    label="Lançar resultado"      sub={`${semResultado} agendados`} onClick={() => onSection('partidas')} />
         <AdminAction icon="news"    label="Publicar notícia"      sub="Editor rápido" onClick={() => onSection('noticias')} />
         <AdminAction icon="trophy"  label="Gerenciar competições" sub={`${activeComp ? '1 ativa' : 'Nenhuma ativa'}`} onClick={() => onSection('competicoes')} last />
       </div>
-    </div>
-  );
-}
-
-// ── Inscrições ────────────────────────────────────────────────────────────────
-
-function AdminInscricoes() {
-  const { showToast, showError } = useApp();
-  const { inscricoes, clubs, refresh } = useData();
-  const [busy, setBusy] = useState<number | null>(null);
-  const [expanded, setExpanded] = useState<number | null>(null);
-
-  const pendentes = inscricoes.filter(i => i.status === 'pendente');
-
-  const handle = async (id: number, action: 'aprovado' | 'recusado') => {
-    setBusy(id);
-    try {
-      if (action === 'aprovado') {
-        const it = inscricoes.find(x => x.id === id);
-        if (it && it.jogadores.length > 0) {
-          // Cria o clube e o elenco a partir dos dados estruturados da inscrição —
-          // o staff não precisa mais redigitar tudo em Times manualmente.
-          const clubId = uniqueSlug(slugify(it.nome), clubs.map(c => c.id));
-          await createClub({ id: clubId, nome: it.nome, tag: it.tag, color: '#3b82f6', color2: '#ffffff', logo_url: null });
-          await Promise.all(it.jogadores.map(j => createPlayer({
-            club_id: clubId,
-            nick: j.nick,
-            game_id: j.game_id,
-            discord: j.discord ?? null,
-            posicao: j.posicao ?? null,
-            is_captain: it.capitao_game_id ? j.game_id === it.capitao_game_id : j.nick.trim().toLowerCase() === it.capitao.trim().toLowerCase(),
-          })));
-          await enrollClubWithRoster(clubId, it.competition_id);
-        }
-      }
-      await updateInscricaoStatus(id, action);
-      showToast(action === 'aprovado' ? 'Time aprovado e criado!' : 'Inscrição recusada');
-      if (action === 'aprovado') {
-        const it = inscricoes.find(x => x.id === id);
-        if (it) sendBroadcast({ title: `${it.nome} entrou na competição!`, body: `Time ${it.tag} foi aprovado.`, url: '/' });
-      }
-      refresh();
-    } catch (e) {
-      showError(e);
-    } finally { setBusy(null); }
-  };
-
-  if (pendentes.length === 0) {
-    return (
-      <div style={{ padding: '0 16px' }}>
-        <div className="empty">
-          <div className="empty-icon">{I.check}</div>
-          <h3 style={{ margin: '0 0 6px', fontSize: 17, color: 'var(--on-surface)', fontWeight: 700 }}>Tudo em dia</h3>
-          <p style={{ margin: 0, fontSize: 14 }}>Nenhuma inscrição aguardando análise.</p>
-        </div>
-      </div>
-    );
-  }
-
-  return (
-    <div style={{ padding: '0 16px', display: 'flex', flexDirection: 'column', gap: 12 }}>
-      {pendentes.map(it => (
-        <div key={it.id} className="card-filled" style={{ padding: 0 }}>
-          <div style={{ padding: '16px 16px 12px', display: 'flex', alignItems: 'center', gap: 14 }}>
-            <div style={{ width: 48, height: 48, borderRadius: 12, background: 'var(--surface-c-high)', display: 'grid', placeItems: 'center', fontWeight: 800, fontSize: 14 }}>{it.tag}</div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: 15, fontWeight: 700 }}>{it.nome}</div>
-              <div style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>Capitão: {it.capitao} · {new Date(it.created_at).toLocaleDateString('pt-BR')}</div>
-            </div>
-          </div>
-          {(it.jogadores.length > 0 || it.roster) && (
-            <>
-              <button onClick={() => setExpanded(expanded === it.id ? null : it.id)} className="tap"
-                style={{ width: '100%', padding: '10px 16px', borderTop: '1px solid var(--outline-variant)', color: 'var(--primary)', fontSize: 13, fontWeight: 600, textAlign: 'left', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                {expanded === it.id ? 'Ocultar elenco' : `Ver elenco enviado${it.jogadores.length > 0 ? ` (${it.jogadores.length})` : ''}`}
-                <span style={{ width: 18, height: 18, transform: expanded === it.id ? 'rotate(180deg)' : '', transition: 'transform .2s' }}>{I.chevD}</span>
-              </button>
-              {expanded === it.id && (
-                it.jogadores.length > 0 ? (
-                  <div style={{ background: 'var(--surface-c-low)', borderTop: '1px solid var(--outline-variant)' }}>
-                    {it.jogadores.map((j, i) => (
-                      <div key={i} style={{ padding: '10px 18px', borderTop: i ? '1px solid var(--outline-variant)' : 'none', display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                        <span style={{ fontSize: 13.5, fontWeight: 600 }}>{j.nick}</span>
-                        <span className="mono" style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>#{j.game_id}</span>
-                        {j.discord && <span className="mono" style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>Discord: {j.discord}</span>}
-                        {j.posicao && (
-                          <span style={{ fontSize: 10, background: 'var(--surface-c-high)', color: 'var(--on-surface-variant)', padding: '2px 8px', borderRadius: 999, fontWeight: 700 }}>{j.posicao}</span>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <div style={{ padding: '12px 18px', background: 'var(--surface-c-low)', borderTop: '1px solid var(--outline-variant)', fontFamily: 'var(--mono)', fontSize: 12.5, lineHeight: 1.7, whiteSpace: 'pre-wrap', color: 'var(--on-surface-variant)' }}>{it.roster}</div>
-                )
-              )}
-            </>
-          )}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, padding: '12px 16px', borderTop: '1px solid var(--outline-variant)' }}>
-            <button disabled={busy === it.id} onClick={() => handle(it.id, 'recusado')} className="btn btn-outlined" style={{ height: 42 }}>Recusar</button>
-            <button disabled={busy === it.id} onClick={() => handle(it.id, 'aprovado')} className="btn btn-primary" style={{ height: 42 }}>
-              {busy === it.id ? '...' : it.jogadores.length > 0 ? 'Aprovar e criar time' : 'Aprovar'}
-            </button>
-          </div>
-        </div>
-      ))}
     </div>
   );
 }
@@ -1710,7 +1600,6 @@ function AdminPartidas() {
 
 const NEWS_CATEGORIES: { value: NewsCategory; label: string }[] = [
   { value: 'noticia', label: 'Notícia' },
-  { value: 'inscricoes', label: 'Inscrições' },
   { value: 'comunicado', label: 'Comunicado' },
   { value: 'resultado', label: 'Resultado de jogo' },
 ];
@@ -1744,8 +1633,6 @@ function AdminNoticias() {
       .finally(() => setLoadingMatches(false));
   }, [form.category, form.competitionId]);
 
-  const openCompsForInscricoes = competitions.filter(c => c.status === 'inscricoes');
-
   const openAdd = () => { setForm(BLANK_NEWS_FORM); formSnapshot.current = JSON.stringify(BLANK_NEWS_FORM); setAdding(true); };
   const cancelWithConfirm = async () => {
     if (JSON.stringify(form) !== formSnapshot.current) {
@@ -1758,7 +1645,6 @@ function AdminNoticias() {
     if (!form.title.trim()) { showToast('Preencha o título'); return; }
     if (!form.body.trim()) { showToast('Preencha o texto da notícia'); return; }
     if (form.category === 'resultado' && !form.matchId) { showToast('Selecione a partida do card de resultado'); return; }
-    if (form.category === 'inscricoes' && !form.competitionId) { showToast('Selecione a competição do card de inscrição'); return; }
     setBusy(true);
     try {
       await createNews({
@@ -1769,7 +1655,6 @@ function AdminNoticias() {
         date_str: todayDateStr(),
         category: form.category,
         match_id: form.category === 'resultado' ? form.matchId : null,
-        competition_id: form.category === 'inscricoes' ? form.competitionId : null,
       });
       showToast('Notícia publicada!');
       setAdding(false);
@@ -1830,19 +1715,6 @@ function AdminNoticias() {
               </>
             )}
 
-            {form.category === 'inscricoes' && (
-              <div>
-                <label className="field-label">Competição</label>
-                {openCompsForInscricoes.length === 0 ? (
-                  <div style={{ fontSize: 13, color: 'var(--on-surface-variant)', padding: '8px 0' }}>Nenhuma competição com inscrições abertas no momento.</div>
-                ) : (
-                  <Select title="Competição" placeholder="Selecione..." value={form.competitionId}
-                    onChange={v => setForm(s => ({ ...s, competitionId: v }))}
-                    options={openCompsForInscricoes.map(c => ({ value: c.id, label: `${c.nome} ${c.edicao}` }))} />
-                )}
-              </div>
-            )}
-
             <div>
               <FieldLabel required>Notícia</FieldLabel>
               <textarea className="input" value={form.body} onChange={e => setForm(s => ({ ...s, body: e.target.value }))}
@@ -1887,7 +1759,7 @@ function AdminNoticias() {
 // ── Competições ───────────────────────────────────────────────────────────────
 
 const STATUS_LABELS: Record<Competition['status'], string> = {
-  planejado: 'Planejado', inscricoes: 'Inscrições', em_andamento: 'Em andamento', encerrado: 'Encerrado',
+  planejado: 'Planejado', em_andamento: 'Em andamento', encerrado: 'Encerrado',
 };
 
 const BLANK_COMP: Omit<Competition, 'id'> & { id: string } = {
@@ -2244,8 +2116,7 @@ function AdminCompeticoes() {
 
 export function AdminScreen({ onBack, onNav }: NavProps) {
   const [section, setSection] = useState<Section>('dashboard');
-  const { inscricoes, loading } = useData();
-  const pendentes = inscricoes.filter(i => i.status === 'pendente').length;
+  const { loading } = useData();
   const active = SECTIONS.find(s => s.id === section)!;
 
   const sectionView = loading ? (
@@ -2255,7 +2126,6 @@ export function AdminScreen({ onBack, onNav }: NavProps) {
   ) : (
     <>
       {section === 'dashboard'   && <AdminDashboard  onSection={setSection} />}
-      {section === 'inscricoes'  && <AdminInscricoes />}
       {section === 'times'       && <AdminTimes />}
       {section === 'partidas'    && <AdminPartidas />}
       {section === 'noticias'    && <AdminNoticias />}
@@ -2276,7 +2146,6 @@ export function AdminScreen({ onBack, onNav }: NavProps) {
           <button key={s.id} onClick={() => setSection(s.id)} className={`admin-tab tap${section === s.id ? ' is-active' : ''}`}>
             <span style={{ width: 18, height: 18 }}>{I[s.icon]}</span>
             {s.label}
-            {s.id === 'inscricoes' && pendentes > 0 && <span className="badge">{pendentes}</span>}
           </button>
         ))}
       </div>
@@ -2288,7 +2157,6 @@ export function AdminScreen({ onBack, onNav }: NavProps) {
             <button key={s.id} onClick={() => setSection(s.id)} className={`admin-sidebar-item tap${section === s.id ? ' is-active' : ''}`}>
               <span className="icon">{I[s.icon]}</span>
               {s.label}
-              {s.id === 'inscricoes' && pendentes > 0 && <span className="badge">{pendentes}</span>}
             </button>
           ))}
         </nav>

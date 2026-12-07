@@ -1,0 +1,434 @@
+{
+  "id": "111:5316",
+  "name": "Inscrição / Field · Dark",
+  "type": "COMPONENT",
+  "visible": true,
+  "locked": false,
+  "x": 0,
+  "y": 1500,
+  "width": 336,
+  "height": 70,
+  "parentId": "111:4736",
+  "rotation": 0,
+  "opacity": 1,
+  "cornerRadius": 0,
+  "fills": [],
+  "layout": {
+    "mode": "VERTICAL",
+    "paddingTop": 0,
+    "paddingRight": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "itemSpacing": 8,
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "layoutWrap": "NO_WRAP",
+    "strokesIncludedInLayout": true
+  },
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "clipsContent": true,
+  "boundVariables": {
+    "itemSpacing": [
+      "VariableID:2:24"
+    ],
+    "paddingLeft": [
+      "VariableID:2:22"
+    ],
+    "paddingTop": [
+      "VariableID:2:22"
+    ],
+    "paddingRight": [
+      "VariableID:2:22"
+    ],
+    "paddingBottom": [
+      "VariableID:2:22"
+    ]
+  },
+  "children": [
+    {
+      "id": "111:5317",
+      "name": "Nick *",
+      "type": "TEXT",
+      "visible": true,
+      "locked": false,
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 16,
+      "parentId": "111:5316",
+      "rotation": 0,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.7215686440467834,
+            "g": 0.7686274647712708,
+            "b": 0.8392156958580017
+          },
+          "boundVariables": {
+            "color": "VariableID:2:84"
+          }
+        }
+      ],
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "styleIds": {
+        "text": "S:dd3e53afd1a443d9aa33abeace318c6bd90ff2d5,"
+      },
+      "boundVariables": {
+        "fills": [
+          "VariableID:2:84"
+        ],
+        "lineHeight": [
+          "VariableID:2:47"
+        ],
+        "fontFamily": [
+          "VariableID:2:55"
+        ],
+        "fontSize": [
+          "VariableID:2:42"
+        ]
+      },
+      "componentPropertyReferences": {
+        "characters": "Label#105:9"
+      },
+      "characters": "Nick *",
+      "fontSize": 12,
+      "fontName": {
+        "family": "Manrope",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "lineHeight": {
+        "value": 16,
+        "unit": "PIXELS"
+      },
+      "letterSpacing": {
+        "value": 0,
+        "unit": "PERCENT"
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textTruncation": "DISABLED",
+      "maxLines": null,
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "textWrapStyle": "AUTO"
+    },
+    {
+      "id": "111:5318",
+      "name": "Input / Nick *",
+      "type": "FRAME",
+      "visible": true,
+      "locked": false,
+      "x": 0,
+      "y": 24,
+      "width": 336,
+      "height": 46,
+      "parentId": "111:5316",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 12,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.125490203499794,
+            "g": 0.1764705926179886,
+            "b": 0.250980406999588
+          },
+          "boundVariables": {
+            "color": "VariableID:2:82"
+          }
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.572549045085907,
+            "g": 0.6078431606292725,
+            "b": 0.658823549747467
+          },
+          "boundVariables": {
+            "color": "VariableID:54:25406"
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "layout": {
+        "mode": "HORIZONTAL",
+        "paddingTop": 12,
+        "paddingRight": 12,
+        "paddingBottom": 12,
+        "paddingLeft": 12,
+        "itemSpacing": 8,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "layoutWrap": "NO_WRAP",
+        "strokesIncludedInLayout": true
+      },
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layoutAlign": "STRETCH",
+      "clipsContent": true,
+      "boundVariables": {
+        "itemSpacing": [
+          "VariableID:2:24"
+        ],
+        "paddingLeft": [
+          "VariableID:2:25"
+        ],
+        "paddingTop": [
+          "VariableID:2:25"
+        ],
+        "paddingRight": [
+          "VariableID:2:25"
+        ],
+        "paddingBottom": [
+          "VariableID:2:25"
+        ],
+        "topLeftRadius": [
+          "VariableID:2:32"
+        ],
+        "topRightRadius": [
+          "VariableID:2:32"
+        ],
+        "bottomLeftRadius": [
+          "VariableID:2:32"
+        ],
+        "bottomRightRadius": [
+          "VariableID:2:32"
+        ],
+        "fills": [
+          "VariableID:2:82"
+        ],
+        "strokes": [
+          "VariableID:54:25406"
+        ]
+      },
+      "children": [
+        {
+          "id": "111:5319",
+          "name": "Icon / registration-user · Dark",
+          "type": "INSTANCE",
+          "visible": true,
+          "locked": false,
+          "x": 13,
+          "y": 13,
+          "width": 20,
+          "height": 20,
+          "parentId": "111:5318",
+          "rotation": 0,
+          "opacity": 1,
+          "cornerRadius": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "clipsContent": true,
+          "mainComponent": {
+            "id": "111:5154",
+            "name": "Icon / registration-user · Dark",
+            "key": "89bf75cf8950c86457529e8c2b96f4cc69321f1e"
+          },
+          "children": [
+            {
+              "id": "I111:5319;111:5155",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 7.083333492279053,
+              "y": 3.750000238418579,
+              "width": 5.8333330154418945,
+              "height": 5.8333330154418945,
+              "parentId": "111:5319",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.929411768913269,
+                    "g": 0.9490196108818054,
+                    "b": 0.9764705896377563
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:2:83"
+                  }
+                }
+              ],
+              "strokeWeight": 1.4999998807907104,
+              "strokeAlign": "CENTER",
+              "strokeCap": "ROUND",
+              "strokeJoin": "ROUND",
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "strokes": [
+                  "VariableID:2:83"
+                ]
+              }
+            },
+            {
+              "id": "I111:5319;111:5156",
+              "name": "Vector",
+              "type": "VECTOR",
+              "visible": true,
+              "locked": false,
+              "x": 4.1666669845581055,
+              "y": 10,
+              "width": 11.666666030883789,
+              "height": 7.5,
+              "parentId": "111:5319",
+              "rotation": 0,
+              "opacity": 1,
+              "cornerRadius": 0,
+              "fills": [],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "color": {
+                    "r": 0.929411768913269,
+                    "g": 0.9490196108818054,
+                    "b": 0.9764705896377563
+                  },
+                  "boundVariables": {
+                    "color": "VariableID:2:83"
+                  }
+                }
+              ],
+              "strokeWeight": 1.4999998807907104,
+              "strokeAlign": "CENTER",
+              "strokeCap": "ROUND",
+              "strokeJoin": "ROUND",
+              "constraints": {
+                "horizontal": "SCALE",
+                "vertical": "SCALE"
+              },
+              "boundVariables": {
+                "strokes": [
+                  "VariableID:2:83"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "111:5320",
+          "name": "moneyfpaper",
+          "type": "TEXT",
+          "visible": true,
+          "locked": false,
+          "x": 41,
+          "y": 13,
+          "width": 282,
+          "height": 20,
+          "parentId": "111:5318",
+          "rotation": 0,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.929411768913269,
+                "g": 0.9490196108818054,
+                "b": 0.9764705896377563
+              },
+              "boundVariables": {
+                "color": "VariableID:2:83"
+              }
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "layoutGrow": 1,
+          "styleIds": {
+            "text": "S:dc1426a92e2a8697a1eeca2fdb04f4f4f2f030a2,"
+          },
+          "boundVariables": {
+            "fills": [
+              "VariableID:2:83"
+            ],
+            "lineHeight": [
+              "VariableID:2:48"
+            ],
+            "fontFamily": [
+              "VariableID:2:55"
+            ],
+            "fontSize": [
+              "VariableID:2:43"
+            ]
+          },
+          "componentPropertyReferences": {
+            "characters": "Value#105:10"
+          },
+          "characters": "moneyfpaper",
+          "fontSize": 14,
+          "fontName": {
+            "family": "Manrope",
+            "style": "Medium",
+            "variationSettings": {
+              "wght": 500
+            }
+          },
+          "textAlignHorizontal": "LEFT",
+          "textAlignVertical": "TOP",
+          "lineHeight": {
+            "value": 20,
+            "unit": "PIXELS"
+          },
+          "letterSpacing": {
+            "value": 0,
+            "unit": "PERCENT"
+          },
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "textAutoResize": "HEIGHT",
+          "textTruncation": "DISABLED",
+          "maxLines": null,
+          "paragraphSpacing": 0,
+          "paragraphIndent": 0,
+          "textWrapStyle": "AUTO"
+        }
+      ]
+    }
+  ]
+}

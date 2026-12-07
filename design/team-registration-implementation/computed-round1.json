@@ -1,0 +1,66 @@
+{
+  ".cpm-team-registration": {
+    "font": "500 14px / 20px Manrope, sans-serif",
+    "fontFamily": "Manrope, sans-serif",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(17, 21, 27)",
+    "padding": "16px 16px 32px",
+    "border": "0px solid rgb(17, 21, 27)",
+    "opacity": "1"
+  },
+  ".cpm-registration-content": {
+    "font": "500 14px / 20px Manrope, sans-serif",
+    "fontFamily": "Manrope, sans-serif",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(17, 21, 27)",
+    "padding": "0px",
+    "border": "0px solid rgb(17, 21, 27)",
+    "opacity": "1"
+  },
+  ".cpm-registration-player-name strong": {
+    "font": "600 16px / 24px Manrope, sans-serif",
+    "fontFamily": "Manrope, sans-serif",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(17, 21, 27)",
+    "padding": "0px",
+    "border": "0px solid rgb(17, 21, 27)",
+    "opacity": "1"
+  },
+  ".cpm-registration-step.is-current": {
+    "font": "500 14px / 20px Manrope, sans-serif",
+    "fontFamily": "Manrope, sans-serif",
+    "background": "rgb(239, 245, 255) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(18, 77, 184)",
+    "padding": "8px",
+    "border": "0px solid rgb(18, 77, 184)",
+    "opacity": "1"
+  },
+  ".cpm-registration-paste": null,
+  ".scroll": {
+    "font": "",
+    "fontFamily": "\"Roboto Flex\", Roboto, system-ui, sans-serif",
+    "background": "rgb(247, 248, 250) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(17, 21, 27)",
+    "padding": "0px",
+    "border": "0px solid rgb(17, 21, 27)",
+    "opacity": "1"
+  },
+  ".app-root": {
+    "font": "",
+    "fontFamily": "\"Roboto Flex\", Roboto, system-ui, sans-serif",
+    "background": "rgb(247, 248, 250) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(17, 21, 27)",
+    "padding": "0px",
+    "border": "0px solid rgb(17, 21, 27)",
+    "opacity": "1"
+  },
+  ".cpm-registration-action.cpm-button-primary": {
+    "font": "500 14px / 20px Manrope, sans-serif",
+    "fontFamily": "Manrope, sans-serif",
+    "background": "rgb(22, 93, 222) none repeat scroll 0% 0% / auto padding-box border-box",
+    "color": "rgb(255, 255, 255)",
+    "padding": "0px 16px",
+    "border": "0px none rgb(255, 255, 255)",
+    "opacity": "1"
+  }
+}

@@ -75,7 +75,7 @@
   --shadow-lg: 0 4px 24px rgba(0,0,0,.35);
 }
 
-/* =============== DC-MONO — tema monocromático 2026 (Admin + Inscrição) ======
+/* =============== DC-MONO — tema monocromático 2026 (Admin) ======
    Escopo próprio, independente da paleta verde do app público (.app-root):
    as duas telas redesenhadas usam esses tokens, o resto do site não muda. */
 .dc-mono {

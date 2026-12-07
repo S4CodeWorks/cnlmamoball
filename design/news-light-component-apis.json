@@ -1,0 +1,222 @@
+[
+  {
+    "id": "83:3729",
+    "name": "Notícias / List / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Headline#83:4": {
+        "type": "TEXT",
+        "defaultValue": "A nova rodada já tem data"
+      },
+      "Excerpt#83:5": {
+        "type": "TEXT",
+        "defaultValue": "Os jogos da rodada 6 estão definidos."
+      },
+      "AllCount#83:6": {
+        "type": "TEXT",
+        "defaultValue": "4"
+      },
+      "NewsCount#83:7": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "ResultsCount#83:8": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "SubscriptionsCount#83:9": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "AnnouncementsCount#83:10": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      }
+    }
+  },
+  {
+    "id": "83:3843",
+    "name": "Notícias / List / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Headline#83:11": {
+        "type": "TEXT",
+        "defaultValue": "A nova rodada já tem data"
+      },
+      "Excerpt#83:12": {
+        "type": "TEXT",
+        "defaultValue": "Os jogos da rodada 6 estão definidos."
+      },
+      "AllCount#83:13": {
+        "type": "TEXT",
+        "defaultValue": "4"
+      },
+      "NewsCount#83:14": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "ResultsCount#83:15": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "SubscriptionsCount#83:16": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      },
+      "AnnouncementsCount#83:17": {
+        "type": "TEXT",
+        "defaultValue": "1"
+      }
+    }
+  },
+  {
+    "id": "83:3891",
+    "name": "Notícia / Reading / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:0": {
+        "type": "TEXT",
+        "defaultValue": "A nova rodada já tem data"
+      },
+      "Excerpt#83:1": {
+        "type": "TEXT",
+        "defaultValue": "Os jogos da rodada 6 estão definidos."
+      }
+    }
+  },
+  {
+    "id": "83:3936",
+    "name": "Notícia / Reading / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:2": {
+        "type": "TEXT",
+        "defaultValue": "A nova rodada já tem data"
+      },
+      "Excerpt#83:3": {
+        "type": "TEXT",
+        "defaultValue": "Os jogos da rodada 6 estão definidos."
+      }
+    }
+  },
+  {
+    "id": "83:5196",
+    "name": "Notícia / Resultado / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:0": {
+        "type": "TEXT",
+        "defaultValue": "Aurora vence por 3 a 1"
+      },
+      "Excerpt#83:1": {
+        "type": "TEXT",
+        "defaultValue": "Aurora FC e Atlético Paulista se enfrentaram pela rodada 6."
+      }
+    }
+  },
+  {
+    "id": "83:5279",
+    "name": "Notícia / Inscrições / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:0": {
+        "type": "TEXT",
+        "defaultValue": "Inscrições da Liga Paulista"
+      },
+      "Excerpt#83:1": {
+        "type": "TEXT",
+        "defaultValue": "A Liga Paulista 2026 abriu as inscrições."
+      }
+    }
+  },
+  {
+    "id": "83:5341",
+    "name": "Notícia / Comunicado / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:0": {
+        "type": "TEXT",
+        "defaultValue": "Rodada 7: novo horário"
+      },
+      "Excerpt#83:1": {
+        "type": "TEXT",
+        "defaultValue": "A programação da rodada 7 foi atualizada."
+      }
+    }
+  },
+  {
+    "id": "83:5398",
+    "name": "Notícia / Resultado / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:2": {
+        "type": "TEXT",
+        "defaultValue": "Aurora vence por 3 a 1"
+      },
+      "Excerpt#83:3": {
+        "type": "TEXT",
+        "defaultValue": "Aurora FC e Atlético Paulista se enfrentaram pela rodada 6."
+      }
+    }
+  },
+  {
+    "id": "83:5478",
+    "name": "Notícia / Inscrições / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:2": {
+        "type": "TEXT",
+        "defaultValue": "Inscrições da Liga Paulista"
+      },
+      "Excerpt#83:3": {
+        "type": "TEXT",
+        "defaultValue": "A Liga Paulista 2026 abriu as inscrições."
+      }
+    }
+  },
+  {
+    "id": "83:5537",
+    "name": "Notícia / Comunicado / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:2": {
+        "type": "TEXT",
+        "defaultValue": "Rodada 7: novo horário"
+      },
+      "Excerpt#83:3": {
+        "type": "TEXT",
+        "defaultValue": "A programação da rodada 7 foi atualizada."
+      }
+    }
+  },
+  {
+    "id": "83:15135",
+    "name": "Notícia / Inscrições encerradas / Wide",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:0": {
+        "type": "TEXT",
+        "defaultValue": "Inscrições da Liga Paulista"
+      },
+      "Excerpt#83:1": {
+        "type": "TEXT",
+        "defaultValue": "A Liga Paulista 2026 abriu as inscrições."
+      }
+    }
+  },
+  {
+    "id": "83:15421",
+    "name": "Notícia / Inscrições encerradas / Compact",
+    "type": "COMPONENT",
+    "properties": {
+      "Title#83:2": {
+        "type": "TEXT",
+        "defaultValue": "Inscrições da Liga Paulista"
+      },
+      "Excerpt#83:3": {
+        "type": "TEXT",
+        "defaultValue": "A Liga Paulista 2026 abriu as inscrições."
+      }
+    }
+  }
+]

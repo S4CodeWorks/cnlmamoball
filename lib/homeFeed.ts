@@ -1,11 +1,9 @@
 import type { Match } from './types';
-import type { Competition, Inscricao } from './db';
+import type { Competition } from './db';
 
-// Momento em destaque pra Home — resultado recente, inscrição aprovada
-// recente, ou o próximo jogo agendado (fallback = comportamento de hoje).
+// O destaque prioriza um resultado recente e, depois, o próximo jogo.
 export type FeaturedMoment =
   | { kind: 'result'; match: Match; competition: Competition }
-  | { kind: 'inscricao'; inscricao: Inscricao; competition: Competition }
   | { kind: 'upcoming'; match: Match; competition: Competition }
   | { kind: 'none' };
 
@@ -15,8 +13,7 @@ export interface HomeFeed {
   recent: Match[];   // mesclado entre competições, mais recente primeiro
 }
 
-// Janela de "recente" pro destaque do banner — resultado/inscrição fora
-// dessa janela não vence um jogo agendado.
+// Um resultado fora desta janela não tem prioridade sobre um jogo agendado.
 const RECENCY_WINDOW_MS = 48 * 60 * 60 * 1000;
 
 function msOf(iso: string | null): number {
@@ -34,7 +31,6 @@ function legacyOrderKey(m: Match): [number, number] {
 export function buildHomeFeed(input: {
   competitions: Competition[];
   matches: Match[];                // já filtradas às competições relevantes
-  approvedInscricoes: Inscricao[]; // idem
   now?: number;
 }): HomeFeed {
   const now = input.now ?? Date.now();
@@ -62,25 +58,13 @@ export function buildHomeFeed(input: {
     return ra - rb || ia - ib;
   });
 
-  // Momento em destaque — prioridade explícita e determinística:
-  // 1. Resultado finalizado dentro de 48h (o mais recente de todos)
-  // 2. Empate exato entre resultado e inscrição → resultado vence
-  // 3. Inscrição aprovada dentro de 48h, se não houver resultado mais recente
-  // 4. Nada recente → cai pro próximo jogo agendado
-  // 5. Nada agendado nem recente, mas há histórico antigo → mostra assim mesmo
-  // 6. Sem dado nenhum → 'none'
   const bestResult = recent[0];
-  const bestInscricao = input.approvedInscricoes[0];
   const resultAge = bestResult ? now - msOf(bestResult.finalizedAt) : Infinity;
-  const inscricaoAge = bestInscricao?.reviewed_at ? now - Date.parse(bestInscricao.reviewed_at) : Infinity;
 
   let featured: FeaturedMoment = { kind: 'none' };
-  if (bestResult && resultAge <= RECENCY_WINDOW_MS && resultAge <= inscricaoAge) {
+  if (bestResult && resultAge <= RECENCY_WINDOW_MS) {
     const c = compById.get(bestResult.competition_id);
     if (c) featured = { kind: 'result', match: bestResult, competition: c };
-  } else if (bestInscricao && inscricaoAge <= RECENCY_WINDOW_MS) {
-    const c = compById.get(bestInscricao.competition_id);
-    if (c) featured = { kind: 'inscricao', inscricao: bestInscricao, competition: c };
   }
   if (featured.kind === 'none' && upcoming[0]) {
     const c = compById.get(upcoming[0].competition_id);

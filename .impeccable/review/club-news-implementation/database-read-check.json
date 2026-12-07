@@ -1,0 +1,44 @@
+[
+  {
+    "table": "clubs",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  },
+  {
+    "table": "club_competitions",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  },
+  {
+    "table": "player_competitions",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  },
+  {
+    "table": "standings",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  },
+  {
+    "table": "scorers",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  },
+  {
+    "table": "competition_bracket_ties",
+    "readable": true,
+    "rows": 0,
+    "error": null
+  },
+  {
+    "table": "news",
+    "readable": true,
+    "rows": 1,
+    "error": null
+  }
+]

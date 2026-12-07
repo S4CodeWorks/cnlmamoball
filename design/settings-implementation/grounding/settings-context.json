@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"note\":\"This tree serialized to ~113k chars — beyond what a tool result can deliver. Ground it section by section: call get_design_context per section nodeId (detail: full, dedupeComponents: true) and build each before moving on. Do not retry this call unscoped and do not depth-cap the whole page.\",\"nodes\":[{\"id\":\"112:20482\",\"name\":\"Configurações · Light · 1440 · Configurações\",\"type\":\"FRAME\",\"x\":3142,\"y\":0,\"width\":1440,\"height\":1128,\"layout\":{\"mode\":\"VERTICAL\",\"paddingTop\":0,\"paddingRight\":0,\"paddingBottom\":0,\"paddingLeft\":0,\"itemSpacing\":0,\"primaryAxisAlignItems\":\"MIN\",\"counterAxisAlignItems\":\"CENTER\",\"layoutWrap\":\"NO_WRAP\"},\"constraints\":{\"horizontal\":\"MIN\",\"vertical\":\"MIN\"},\"clipsContent\":true}],\"sectionPlan\":{\"reason\":\"payload-size\",\"payloadChars\":112763,\"sections\":[{\"nodeId\":\"112:20483\",\"name\":\"Header / CPM\",\"type\":\"INSTANCE\",\"childCount\":1,\"nodes\":28},{\"nodeId\":\"112:20517\",\"name\":\"Content gutter\",\"type\":\"FRAME\",\"childCount\":1,\"nodes\":165}]}}"
+    }
+  ]
+}

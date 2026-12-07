@@ -1,0 +1,514 @@
+{
+  "records": [
+    {
+      "id": "84:16206",
+      "width": 488,
+      "height": 928,
+      "name": "Salvos e favoritos",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16322",
+      "width": 488,
+      "height": 928,
+      "name": "Avisos e compartilhamento",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16446",
+      "width": 488,
+      "height": 928,
+      "name": "Conta e inscrição",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16558",
+      "width": 488,
+      "height": 928,
+      "name": "Admin · publicações e partidas",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16660",
+      "width": 488,
+      "height": 928,
+      "name": "Admin · clubes e competições",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16766",
+      "width": 488,
+      "height": 932,
+      "name": "Detalhes e limites",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16933",
+      "width": 406,
+      "height": 1188,
+      "name": "Salvos e favoritos",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17054",
+      "width": 406,
+      "height": 1136,
+      "name": "Avisos e compartilhamento",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17302",
+      "width": 406,
+      "height": 1084,
+      "name": "Conta e inscrição",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17417",
+      "width": 406,
+      "height": 928,
+      "name": "Admin · publicações e partidas",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17519",
+      "width": 406,
+      "height": 980,
+      "name": "Admin · clubes e competições",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17626",
+      "width": 406,
+      "height": 1088,
+      "name": "Detalhes e limites",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17740",
+      "width": 488,
+      "height": 928,
+      "name": "Salvos e favoritos",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17856",
+      "width": 488,
+      "height": 928,
+      "name": "Avisos e compartilhamento",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:17980",
+      "width": 488,
+      "height": 928,
+      "name": "Conta e inscrição",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18092",
+      "width": 488,
+      "height": 928,
+      "name": "Admin · publicações e partidas",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18194",
+      "width": 488,
+      "height": 928,
+      "name": "Admin · clubes e competições",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18300",
+      "width": 488,
+      "height": 932,
+      "name": "Detalhes e limites",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18411",
+      "width": 406,
+      "height": 1188,
+      "name": "Salvos e favoritos",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18532",
+      "width": 406,
+      "height": 1136,
+      "name": "Avisos e compartilhamento",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18660",
+      "width": 406,
+      "height": 1084,
+      "name": "Conta e inscrição",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18775",
+      "width": 406,
+      "height": 928,
+      "name": "Admin · publicações e partidas",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18877",
+      "width": 406,
+      "height": 980,
+      "name": "Admin · clubes e competições",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:18984",
+      "width": 406,
+      "height": 1088,
+      "name": "Detalhes e limites",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22918",
+      "width": 488,
+      "height": 784,
+      "name": "Interação e formulário",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22984",
+      "width": 406,
+      "height": 940,
+      "name": "Interação e formulário",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:23053",
+      "width": 488,
+      "height": 784,
+      "name": "Interação e formulário",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:23119",
+      "width": 406,
+      "height": 940,
+      "name": "Interação e formulário",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:19295",
+      "width": 320,
+      "height": 740,
+      "name": "Feedback / Partida / Light / 320",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:19493",
+      "width": 390,
+      "height": 844,
+      "name": "Feedback / Partida / Light / 390",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:19689",
+      "width": 768,
+      "height": 1024,
+      "name": "Feedback / Partida / Light / 768",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:19882",
+      "width": 1024,
+      "height": 900,
+      "name": "Feedback / Partida / Light / 1024",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:20210",
+      "width": 1440,
+      "height": 1000,
+      "name": "Feedback / Partida / Light / 1440",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:20538",
+      "width": 2560,
+      "height": 1080,
+      "name": "Feedback / Partida / Light / 2560",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:20866",
+      "width": 320,
+      "height": 740,
+      "name": "Feedback / Partida / Dark / 320",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:21158",
+      "width": 390,
+      "height": 844,
+      "name": "Feedback / Partida / Dark / 390",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:21354",
+      "width": 768,
+      "height": 1024,
+      "name": "Feedback / Partida / Dark / 768",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:21547",
+      "width": 1024,
+      "height": 900,
+      "name": "Feedback / Partida / Dark / 1024",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:21957",
+      "width": 1440,
+      "height": 1000,
+      "name": "Feedback / Partida / Dark / 1440",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22355",
+      "width": 2560,
+      "height": 1080,
+      "name": "Feedback / Partida / Dark / 2560",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22683",
+      "width": 390,
+      "height": 200,
+      "name": "Demo / Removed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22698",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Restored",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22710",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Saving",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22721",
+      "width": 390,
+      "height": 200,
+      "name": "Demo / Failed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22738",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Retrying",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22749",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Saved",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22761",
+      "width": 390,
+      "height": 72,
+      "name": "Demo / Dismissed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22771",
+      "width": 390,
+      "height": 200,
+      "name": "Demo / Removed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22786",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Restored",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22798",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Saving",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22809",
+      "width": 390,
+      "height": 200,
+      "name": "Demo / Failed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22826",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Retrying",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22837",
+      "width": 390,
+      "height": 148,
+      "name": "Demo / Saved",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:22849",
+      "width": 390,
+      "height": 72,
+      "name": "Demo / Dismissed",
+      "type": "FRAME"
+    },
+    {
+      "id": "84:16201",
+      "width": 440,
+      "height": 1536,
+      "name": "Feedback / Light / Wide",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "id": "84:16202",
+      "width": 358,
+      "height": 1588,
+      "name": "Feedback / Light / Compact",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "id": "84:16203",
+      "width": 440,
+      "height": 1536,
+      "name": "Feedback / Dark / Wide",
+      "type": "COMPONENT_SET"
+    },
+    {
+      "id": "84:16204",
+      "width": 358,
+      "height": 1588,
+      "name": "Feedback / Dark / Compact",
+      "type": "COMPONENT_SET"
+    }
+  ],
+  "contrast": [
+    {
+      "theme": "Light",
+      "pair": [
+        "text/primary",
+        "surface/menu"
+      ],
+      "ratio": 18.309801922619403,
+      "ids": [
+        "VariableID:2:60",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "action/primary",
+        "surface/menu"
+      ],
+      "ratio": 5.746119480650922,
+      "ids": [
+        "VariableID:2:66",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "text/secondary",
+        "surface/menu"
+      ],
+      "ratio": 6.385767945878857,
+      "ids": [
+        "VariableID:2:61",
+        "VariableID:2:58"
+      ]
+    },
+    {
+      "theme": "Light",
+      "pair": [
+        "action/primary",
+        "nav/active-bg"
+      ],
+      "ratio": 5.246783802556058,
+      "ids": [
+        "VariableID:2:66",
+        "VariableID:2:69"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "text/primary",
+        "surface/menu"
+      ],
+      "ratio": 12.716553154600767,
+      "ids": [
+        "VariableID:2:83",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "action/primary",
+        "surface/menu"
+      ],
+      "ratio": 6.154785820721473,
+      "ids": [
+        "VariableID:2:89",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "text/secondary",
+        "surface/menu"
+      ],
+      "ratio": 8.108938333860834,
+      "ids": [
+        "VariableID:2:84",
+        "VariableID:2:81"
+      ]
+    },
+    {
+      "theme": "Dark",
+      "pair": [
+        "action/primary",
+        "nav/active-bg"
+      ],
+      "ratio": 4.562434348530602,
+      "ids": [
+        "VariableID:2:89",
+        "VariableID:2:92"
+      ]
+    }
+  ],
+  "iconFix": {
+    "masters": 40,
+    "usage": 280,
+    "issues": []
+  },
+  "note": "Same58 direct native roots refreshed after reviewer-requested fix. Overlay occlusion intentional. PNG review separate."
+}

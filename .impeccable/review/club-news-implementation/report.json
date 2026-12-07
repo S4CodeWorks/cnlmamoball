@@ -1,0 +1,5355 @@
+{
+  "captures": [
+    {
+      "name": "light-club-summary-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-1440",
+      "width": 1440,
+      "height": 752,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 664,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-1440",
+      "width": 1440,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-1440",
+      "width": 1440,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 80,
+          "y": 236,
+          "width": 1280,
+          "height": 312,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-1440",
+      "width": 1440,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-summary-1024",
+      "width": 1024,
+      "height": 1505,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 1417,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 24,
+          "y": 364,
+          "width": 632,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 24,
+          "y": 420,
+          "width": 632,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 680,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 680,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 24,
+          "y": 817,
+          "width": 632,
+          "height": 656,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-1024",
+      "width": 1024,
+      "height": 880,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 792,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-1024",
+      "width": 1024,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-1024",
+      "width": 1024,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 32,
+          "y": 88,
+          "width": 960,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 32,
+          "y": 236,
+          "width": 960,
+          "height": 312,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-1024",
+      "width": 1024,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 96,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-summary-2560",
+      "width": 2560,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 640,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 640,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1600,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1600,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 640,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-2560",
+      "width": 2560,
+      "height": 752,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 664,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-2560",
+      "width": 2560,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-2560",
+      "width": 2560,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 640,
+          "y": 236,
+          "width": 1280,
+          "height": 312,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-2560",
+      "width": 2560,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 864,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-summary-768",
+      "width": 768,
+      "height": 1927,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 1855,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 24,
+          "y": 340,
+          "width": 720,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 24,
+          "y": 396,
+          "width": 720,
+          "height": 241,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 24,
+          "y": 729,
+          "width": 720,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 24,
+          "y": 990,
+          "width": 720,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 24,
+          "y": 1235,
+          "width": 720,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-768",
+      "width": 768,
+      "height": 856,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 784,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-768",
+      "width": 768,
+      "height": 889,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 817,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-768",
+      "width": 768,
+      "height": 987,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 915,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 24,
+          "y": 212,
+          "width": 720,
+          "height": 420,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-768",
+      "width": 768,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 628,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-summary-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-390",
+      "width": 390,
+      "height": 832,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 760,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-390",
+      "width": 390,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-390",
+      "width": 390,
+      "height": 971,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 899,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 16,
+          "y": 204,
+          "width": 358,
+          "height": 420,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-390",
+      "width": 390,
+      "height": 732,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 660,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-summary-320",
+      "width": 320,
+      "height": 1951,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 1879,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 288,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 288,
+          "height": 261,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 288,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 288,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 288,
+          "height": 688,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-games-320",
+      "width": 320,
+      "height": 832,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 760,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-320",
+      "width": 320,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-list-320",
+      "width": 320,
+      "height": 1123,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 1051,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 16,
+          "y": 204,
+          "width": 288,
+          "height": 484,
+          "background": "rgb(255, 255, 255)"
+        }
+      }
+    },
+    {
+      "name": "light-news-article-320",
+      "width": 320,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 748,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-1440",
+      "width": 1440,
+      "height": 752,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 664,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-1440",
+      "width": 1440,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-1440",
+      "width": 1440,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 80,
+          "y": 236,
+          "width": 1280,
+          "height": 312,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-1440",
+      "width": 1440,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-1024",
+      "width": 1024,
+      "height": 1505,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 1417,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 24,
+          "y": 364,
+          "width": 632,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 24,
+          "y": 420,
+          "width": 632,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 680,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 680,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 24,
+          "y": 817,
+          "width": 632,
+          "height": 656,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-1024",
+      "width": 1024,
+      "height": 880,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 792,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-1024",
+      "width": 1024,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 88,
+          "width": 976,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 120,
+          "width": 976,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 268,
+          "width": 976,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-1024",
+      "width": 1024,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 32,
+          "y": 88,
+          "width": 960,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 32,
+          "y": 236,
+          "width": 960,
+          "height": 312,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-1024",
+      "width": 1024,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 96,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-2560",
+      "width": 2560,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 640,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 640,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1600,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1600,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 640,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-2560",
+      "width": 2560,
+      "height": 752,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 664,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-2560",
+      "width": 2560,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 640,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 640,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-2560",
+      "width": 2560,
+      "height": 983,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 640,
+          "y": 88,
+          "width": 1280,
+          "height": 895,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 640,
+          "y": 236,
+          "width": 1280,
+          "height": 312,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-2560",
+      "width": 2560,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 864,
+          "y": 88,
+          "width": 832,
+          "height": 732,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-768",
+      "width": 768,
+      "height": 1927,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 1855,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 24,
+          "y": 340,
+          "width": 720,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 24,
+          "y": 396,
+          "width": 720,
+          "height": 241,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 24,
+          "y": 729,
+          "width": 720,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 24,
+          "y": 990,
+          "width": 720,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 24,
+          "y": 1235,
+          "width": 720,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-768",
+      "width": 768,
+      "height": 856,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 784,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-768",
+      "width": 768,
+      "height": 889,
+      "geometry": {
+        ".cpm-club": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 817,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 24,
+          "y": 96,
+          "width": 720,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 24,
+          "y": 244,
+          "width": 720,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-768",
+      "width": 768,
+      "height": 987,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 915,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 24,
+          "y": 212,
+          "width": 720,
+          "height": 420,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-768",
+      "width": 768,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 24,
+          "y": 72,
+          "width": 720,
+          "height": 628,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-390",
+      "width": 390,
+      "height": 832,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 760,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-390",
+      "width": 390,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-390",
+      "width": 390,
+      "height": 971,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 899,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 16,
+          "y": 204,
+          "width": 358,
+          "height": 420,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-390",
+      "width": 390,
+      "height": 732,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 660,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-summary-320",
+      "width": 320,
+      "height": 1951,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 1879,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 288,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 288,
+          "height": 261,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 288,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 288,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 288,
+          "height": 688,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-games-320",
+      "width": 320,
+      "height": 832,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 760,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-320",
+      "width": 320,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 288,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-list-320",
+      "width": 320,
+      "height": 1123,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 1051,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": {
+          "x": 16,
+          "y": 204,
+          "width": 288,
+          "height": 484,
+          "background": "rgb(21, 30, 43)"
+        }
+      }
+    },
+    {
+      "name": "dark-news-article-320",
+      "width": 320,
+      "height": 820,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 288,
+          "height": 748,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-empty-1440",
+      "width": 1440,
+      "height": 910,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 822,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 184,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 572,
+          "width": 936,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-no-comp-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 436,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-missing-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-loading-1440",
+      "width": 1440,
+      "height": 720,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 632,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-long-1440",
+      "width": 1440,
+      "height": 1353,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1265,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 457,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 333,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 845,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-unknown-1440",
+      "width": 1440,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-live-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 540,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-stats-error-1440",
+      "width": 1440,
+      "height": 1121,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1033,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-selector-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-single-1440",
+      "width": 1440,
+      "height": 849,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 761,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 269,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-two-leg-1440",
+      "width": 1440,
+      "height": 1045,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 957,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 297,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-empty-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 308,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 364,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-result-1440",
+      "width": 1440,
+      "height": 769,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": {
+          "x": 304,
+          "y": 316,
+          "width": 832,
+          "height": 309,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 681,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-closed-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-open-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 560,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-notice-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-no-cover-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-empty-390",
+      "width": 390,
+      "height": 1258,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1186,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 184,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 540,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 801,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1046,
+          "width": 358,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-no-comp-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 404,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 284,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-missing-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 284,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-loading-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 600,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-long-390",
+      "width": 390,
+      "height": 2035,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1963,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 164,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 276,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 372,
+          "width": 358,
+          "height": 425,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 428,
+          "width": 358,
+          "height": 301,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 821,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1082,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1327,
+          "width": 358,
+          "height": 692,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-unknown-390",
+      "width": 390,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-live-390",
+      "width": 390,
+      "height": 1911,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1839,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 982,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1227,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-roster-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 508,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-stats-error-390",
+      "width": 390,
+      "height": 1073,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1001,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-selector-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-single-390",
+      "width": 390,
+      "height": 990,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 918,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 253,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-club-two-leg-390",
+      "width": 390,
+      "height": 1302,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1230,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 281,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1026,
+          "width": 358,
+          "height": 260,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-empty-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 276,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 332,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-result-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 276,
+          "width": 358,
+          "height": 245,
+          "background": "rgb(255, 255, 255)"
+        },
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 577,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-closed-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 468,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-open-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 528,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-notice-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 444,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "light-news-no-cover-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 276,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-empty-1440",
+      "width": 1440,
+      "height": 910,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 822,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 184,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 572,
+          "width": 936,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-no-comp-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 436,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-missing-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-loading-1440",
+      "width": 1440,
+      "height": 720,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 632,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-long-1440",
+      "width": 1440,
+      "height": 1353,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1265,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 457,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 333,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 845,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-unknown-1440",
+      "width": 1440,
+      "height": 921,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 833,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-live-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 540,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-stats-error-1440",
+      "width": 1440,
+      "height": 1121,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1033,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-selector-1440",
+      "width": 1440,
+      "height": 1325,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 1237,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 1040,
+          "y": 641,
+          "width": 320,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-single-1440",
+      "width": 1440,
+      "height": 849,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 761,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 269,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-two-leg-1440",
+      "width": 1440,
+      "height": 1045,
+      "geometry": {
+        ".cpm-club": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 957,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 80,
+          "y": 120,
+          "width": 1280,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 80,
+          "y": 268,
+          "width": 1280,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 80,
+          "y": 364,
+          "width": 936,
+          "height": 429,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 80,
+          "y": 420,
+          "width": 936,
+          "height": 305,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 1040,
+          "y": 364,
+          "width": 320,
+          "height": 297,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": {
+          "x": 80,
+          "y": 817,
+          "width": 936,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-empty-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 308,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-error-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 80,
+          "y": 88,
+          "width": 1280,
+          "height": 364,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-result-1440",
+      "width": 1440,
+      "height": 769,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": {
+          "x": 304,
+          "y": 316,
+          "width": 832,
+          "height": 309,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 681,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-closed-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-open-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 560,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-notice-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-no-cover-1440",
+      "width": 1440,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 304,
+          "y": 88,
+          "width": 832,
+          "height": 316,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-empty-390",
+      "width": 390,
+      "height": 1258,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1186,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 184,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 540,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 801,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1046,
+          "width": 358,
+          "height": 196,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-no-comp-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 404,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 284,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-missing-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 284,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-loading-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 600,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-long-390",
+      "width": 390,
+      "height": 2035,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1963,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 164,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 276,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 372,
+          "width": 358,
+          "height": 425,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 428,
+          "width": 358,
+          "height": 301,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 821,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1082,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1327,
+          "width": 358,
+          "height": 692,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-unknown-390",
+      "width": 390,
+      "height": 873,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 801,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-live-390",
+      "width": 390,
+      "height": 1911,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1839,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 982,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1227,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-roster-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 508,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-stats-error-390",
+      "width": 390,
+      "height": 1073,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1001,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-selector-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-single-390",
+      "width": 390,
+      "height": 990,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 918,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 253,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-two-leg-390",
+      "width": 390,
+      "height": 1302,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1230,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 365,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 241,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 721,
+          "width": 358,
+          "height": 281,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1026,
+          "width": 358,
+          "height": 260,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-empty-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 276,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-error-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 332,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-result-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 276,
+          "width": 358,
+          "height": 245,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 577,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-closed-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 468,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-open-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 528,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-notice-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 444,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-news-no-cover-390",
+      "width": 390,
+      "height": 700,
+      "geometry": {
+        ".cpm-club": null,
+        ".cpm-club-identity": null,
+        ".cpm-club-tabs": null,
+        ".cpm-club-next": null,
+        ".cpm-match-scoreboard": null,
+        ".cpm-club-participation": null,
+        ".cpm-club-campaign": null,
+        ".cpm-club-recent": null,
+        ".cpm-editorial": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 276,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-saved-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    },
+    {
+      "name": "dark-club-copied-390",
+      "width": 390,
+      "height": 1931,
+      "geometry": {
+        ".cpm-club": {
+          "x": 16,
+          "y": 72,
+          "width": 358,
+          "height": 1859,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-identity": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 124,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-tabs": {
+          "x": 16,
+          "y": 236,
+          "width": 358,
+          "height": 72,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-club-next": {
+          "x": 16,
+          "y": 332,
+          "width": 358,
+          "height": 385,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-match-scoreboard": {
+          "x": 16,
+          "y": 388,
+          "width": 358,
+          "height": 261,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-participation": {
+          "x": 16,
+          "y": 741,
+          "width": 358,
+          "height": 237,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-campaign": {
+          "x": 16,
+          "y": 1002,
+          "width": 358,
+          "height": 221,
+          "background": "rgb(21, 30, 43)"
+        },
+        ".cpm-club-recent": {
+          "x": 16,
+          "y": 1247,
+          "width": 358,
+          "height": 668,
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        ".cpm-editorial": null,
+        ".cpm-editorial-lead": null
+      }
+    }
+  ],
+  "checks": [
+    "Edition selection persists across tabs; league metrics absent from both knockout formats",
+    "Edition selection persists across tabs; league metrics absent from both knockout formats",
+    "Edition selection persists across tabs; league metrics absent from both knockout formats",
+    "Edition selection persists across tabs; league metrics absent from both knockout formats",
+    "Guest favorite survives reload; clipboard URL, keyboard tabs, listbox Escape work",
+    "Same nickname keeps separate game-ID statistics"
+  ],
+  "errors": []
+}

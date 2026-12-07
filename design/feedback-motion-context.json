@@ -1,0 +1,210 @@
+{
+  "rootNodeId": "84:22683",
+  "coverage": {
+    "status": "complete",
+    "visitedNodes": 14,
+    "animatedNodes": 1
+  },
+  "nodes": [
+    {
+      "nodeId": "84:22685",
+      "parentId": "84:22683",
+      "name": "Feedback / Light / Compact",
+      "type": "INSTANCE",
+      "motion": {
+        "animationStyles": [
+          {
+            "type": "FIGMA",
+            "id": "AnimationPresetId:84:23213",
+            "styleId": "CodeComponentId:84:23212",
+            "name": "motion.preset_name.position",
+            "duration": 0.18000000715255737,
+            "timelineOffset": 0,
+            "props": {
+              "type": "slide_in",
+              "easing": {
+                "type": "EASE_OUT",
+                "easingFunctionCubicBezier": {
+                  "x1": 0,
+                  "y1": 0,
+                  "x2": 0.58,
+                  "y2": 1
+                }
+              },
+              "direction": "bottom",
+              "distance": 8,
+              "axis": "xy",
+              "startX": 200,
+              "startY": 200,
+              "endX": 0,
+              "endY": 0,
+              "delay": 0
+            }
+          }
+        ],
+        "animations": {
+          "TRANSLATION_X": {
+            "tracks": [
+              {
+                "id": "KeyframeTrackId:84:23214",
+                "animationPreset": {
+                  "id": "AnimationPresetId:84:23213",
+                  "presetComponentId": "CodeComponentId:84:23212",
+                  "name": "motion.preset_name.position",
+                  "duration": 0.18000000715255737,
+                  "timelineOffset": 0,
+                  "props": {
+                    "type": "slide_in",
+                    "easing": {
+                      "easingType": 1,
+                      "bezierValues": {
+                        "p1x": 0,
+                        "p1y": 0,
+                        "p2x": 0.5799999833106995,
+                        "p2y": 1
+                      }
+                    },
+                    "direction": "bottom",
+                    "distance": 8,
+                    "axis": "xy",
+                    "startX": 200,
+                    "startY": 200,
+                    "endX": 0,
+                    "endY": 0,
+                    "delay": 0
+                  }
+                },
+                "keyframes": [
+                  {
+                    "id": "84:23215",
+                    "easing": {
+                      "type": "EASE_OUT",
+                      "easingFunctionCubicBezier": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.58,
+                        "y2": 1
+                      }
+                    },
+                    "value": {
+                      "type": "FLOAT",
+                      "value": 0
+                    },
+                    "timelinePosition": 0
+                  },
+                  {
+                    "id": "84:23216",
+                    "easing": {
+                      "type": "EASE_OUT",
+                      "easingFunctionCubicBezier": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.58,
+                        "y2": 1
+                      }
+                    },
+                    "value": {
+                      "type": "FLOAT",
+                      "value": 0
+                    },
+                    "timelinePosition": 0.18
+                  }
+                ],
+                "keyframeOperation": "OFFSET"
+              }
+            ],
+            "timelineDuration": 2,
+            "baseValue": {
+              "type": "FLOAT",
+              "value": 16
+            }
+          },
+          "TRANSLATION_Y": {
+            "tracks": [
+              {
+                "id": "KeyframeTrackId:84:23217",
+                "animationPreset": {
+                  "id": "AnimationPresetId:84:23213",
+                  "presetComponentId": "CodeComponentId:84:23212",
+                  "name": "motion.preset_name.position",
+                  "duration": 0.18000000715255737,
+                  "timelineOffset": 0,
+                  "props": {
+                    "type": "slide_in",
+                    "easing": {
+                      "easingType": 1,
+                      "bezierValues": {
+                        "p1x": 0,
+                        "p1y": 0,
+                        "p2x": 0.5799999833106995,
+                        "p2y": 1
+                      }
+                    },
+                    "direction": "bottom",
+                    "distance": 8,
+                    "axis": "xy",
+                    "startX": 200,
+                    "startY": 200,
+                    "endX": 0,
+                    "endY": 0,
+                    "delay": 0
+                  }
+                },
+                "keyframes": [
+                  {
+                    "id": "84:23218",
+                    "easing": {
+                      "type": "EASE_OUT",
+                      "easingFunctionCubicBezier": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.58,
+                        "y2": 1
+                      }
+                    },
+                    "value": {
+                      "type": "FLOAT",
+                      "value": 8
+                    },
+                    "timelinePosition": 0
+                  },
+                  {
+                    "id": "84:23219",
+                    "easing": {
+                      "type": "EASE_OUT",
+                      "easingFunctionCubicBezier": {
+                        "x1": 0,
+                        "y1": 0,
+                        "x2": 0.58,
+                        "y2": 1
+                      }
+                    },
+                    "value": {
+                      "type": "FLOAT",
+                      "value": 0
+                    },
+                    "timelinePosition": 0.18
+                  }
+                ],
+                "keyframeOperation": "OFFSET"
+              }
+            ],
+            "timelineDuration": 2,
+            "baseValue": {
+              "type": "FLOAT",
+              "value": 112
+            }
+          }
+        },
+        "manualKeyframeTracks": {},
+        "timelines": [
+          {
+            "id": "84:22683",
+            "duration": 2
+          }
+        ]
+      }
+    }
+  ],
+  "_evidenceNote": "Native Motion read captured before prototype heading-wrap correction. The authored180ms8px Position preset is demonstrated here; final static geometry is authoritative in refreshed58native snapshots/PNGs. Final Motion-context reread failed due MCP transport closing. No playback/video validation is claimed."
+}

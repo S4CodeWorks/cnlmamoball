@@ -1,0 +1,90 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "nodeId": "112:19604",
+      "motion": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"rootNodeId\":\"112:19604\",\"coverage\":{\"status\":\"complete\",\"visitedNodes\":166,\"animatedNodes\":0},\"nodes\":[]}"
+          }
+        ]
+      },
+      "baseline": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"baseline-created\",\"nodeId\":\"112:19604\",\"snapshotPath\":\".figwright\\\\snapshots\\\\112-19604.json\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "nodeId": "112:19768",
+      "motion": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"rootNodeId\":\"112:19768\",\"coverage\":{\"status\":\"complete\",\"visitedNodes\":105,\"animatedNodes\":0},\"nodes\":[]}"
+          }
+        ]
+      },
+      "baseline": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"baseline-created\",\"nodeId\":\"112:19768\",\"snapshotPath\":\".figwright\\\\snapshots\\\\112-19768.json\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "nodeId": "116:29142",
+      "motion": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"rootNodeId\":\"116:29142\",\"coverage\":{\"status\":\"complete\",\"visitedNodes\":166,\"animatedNodes\":0},\"nodes\":[]}"
+          }
+        ]
+      },
+      "baseline": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"baseline-created\",\"nodeId\":\"116:29142\",\"snapshotPath\":\".figwright\\\\snapshots\\\\116-29142.json\"}"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "nodeId": "116:29477",
+      "motion": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"rootNodeId\":\"116:29477\",\"coverage\":{\"status\":\"complete\",\"visitedNodes\":105,\"animatedNodes\":0},\"nodes\":[]}"
+          }
+        ]
+      },
+      "baseline": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"baseline-created\",\"nodeId\":\"116:29477\",\"snapshotPath\":\".figwright\\\\snapshots\\\\116-29477.json\"}"
+          }
+        ]
+      }
+    }
+  }
+]

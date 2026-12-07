@@ -62,11 +62,11 @@ function Steps({stage,recovery}:{stage:number;recovery:boolean}){
 function Secondary({children,onClick,recovery=false}:{children:ReactNode;onClick:()=>void;recovery?:boolean}){return <button type="button" className="cpm-auth-secondary" onClick={onClick}><span><CpmIcon name={recovery?'authLogin':'user'}/></span>{children}</button>;}
 
 type AuthMode='login'|'register'|'forgot';
-interface Props {onSuccess?:()=>void;onBack?:()=>void;onNav?:(page:string)=>void;initialMode?:AuthMode}
-export function AuthGate({onSuccess,onBack,onNav,initialMode='login'}:Props){
+interface Props {onSuccess?:()=>void;onBack?:()=>void;onNav?:(page:string)=>void;initialMode?:AuthMode;initialEmail?:string}
+export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmail=''}:Props){
  const {signIn,updateNick}=useAuth(),reduced=useReducedMotion();
  const {divRef:securityRef,token:securityToken,ready:securityReady,failed:securityFailed,retry:securityRetry,reset:securityReset}=useTurnstile();
- const [mode,setMode]=useState<AuthMode>(initialMode),[stage,setStage]=useState(0),[email,setEmail]=useState(''),[nick,setNick]=useState(''),[password,setPassword]=useState(''),[code,setCode]=useState('');
+ const [mode,setMode]=useState<AuthMode>(initialMode),[stage,setStage]=useState(0),[email,setEmail]=useState(initialEmail),[nick,setNick]=useState(''),[password,setPassword]=useState(''),[code,setCode]=useState('');
  const [busy,setBusy]=useState(false),[error,setError]=useState<string|null>(null),[fieldError,setFieldError]=useState<string|null>(null),[resends,setResends]=useState(0),[resendAt,setResendAt]=useState(0),[seconds,setSeconds]=useState(0);
  const done=useRef(false),stageRef=useRef({mode,stage}),request=useRef(false),alive=useRef(true),titleRef=useRef<HTMLHeadingElement>(null),formRef=useRef<HTMLFormElement>(null);
  useEffect(()=>{stageRef.current={mode,stage};},[mode,stage]);

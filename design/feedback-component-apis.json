@@ -1,0 +1,382 @@
+[
+  {
+    "id": "84:16201",
+    "name": "Feedback / Light / Wide",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Message#84:118": {
+        "type": "TEXT",
+        "defaultValue": "Removido dos salvos"
+      },
+      "Action#84:119": {
+        "type": "TEXT",
+        "defaultValue": "Desfazer"
+      },
+      "Icon_Undo#84:161": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Success#84:172": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Restored#84:183": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8911",
+        "preferredValues": []
+      },
+      "Icon_Copied#84:194": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "21:24682",
+        "preferredValues": []
+      },
+      "Icon_Pending#84:205": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "84:15724",
+        "preferredValues": []
+      },
+      "Icon_Error#84:216": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Icon_Warning#84:227": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8034",
+        "preferredValues": []
+      },
+      "Icon_Info#84:238": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8031",
+        "preferredValues": []
+      },
+      "Icon_Focus#84:249": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Long#84:260": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Theme": {
+        "type": "VARIANT",
+        "defaultValue": "Light",
+        "variantOptions": [
+          "Light"
+        ]
+      },
+      "Layout": {
+        "type": "VARIANT",
+        "defaultValue": "Wide",
+        "variantOptions": [
+          "Wide"
+        ]
+      },
+      "Kind": {
+        "type": "VARIANT",
+        "defaultValue": "Success",
+        "variantOptions": [
+          "Undo",
+          "Success",
+          "Restored",
+          "Copied",
+          "Pending",
+          "Error",
+          "Warning",
+          "Info",
+          "Focus",
+          "Long"
+        ]
+      }
+    }
+  },
+  {
+    "id": "84:16202",
+    "name": "Feedback / Light / Compact",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Message#84:126": {
+        "type": "TEXT",
+        "defaultValue": "Partida salva"
+      },
+      "Action#84:128": {
+        "type": "TEXT",
+        "defaultValue": "Desfazer"
+      },
+      "Icon_Success#84:271": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Undo#84:282": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Restored#84:293": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8911",
+        "preferredValues": []
+      },
+      "Icon_Copied#84:304": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "21:24682",
+        "preferredValues": []
+      },
+      "Icon_Pending#84:315": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "84:15724",
+        "preferredValues": []
+      },
+      "Icon_Error#84:326": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Icon_Warning#84:337": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8034",
+        "preferredValues": []
+      },
+      "Icon_Info#84:348": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8031",
+        "preferredValues": []
+      },
+      "Icon_Focus#84:359": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Long#84:370": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Theme": {
+        "type": "VARIANT",
+        "defaultValue": "Light",
+        "variantOptions": [
+          "Light"
+        ]
+      },
+      "Layout": {
+        "type": "VARIANT",
+        "defaultValue": "Compact",
+        "variantOptions": [
+          "Compact"
+        ]
+      },
+      "Kind": {
+        "type": "VARIANT",
+        "defaultValue": "Success",
+        "variantOptions": [
+          "Success",
+          "Undo",
+          "Restored",
+          "Copied",
+          "Pending",
+          "Error",
+          "Warning",
+          "Info",
+          "Focus",
+          "Long"
+        ]
+      }
+    }
+  },
+  {
+    "id": "84:16203",
+    "name": "Feedback / Dark / Wide",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Message#84:134": {
+        "type": "TEXT",
+        "defaultValue": "Partida salva"
+      },
+      "Action#84:136": {
+        "type": "TEXT",
+        "defaultValue": "Desfazer"
+      },
+      "Icon_Success#84:381": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Undo#84:392": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Restored#84:403": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8911",
+        "preferredValues": []
+      },
+      "Icon_Copied#84:414": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "21:24682",
+        "preferredValues": []
+      },
+      "Icon_Pending#84:425": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "84:15724",
+        "preferredValues": []
+      },
+      "Icon_Error#84:436": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Icon_Warning#84:447": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8034",
+        "preferredValues": []
+      },
+      "Icon_Info#84:458": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8031",
+        "preferredValues": []
+      },
+      "Icon_Focus#84:469": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Long#84:480": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Theme": {
+        "type": "VARIANT",
+        "defaultValue": "Dark",
+        "variantOptions": [
+          "Dark"
+        ]
+      },
+      "Layout": {
+        "type": "VARIANT",
+        "defaultValue": "Wide",
+        "variantOptions": [
+          "Wide"
+        ]
+      },
+      "Kind": {
+        "type": "VARIANT",
+        "defaultValue": "Success",
+        "variantOptions": [
+          "Success",
+          "Undo",
+          "Restored",
+          "Copied",
+          "Pending",
+          "Error",
+          "Warning",
+          "Info",
+          "Focus",
+          "Long"
+        ]
+      }
+    }
+  },
+  {
+    "id": "84:16204",
+    "name": "Feedback / Dark / Compact",
+    "type": "COMPONENT_SET",
+    "properties": {
+      "Message#84:142": {
+        "type": "TEXT",
+        "defaultValue": "Partida salva"
+      },
+      "Action#84:144": {
+        "type": "TEXT",
+        "defaultValue": "Desfazer"
+      },
+      "Icon_Success#84:491": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Undo#84:502": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Restored#84:513": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8911",
+        "preferredValues": []
+      },
+      "Icon_Copied#84:524": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "21:24682",
+        "preferredValues": []
+      },
+      "Icon_Pending#84:535": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "84:15724",
+        "preferredValues": []
+      },
+      "Icon_Error#84:546": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Icon_Warning#84:557": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8034",
+        "preferredValues": []
+      },
+      "Icon_Info#84:568": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8031",
+        "preferredValues": []
+      },
+      "Icon_Focus#84:579": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "2:888",
+        "preferredValues": []
+      },
+      "Icon_Long#84:590": {
+        "type": "INSTANCE_SWAP",
+        "defaultValue": "54:8028",
+        "preferredValues": []
+      },
+      "Theme": {
+        "type": "VARIANT",
+        "defaultValue": "Dark",
+        "variantOptions": [
+          "Dark"
+        ]
+      },
+      "Layout": {
+        "type": "VARIANT",
+        "defaultValue": "Compact",
+        "variantOptions": [
+          "Compact"
+        ]
+      },
+      "Kind": {
+        "type": "VARIANT",
+        "defaultValue": "Success",
+        "variantOptions": [
+          "Success",
+          "Undo",
+          "Restored",
+          "Copied",
+          "Pending",
+          "Error",
+          "Warning",
+          "Info",
+          "Focus",
+          "Long"
+        ]
+      }
+    }
+  }
+]

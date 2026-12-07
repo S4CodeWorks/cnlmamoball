@@ -1,6 +1,14 @@
 {
   "results": [
     {
+      "name": "real-supabase",
+      "geometry": {
+        "width": 1280,
+        "height": 967,
+        "hero": 305
+      }
+    },
+    {
       "name": "light-final-1440",
       "geometry": {
         "width": 1280,
@@ -73,6 +81,14 @@
       }
     },
     {
+      "name": "light-scheduled-unknown",
+      "geometry": {
+        "width": 358,
+        "height": 665,
+        "hero": 241
+      }
+    },
+    {
       "name": "light-live",
       "geometry": {
         "width": 358,
@@ -116,7 +132,7 @@
       "name": "light-nohistory",
       "geometry": {
         "width": 358,
-        "height": 928,
+        "height": 573,
         "hero": 241
       }
     },
@@ -222,6 +238,14 @@
       }
     },
     {
+      "name": "dark-scheduled-unknown",
+      "geometry": {
+        "width": 358,
+        "height": 665,
+        "hero": 241
+      }
+    },
+    {
       "name": "dark-live",
       "geometry": {
         "width": 358,
@@ -265,7 +289,7 @@
       "name": "dark-nohistory",
       "geometry": {
         "width": 358,
-        "height": 928,
+        "height": 573,
         "hero": 241
       }
     },
@@ -296,13 +320,6 @@
       "geometry": {
         "width": 358,
         "height": 284
-      }
-    },
-    {
-      "name": "real-supabase",
-      "geometry": {
-        "width": 1280,
-        "height": 316
       }
     }
   ],

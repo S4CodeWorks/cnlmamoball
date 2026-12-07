@@ -19,7 +19,7 @@ import { MatchScreen } from '@/components/screens/MatchScreen';
 import { ClubScreen } from '@/components/screens/ClubScreen';
 import {
   MoreScreen, ProfileScreen, SettingsScreen,
-  SubscriptionScreen, RulesScreen, SupportScreen, SearchScreen,
+  RulesScreen, SupportScreen, SearchScreen,
 } from '@/components/screens/MiscScreens';
 import { AdminScreen } from '@/components/screens/AdminScreen';
 import { LibraryProvider } from '@/contexts/LibraryContext';
@@ -97,12 +97,24 @@ function InitialLoadError({ message, onRetry }: { message: string; onRetry: () =
 
 // ─── App router ───────────────────────────────────────────────────────────────
 
+function navigationDecisions() {
+  const pending: Promise<boolean>[] = [];
+  window.dispatchEvent(new CustomEvent('cpm:before-navigate', {
+    detail: { waitUntil: (decision: Promise<boolean>) => pending.push(decision) },
+  }));
+  return pending;
+}
+async function mayNavigate() {
+  return (await Promise.all(navigationDecisions())).every(Boolean);
+}
+
 function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialParam?: string | number | null }) {
   const { resolvedTheme } = useApp();
-  const { isStaff, isLoggedIn, loading: authLoading } = useAuth();
+  const { user, isStaff, isLoggedIn, loading: authLoading } = useAuth();
   const { initialLoad, error, refresh } = useData();
   const scrollRef = useRef<HTMLDivElement>(null);
   const historyDepth=useRef(0);
+  const popAllowed=useRef(false);
   const [searchState, setSearchState] = useState<import('./screens/SearchScreen').SearchState>({ query: '', category: 'All' });
 
   const [savedFilter,setSavedFilter]=useState<SavedFilter>('Todos');
@@ -136,6 +148,9 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
     param: string | number | null = null,
     extra: string | null = null,
   ) => {
+    void navigate();
+    async function navigate() {
+    if (!(await mayNavigate())) return;
     const next = [...stack, { page: page as Page, param, extra }];
     window.history.pushState({ cpmStack: next, cpmDepth:++historyDepth.current }, '', pathForPage(page, param) ?? '/');
     setStack(next);
@@ -144,15 +159,19 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
     });
   };
 
+  }
+
   const popStack = () => setStack(s => (s.length > 1 ? s.slice(0, -1) : s));
 
   // Delega pro histórico real do navegador — o listener de popstate abaixo
   // reflete a mudança de volta no stack em memória, sem duplicar entradas.
-  const onBack = () => {
-    if(stack.length>1){if(historyDepth.current>0)window.history.back();else popStack();}
+  const onBack = async () => {
+    if (!(await mayNavigate())) return;
+    if(stack.length>1){if(historyDepth.current>0){popAllowed.current=true;window.history.back();}else popStack();}
   };
 
-  const onTab = (id: string) => {
+  const onTab = async (id: string) => {
+    if (!(await mayNavigate())) return;
     if (current.page === id) {
       scrollRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
       return;
@@ -173,22 +192,50 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
   }, [stack, current.page, current.param, savedFilter, noticeFilter]);
 
   useEffect(() => {
+    let replay: 'restore' | 'allow' | null = null;
+    let restoreComplete: (() => void) | null = null;
     const onPopState = (event: PopStateEvent) => {
-      historyDepth.current=event.state?.cpmDepth??0;
+      if (replay === 'restore') {
+        replay = null;
+        event.stopImmediatePropagation();
+        restoreComplete?.();
+        restoreComplete = null;
+        return;
+      }
+      const targetDepth = event.state?.cpmDepth ?? 0;
+      const pending = replay === 'allow' || popAllowed.current ? [] : navigationDecisions();
+      popAllowed.current = false;
+      replay = null;
+      if (pending.length && targetDepth !== historyDepth.current) {
+        event.stopImmediatePropagation();
+        const delta = targetDepth - historyDepth.current;
+        const restored = new Promise<void>(resolve => { restoreComplete = resolve; });
+        replay = 'restore';
+        window.history.go(-delta);
+        void Promise.all(pending).then(async decisions => {
+          await restored;
+          if (decisions.every(Boolean)) {
+            replay = 'allow';
+            window.history.go(delta);
+          }
+        });
+        return;
+      }
+      historyDepth.current = targetDepth;
       if (Array.isArray(event.state?.cpmStack)) setStack(event.state.cpmStack);
       else popStack();
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('popstate', onPopState, true);
+    return () => window.removeEventListener('popstate', onPopState, true);
   }, []);
 
   const p = current.page;
   const [gatedPage,setGatedPage]=useState<Page|null>(null);
-  const requiresAuth=(p==='profile'||p==='subscription'&&!authLoading)&&!isLoggedIn;
+  const requiresAuth=p==='profile'&&!authLoading&&!isLoggedIn;
   if(requiresAuth&&gatedPage!==p)setGatedPage(p);
-  else if(gatedPage!==null&&(gatedPage!==p||p==='subscription'&&isLoggedIn))setGatedPage(null);
+  else if(gatedPage!==null&&(gatedPage!==p||isLoggedIn))setGatedPage(null);
   const authSurface=p==='login'||requiresAuth||gatedPage===p;
-  const authSuccess=()=>{setGatedPage(null);if(p!=='subscription')onBack();};
+  const authSuccess=()=>{setGatedPage(null);if(p!=='profile')onBack();};
   let view: React.ReactNode;
   switch (p) {
     case 'tournaments':  view = <TournamentsScreen key={String(current.param)} onNav={onNav} initialTab={current.extra} initialCompetitionId={current.param as string | null} />; break;
@@ -202,20 +249,15 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
     case 'notices': view=<NoticesScreen onNav={onNav} onBack={onBack} filter={noticeFilter} onFilterChange={setNoticeFilter}/>;break;
     case 'notice': view=<NoticeScreen onNav={onNav} onBack={onBack} noticeId={String(current.param)}/>;break;
     case 'profile':
-      view = !authSurface
+      view = authLoading ? <InitialLoading /> : !authSurface
         ? <ProfileScreen onNav={onNav} onBack={onBack} />
         : <AuthGate onSuccess={authSuccess} onBack={onBack} onNav={onNav} />;
       break;
     case 'settings':     view = <SettingsScreen onBack={onBack} onNav={onNav} />; break;
-    case 'subscription':
-      view = authLoading ? <InitialLoading /> : !authSurface
-        ? <SubscriptionScreen onBack={onBack} onNav={onNav} presetCompId={current.param as string | null} />
-        : <AuthGate onSuccess={authSuccess} onBack={onBack} onNav={onNav} />;
-      break;
     case 'rules':        view = <RulesScreen onBack={onBack} />; break;
     case 'support':      view = <SupportScreen onBack={onBack} />; break;
     case 'search':       view = <SearchScreen onNav={onNav} onBack={onBack} state={searchState} onStateChange={setSearchState} />; break;
-    case 'login':        view = <AuthGate onSuccess={authSuccess} onBack={onBack} onNav={onNav} />; break;
+    case 'login':        view = <AuthGate key={current.extra ?? 'login'} initialMode={current.extra==='forgot'?'forgot':undefined} initialEmail={user?.email ?? ''} onSuccess={authSuccess} onBack={onBack} onNav={onNav} />; break;
     case 'admin':
       view = isStaff
         ? <AdminScreen onNav={onNav} onBack={onBack} />
@@ -226,7 +268,7 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
 
   // Páginas de conta/config não se beneficiam do container largo — ficam mais
   // legíveis numa coluna estreita centralizada no desktop (ver .d-narrow).
-  const NARROW_PAGES: Page[] = ['more', 'profile', 'settings', 'rules', 'support'];
+  const NARROW_PAGES: Page[] = ['more', 'rules', 'support'];
   const isNarrow = NARROW_PAGES.includes(p) && !authSurface;
 
   return (
@@ -234,11 +276,11 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
       <div className="app-main">
         {!authSurface&&<DesktopHeader page={current.page} param={current.param} onTab={onTab} onNav={onNav} />}
         <div id="cpm-main" tabIndex={-1} className={`scroll${isNarrow ? ' d-narrow' : ''}`} ref={scrollRef}>
-          {authSurface || ['home','jogos','search','saved','notices','notice','match','news','article','club','subscription'].includes(p) ? view : initialLoad ? <InitialLoading /> : error ? <InitialLoadError message={error} onRetry={refresh} /> : view}
+          {authSurface || ['home','jogos','search','saved','notices','notice','match','news','article','club','profile','settings'].includes(p) ? view : initialLoad ? <InitialLoading /> : error ? <InitialLoadError message={error} onRetry={refresh} /> : view}
         </div>
         <Toast />
         <CookieBanner surface={p} />
-        {!authSurface && !['home','jogos','search','saved','notices','notice','match','news','article','club','subscription'].includes(p) && <BottomNav page={current.page} onNav={onTab} />}
+        {!authSurface && !['home','jogos','search','saved','notices','notice','match','news','article','club','profile','settings'].includes(p) && <BottomNav page={current.page} onNav={onTab} />}
       </div>
       <ConfirmDialogHost />
     </div>

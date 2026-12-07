@@ -1,0 +1,110 @@
+[
+  {
+    "name": "player",
+    "result": {
+      "id": "120:39541",
+      "name": "Admin / Player row / wide",
+      "type": "COMPONENT",
+      "properties": {
+        "Nick#120:13": {
+          "type": "TEXT",
+          "defaultValue": "ghsetw"
+        },
+        "GameID#120:14": {
+          "type": "TEXT",
+          "defaultValue": "#jg1jfj"
+        },
+        "Position#120:15": {
+          "type": "TEXT",
+          "defaultValue": "MC"
+        },
+        "Captain#120:16": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      }
+    }
+  },
+  {
+    "name": "club",
+    "result": {
+      "id": "120:39550",
+      "name": "Admin / Club row",
+      "type": "COMPONENT",
+      "properties": {
+        "Name#120:17": {
+          "type": "TEXT",
+          "defaultValue": "Real Crime"
+        },
+        "Detail#120:18": {
+          "type": "TEXT",
+          "defaultValue": "RC · 8 jogadores"
+        }
+      }
+    }
+  },
+  {
+    "name": "action",
+    "result": {
+      "id": "120:44991",
+      "name": "Admin / Action",
+      "type": "COMPONENT_SET",
+      "properties": {
+        "Label#120:21": {
+          "type": "TEXT",
+          "defaultValue": "Editar"
+        },
+        "Show icon#120:22": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Focus",
+            "Disabled"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "confirmation",
+    "result": {
+      "id": "120:48291",
+      "name": "Admin / Confirmation",
+      "type": "COMPONENT",
+      "properties": {
+        "Question#120:23": {
+          "type": "TEXT",
+          "defaultValue": "Excluir Real Crime?"
+        },
+        "Description#120:24": {
+          "type": "TEXT",
+          "defaultValue": "Esta ação remove o clube."
+        }
+      }
+    }
+  },
+  {
+    "name": "textarea",
+    "result": {
+      "id": "120:50839",
+      "name": "Admin / Textarea / Light",
+      "type": "COMPONENT",
+      "properties": {
+        "Label#105:9": {
+          "type": "TEXT",
+          "defaultValue": "Conteúdo"
+        },
+        "Value#105:10": {
+          "type": "TEXT",
+          "defaultValue": "A próxima rodada acontece no domingo."
+        }
+      }
+    }
+  }
+]

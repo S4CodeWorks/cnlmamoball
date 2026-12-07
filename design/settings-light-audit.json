@@ -1,0 +1,21 @@
+{
+  "principal": 12,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440,
+    2560
+  ],
+  "states": 30,
+  "prototype": 22,
+  "storedActions": 36,
+  "readbackActions": 36,
+  "matchedActions": 36,
+  "mismatches": [],
+  "invalidDestinations": [],
+  "authorPasses": 2,
+  "reviewFixes": 4,
+  "scope": "Native editable Figma Light only; finite fixtures. No website, real auth, deletion, push or persistence."
+}

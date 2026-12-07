@@ -13,11 +13,11 @@ const results=[];const errors=[];
 async function pageFor(theme,width,height,variant='result',real=false){
  const context=await browser.newContext({viewport:{width,height},colorScheme:theme,reducedMotion:'reduce'});
  const page=await context.newPage();page.on('pageerror',e=>errors.push({theme,width,error:e.message}));
- await page.addInitScript(({theme,variant})=>{localStorage.setItem('cpm_cookie_consent','accepted');localStorage.setItem('cpm_theme',theme);if(variant==='approval')localStorage.setItem('cpm_fav_comps',JSON.stringify(['copa']));const now=variant==='upcoming'?Date.parse('2026-10-07T15:00:00Z'):Date.parse('2026-10-05T15:00:00Z');Date.now=()=>now;},{theme,variant});
+ await page.addInitScript(({theme,variant})=>{localStorage.setItem('cpm_cookie_consent','accepted');localStorage.setItem('cpm_theme',theme);if(variant==='favorites')localStorage.setItem('cpm_fav_comps',JSON.stringify(['copa']));const now=variant==='upcoming'?Date.parse('2026-10-07T15:00:00Z'):Date.parse('2026-10-05T15:00:00Z');Date.now=()=>now;},{theme,variant});
  if(!real)await page.route('**/rest/v1/**',async route=>{
   const table=new URL(route.request().url()).pathname.split('/').at(-1);
   if(variant==='error'&&table==='competitions')return route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({message:'offline'})});
-  const data={clubs,competitions:[comp,{...comp,id:'liga',nome:'Liga Paulista',status:'planejado'}],matches:variant==='empty'?[]:matches.map(m=>m.id===4&&variant==='draw'?{...m,score_h:2,score_a:2}:m.id===4&&variant==='wo'?{...m,is_wo:true,score_h:null,score_a:null}:m),standings:variant==='empty'?[]:standings,scorers:[],news:[],inscricoes:variant==='approval'?[{id:1,competition_id:'copa',nome:'União MamoBall',tag:'UMB',status:'aprovado',reviewed_at:'2026-10-05T13:00:00Z',created_at:'2026-10-05T12:00:00Z'}]:[]}[table]||[];
+  const data={clubs,competitions:[comp,{...comp,id:'liga',nome:'Liga Paulista',status:'planejado'}],matches:variant==='empty'?[]:matches.map(m=>m.id===4&&variant==='draw'?{...m,score_h:2,score_a:2}:m.id===4&&variant==='wo'?{...m,is_wo:true,score_h:null,score_a:null}:m),standings:variant==='empty'?[]:standings,scorers:[],news:[]}[table]||[];
   if(variant==='loading')await new Promise(r=>setTimeout(r,10000));
   await route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(data)});
  });

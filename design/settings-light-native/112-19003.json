@@ -1,0 +1,106 @@
+{
+  "id": "112:19003",
+  "name": "Icon / settings-sun",
+  "type": "COMPONENT",
+  "visible": true,
+  "locked": false,
+  "x": 0,
+  "y": 720,
+  "width": 20,
+  "height": 20,
+  "parentId": "112:18997",
+  "rotation": 0,
+  "opacity": 1,
+  "cornerRadius": 0,
+  "fills": [
+    {
+      "type": "SOLID",
+      "visible": false,
+      "opacity": 1,
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1
+      }
+    }
+  ],
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "clipsContent": true,
+  "children": [
+    {
+      "id": "112:19001",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "locked": false,
+      "x": 6.5,
+      "y": 6.5,
+      "width": 7,
+      "height": 7,
+      "parentId": "112:19003",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 0,
+      "fills": [],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.06666667014360428,
+            "g": 0.08235294371843338,
+            "b": 0.10588235408067703
+          }
+        }
+      ],
+      "strokeWeight": 1.5,
+      "strokeAlign": "CENTER",
+      "strokeCap": "ROUND",
+      "strokeJoin": "ROUND",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      }
+    },
+    {
+      "id": "112:19002",
+      "name": "Vector",
+      "type": "VECTOR",
+      "visible": true,
+      "locked": false,
+      "x": 1.5,
+      "y": 1.5,
+      "width": 17,
+      "height": 17,
+      "parentId": "112:19003",
+      "rotation": 0,
+      "opacity": 1,
+      "cornerRadius": 0,
+      "fills": [],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "color": {
+            "r": 0.06666667014360428,
+            "g": 0.08235294371843338,
+            "b": 0.10588235408067703
+          }
+        }
+      ],
+      "strokeWeight": 1.5,
+      "strokeAlign": "CENTER",
+      "strokeCap": "ROUND",
+      "strokeJoin": "ROUND",
+      "constraints": {
+        "horizontal": "SCALE",
+        "vertical": "SCALE"
+      }
+    }
+  ]
+}

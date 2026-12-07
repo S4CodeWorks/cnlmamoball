@@ -80,7 +80,7 @@ A plataforma unifica a experiência dos atletas e torcedores com uma suíte admi
     <td width="50%">
       <h3>📰 Central Editorial & Notícias</h3>
       <ul>
-        <li>Feed integrado com categorias dedicadas: <em>notícia</em>, <em>inscrições</em>, <em>comunicado</em> e <em>resultado</em>.</li>
+        <li>Feed integrado com categorias dedicadas: <em>notícia</em>, <em>comunicado</em> e <em>resultado</em>.</li>
         <li>Estimativa de tempo de leitura, autor e tags contextuais vinculadas a torneios ou partidas.</li>
       </ul>
     </td>
@@ -165,7 +165,7 @@ O banco de dados relacional é orquestrado no PostgreSQL via Supabase. A estrutu
 | Tabela | Descrição |
 | :--- | :--- |
 | `clubs` | Cadastro das agremiações, cores primária/secundária, tag e logotipo. |
-| `competitions` | Campeonatos, temporadas, status (`planejado`, `inscricoes`, `em_andamento`, `encerrado`). |
+| `competitions` | Campeonatos, temporadas, status (`planejado`, `em_andamento`, `encerrado`). |
 | `players` | Atletas cadastrados, ID único de jogo (MamoBall ID), Discord, posição e capitania. |
 | `club_competitions` | Relação N:N de clubes inscritos por edição/competição. |
 | `player_competitions` | Relação N:N de jogadores aptos por competição. |

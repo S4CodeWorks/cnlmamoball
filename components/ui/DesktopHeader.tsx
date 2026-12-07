@@ -13,7 +13,6 @@ export function DesktopHeader({page,onTab,onNav}:Props) {
  const go=(target:string,close:()=>void)=>{close();onNav(target);};
  const links=(close:()=>void)=><>
   <div className="cpm-menu-links">
-   <CpmMenuItem icon="ticket" onClick={()=>go('subscription',close)}>Inscrever time</CpmMenuItem>
    <CpmMenuItem icon="bookmark" onClick={()=>go('saved',close)}>Salvos</CpmMenuItem>
   <CpmMenuItem icon="authBell" onClick={()=>go('notices',close)}>Avisos</CpmMenuItem>
    <CpmMenuItem icon="rules" onClick={()=>go('rules',close)}>Regulamento</CpmMenuItem>

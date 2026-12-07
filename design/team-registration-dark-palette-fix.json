@@ -1,0 +1,14 @@
+{
+  "nativeColorBindingCalls": 5392,
+  "resolvedFallbackPaintLists": 5392,
+  "colorSource": "Existing CPM Dark variable alias chains; exact token RGB written as fallback because connector binding-only writes retained old fallback rendering.",
+  "boundRolesRetained": true,
+  "shippedRasterAssetsAdded": 0,
+  "provenance": {
+    "png": "Native Figwright save_screenshots captures of rootIDs named in metadata, final palette correction2026-10-10.",
+    "svg": "Native Figwright SVG exports of24DarkiconmasterIDs in metadata.",
+    "contact": "Derived directly from62nativePNGs using /tmp/cpm-registration-dark-contacts.mjs, no generated imagery."
+  },
+  "sourcePreservation": "Only new111:Darkscopeedited; LightsourceIDs never mutationtargets.",
+  "scope": "Figma only; no application/DB changes."
+}

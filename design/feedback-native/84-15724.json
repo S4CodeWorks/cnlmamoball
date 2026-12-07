@@ -1,0 +1,71 @@
+{
+  "node": {
+    "id": "84:15724",
+    "name": "Icon / feedback-progress",
+    "type": "COMPONENT",
+    "visible": true,
+    "locked": false,
+    "x": 0,
+    "y": 0,
+    "width": 20,
+    "height": 20,
+    "parentId": "84:15701",
+    "rotation": 0,
+    "opacity": 1,
+    "cornerRadius": 0,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": false,
+        "opacity": 1,
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        }
+      }
+    ],
+    "constraints": {
+      "horizontal": "MIN",
+      "vertical": "MIN"
+    },
+    "clipsContent": true,
+    "children": [
+      {
+        "id": "84:15723",
+        "name": "Vector",
+        "type": "VECTOR",
+        "visible": true,
+        "locked": false,
+        "x": 2.4999966621398926,
+        "y": 2.5,
+        "width": 15.00000286102295,
+        "height": 15.000003814697266,
+        "parentId": "84:15724",
+        "rotation": 0,
+        "opacity": 1,
+        "cornerRadius": 0,
+        "fills": [],
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0860000029206276,
+              "g": 0.36500000953674316,
+              "b": 0.8709999918937683
+            }
+          }
+        ],
+        "strokeWeight": 1.5,
+        "strokeAlign": "CENTER",
+        "strokeCap": "ROUND",
+        "constraints": {
+          "horizontal": "SCALE",
+          "vertical": "SCALE"
+        }
+      }
+    ]
+  }
+}

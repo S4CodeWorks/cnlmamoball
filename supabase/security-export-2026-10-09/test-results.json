@@ -1,0 +1,317 @@
+{
+  "before": [
+    {
+      "name": "BEFORE: anonymous sees synthetic draft",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: anonymous has TRUNCATE news",
+      "detail": "true",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: anonymous inserts push attributed to B",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: A reads B profile",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: A cannot promote role",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: A cannot read B bookmarks",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "BEFORE: A submits to closed competition",
+      "detail": "1",
+      "passed": true
+    }
+  ],
+  "after": [
+    {
+      "name": "anonymous cannot read draft",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "anonymous reads published news",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "anonymous cannot read profiles",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "no anonymous table has TRUNCATE",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "anonymous cannot call account deletion",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous cannot insert direct push",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous can register push with capability",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "anonymous can refresh own push",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "wrong capability cannot overwrite push",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "wrong capability cannot delete push",
+      "detail": "false",
+      "passed": true
+    },
+    {
+      "name": "push rejects internal endpoint",
+      "detail": "SQLSTATE 22023",
+      "passed": true
+    },
+    {
+      "name": "push rejects weak capability",
+      "detail": "SQLSTATE 22023",
+      "passed": true
+    },
+    {
+      "name": "guest ownership is server-derived NULL",
+      "detail": "true",
+      "passed": true
+    },
+    {
+      "name": "A reads own profile",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "A cannot read B profile",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A can update own nick",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "A cannot update B nick",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A cannot promote role",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot create staff profile",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "no authenticated table has TRUNCATE",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A cannot read draft",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A cannot publish news",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A cannot read B bookmark",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A cannot transfer bookmark ownership",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot forge B bookmark",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot delete B bookmark",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A can register authenticated push",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "A cannot enumerate push endpoints",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "capability hashes are not readable",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot reattribute via direct update",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A can submit to open competition",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "A cannot submit to closed competition",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot spoof submission author",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot supply reviewed_at",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot self-approve submission",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot submit empty roster",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "A cannot read staff-only submissions",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "authenticated push derives A ownership",
+      "detail": "a0c01009-1111-4111-8111-111111111111",
+      "passed": true
+    },
+    {
+      "name": "submission derives A ownership",
+      "detail": "a0c01009-1111-4111-8111-111111111111",
+      "passed": true
+    },
+    {
+      "name": "staff reads draft",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "staff can edit news",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "staff reads broadcast endpoints",
+      "detail": "2",
+      "passed": true
+    },
+    {
+      "name": "staff cannot read push capability hashes",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "staff can review submission",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "staff cannot rewrite submission author",
+      "detail": "SQLSTATE 42501",
+      "passed": true
+    },
+    {
+      "name": "missing JWT cannot read B profile",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "missing JWT cannot update B profile",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "A can delete own synthetic account",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "A account deleted",
+      "detail": "0",
+      "passed": true
+    },
+    {
+      "name": "B account unaffected",
+      "detail": "1",
+      "passed": true
+    },
+    {
+      "name": "deleted account leaves submission unattributed",
+      "detail": "true",
+      "passed": true
+    },
+    {
+      "name": "guest can remove own push with capability",
+      "detail": "true",
+      "passed": true
+    }
+  ],
+  "method": "Synthetic SQL fixtures; SET LOCAL ROLE and JWT claims; mandatory ROLLBACK. No HTTP penetration test or real user data.",
+  "cleanup": {
+    "auth_users": 0,
+    "news": 0,
+    "competitions": 0,
+    "push": 0,
+    "inscricoes": 0,
+    "bookmarks": 0
+  },
+  "application_checks": {
+    "typescript": "passed",
+    "eslint_security_modules": "passed",
+    "endpoint_cases": 12,
+    "push_client_scenarios": "passed (mock browser and RPC)"
+  },
+  "verified_at": "2026-10-09T18:19:32.422137+00:00"
+}

@@ -1,0 +1,1252 @@
+{
+  "date": "2026-10-08",
+  "theme": "Light",
+  "pages": {
+    "Notícias · Light": "83:3580",
+    "Notícias · Components": "83:3581",
+    "Notícias · Estados": "83:3582"
+  },
+  "prototypePage": "83:9997",
+  "scenes": [
+    {
+      "root": "83:3937",
+      "header": "83:3938",
+      "gutter": "83:3969",
+      "content": "83:3970",
+      "view": "83:3971",
+      "width": 1440,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:4084",
+      "header": "83:4085",
+      "gutter": "83:4116",
+      "content": "83:4117",
+      "view": "83:4118",
+      "width": 1440,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:4165",
+      "header": "83:4166",
+      "gutter": "83:4179",
+      "content": "83:4180",
+      "view": "83:4181",
+      "width": 390,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:4294",
+      "header": "83:4295",
+      "gutter": "83:4308",
+      "content": "83:4309",
+      "view": "83:4310",
+      "width": 390,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:4354",
+      "header": "83:4355",
+      "gutter": "83:4368",
+      "content": "83:4369",
+      "view": "83:4370",
+      "width": 320,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:4483",
+      "header": "83:4484",
+      "gutter": "83:4497",
+      "content": "83:4498",
+      "view": "83:4499",
+      "width": 320,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:4543",
+      "header": "83:4544",
+      "gutter": "83:4557",
+      "content": "83:4558",
+      "view": "83:4559",
+      "width": 768,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:4672",
+      "header": "83:4673",
+      "gutter": "83:4686",
+      "content": "83:4687",
+      "view": "83:4688",
+      "width": 768,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:4732",
+      "header": "83:4733",
+      "gutter": "83:4764",
+      "content": "83:4765",
+      "view": "83:4766",
+      "width": 1024,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:4879",
+      "header": "83:4880",
+      "gutter": "83:4911",
+      "content": "83:4912",
+      "view": "83:4913",
+      "width": 1024,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:4960",
+      "header": "83:4961",
+      "gutter": "83:4992",
+      "content": "83:4993",
+      "view": "83:4994",
+      "width": 2560,
+      "kind": "List",
+      "state": null
+    },
+    {
+      "root": "83:5107",
+      "header": "83:5108",
+      "gutter": "83:5139",
+      "content": "83:5140",
+      "view": "83:5141",
+      "width": 2560,
+      "kind": "Article",
+      "state": null
+    },
+    {
+      "root": "83:5591",
+      "header": "83:5592",
+      "gutter": "83:5623",
+      "content": "83:5624",
+      "view": "83:5672",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Resultado"
+    },
+    {
+      "root": "83:5755",
+      "header": "83:5756",
+      "gutter": "83:5787",
+      "content": "83:5788",
+      "view": "83:5836",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Inscrições"
+    },
+    {
+      "root": "83:5898",
+      "header": "83:5899",
+      "gutter": "83:5930",
+      "content": "83:5931",
+      "view": "83:5979",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Comunicado"
+    },
+    {
+      "root": "83:6036",
+      "header": "83:6037",
+      "gutter": "83:6050",
+      "content": "83:6051",
+      "view": "83:6096",
+      "width": 390,
+      "kind": "Article",
+      "state": "Resultado"
+    },
+    {
+      "root": "83:6176",
+      "header": "83:6177",
+      "gutter": "83:6190",
+      "content": "83:6191",
+      "view": "83:6236",
+      "width": 390,
+      "kind": "Article",
+      "state": "Inscrições"
+    },
+    {
+      "root": "83:6295",
+      "header": "83:6296",
+      "gutter": "83:6309",
+      "content": "83:6310",
+      "view": "83:6355",
+      "width": 390,
+      "kind": "Article",
+      "state": "Comunicado"
+    }
+  ],
+  "states": [
+    {
+      "root": "83:6409",
+      "header": "83:6410",
+      "gutter": "83:6441",
+      "content": "83:6442",
+      "view": "83:6443",
+      "width": 1440,
+      "kind": "List",
+      "state": "Empty"
+    },
+    {
+      "root": "83:6562",
+      "header": "83:6563",
+      "gutter": "83:6594",
+      "content": "83:6595",
+      "view": "83:6596",
+      "width": 1440,
+      "kind": "List",
+      "state": "FilterEmpty",
+      "clear": "83:6715"
+    },
+    {
+      "root": "83:6719",
+      "header": "83:6720",
+      "gutter": "83:6751",
+      "content": "83:6752",
+      "view": "83:6753",
+      "width": 1440,
+      "kind": "List",
+      "state": "Loading"
+    },
+    {
+      "root": "83:6878",
+      "header": "83:6879",
+      "gutter": "83:6910",
+      "content": "83:6911",
+      "view": "83:6912",
+      "width": 1440,
+      "kind": "List",
+      "state": "Error",
+      "retry": "83:7031"
+    },
+    {
+      "root": "83:7035",
+      "header": "83:7036",
+      "gutter": "83:7067",
+      "content": "83:7068",
+      "view": "83:7069",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Missing",
+      "clear": "83:7126"
+    },
+    {
+      "root": "83:7130",
+      "header": "83:7131",
+      "gutter": "83:7162",
+      "content": "83:7163",
+      "view": "83:7164",
+      "width": 1440,
+      "kind": "Article",
+      "state": "ArticleError",
+      "retry": "83:7221"
+    },
+    {
+      "root": "83:7225",
+      "header": "83:7226",
+      "gutter": "83:7257",
+      "content": "83:7258",
+      "view": "83:7259",
+      "width": 1440,
+      "kind": "Article",
+      "state": "NoCover"
+    },
+    {
+      "root": "83:7306",
+      "header": "83:7307",
+      "gutter": "83:7338",
+      "content": "83:7339",
+      "view": "83:7340",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Saved"
+    },
+    {
+      "root": "83:7390",
+      "header": "83:7391",
+      "gutter": "83:7422",
+      "content": "83:7423",
+      "view": "83:7424",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Copied"
+    },
+    {
+      "root": "83:7656",
+      "header": "83:7657",
+      "gutter": "83:7670",
+      "content": "83:7671",
+      "view": "83:7672",
+      "width": 390,
+      "kind": "List",
+      "state": "Empty"
+    },
+    {
+      "root": "83:7793",
+      "header": "83:7794",
+      "gutter": "83:7807",
+      "content": "83:7808",
+      "view": "83:7809",
+      "width": 390,
+      "kind": "List",
+      "state": "FilterEmpty",
+      "clear": "83:7930"
+    },
+    {
+      "root": "83:7934",
+      "header": "83:7935",
+      "gutter": "83:7948",
+      "content": "83:7949",
+      "view": "83:7950",
+      "width": 390,
+      "kind": "List",
+      "state": "Loading"
+    },
+    {
+      "root": "83:8077",
+      "header": "83:8078",
+      "gutter": "83:8091",
+      "content": "83:8092",
+      "view": "83:8093",
+      "width": 390,
+      "kind": "List",
+      "state": "Error",
+      "retry": "83:8214"
+    },
+    {
+      "root": "83:8218",
+      "header": "83:8219",
+      "gutter": "83:8232",
+      "content": "83:8233",
+      "view": "83:8234",
+      "width": 390,
+      "kind": "Article",
+      "state": "Missing",
+      "clear": "83:8287"
+    },
+    {
+      "root": "83:8291",
+      "header": "83:8292",
+      "gutter": "83:8305",
+      "content": "83:8306",
+      "view": "83:8307",
+      "width": 390,
+      "kind": "Article",
+      "state": "ArticleError",
+      "retry": "83:8360"
+    },
+    {
+      "root": "83:8364",
+      "header": "83:8365",
+      "gutter": "83:8378",
+      "content": "83:8379",
+      "view": "83:8380",
+      "width": 390,
+      "kind": "Article",
+      "state": "NoCover"
+    },
+    {
+      "root": "83:8424",
+      "header": "83:8425",
+      "gutter": "83:8438",
+      "content": "83:8439",
+      "view": "83:8440",
+      "width": 390,
+      "kind": "Article",
+      "state": "Saved"
+    },
+    {
+      "root": "83:8486",
+      "header": "83:8487",
+      "gutter": "83:8500",
+      "content": "83:8501",
+      "view": "83:8502",
+      "width": 390,
+      "kind": "Article",
+      "state": "Copied"
+    },
+    {
+      "root": "83:8551",
+      "header": "83:8552",
+      "gutter": "83:8565",
+      "content": "83:8566",
+      "view": "83:8567",
+      "width": 390,
+      "kind": "List",
+      "state": "SelectorOpen",
+      "options": [
+        "83:8683",
+        "83:8689",
+        "83:8695",
+        "83:8702",
+        "83:8708"
+      ]
+    },
+    {
+      "root": "83:8718",
+      "header": "83:8719",
+      "gutter": "83:8750",
+      "content": "83:8751",
+      "view": "83:8752",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Notícias"
+    },
+    {
+      "root": "83:8865",
+      "header": "83:8866",
+      "gutter": "83:8897",
+      "content": "83:8898",
+      "view": "83:8899",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Resultados"
+    },
+    {
+      "root": "83:9012",
+      "header": "83:9013",
+      "gutter": "83:9044",
+      "content": "83:9045",
+      "view": "83:9046",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Inscrições"
+    },
+    {
+      "root": "83:9159",
+      "header": "83:9160",
+      "gutter": "83:9191",
+      "content": "83:9192",
+      "view": "83:9193",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Comunicados"
+    },
+    {
+      "root": "83:9306",
+      "header": "83:9307",
+      "gutter": "83:9320",
+      "content": "83:9321",
+      "view": "83:9322",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Notícias"
+    },
+    {
+      "root": "83:9437",
+      "header": "83:9438",
+      "gutter": "83:9451",
+      "content": "83:9452",
+      "view": "83:9453",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Resultados"
+    },
+    {
+      "root": "83:9571",
+      "header": "83:9572",
+      "gutter": "83:9585",
+      "content": "83:9586",
+      "view": "83:9587",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Inscrições"
+    },
+    {
+      "root": "83:9704",
+      "header": "83:9705",
+      "gutter": "83:9718",
+      "content": "83:9719",
+      "view": "83:9720",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Comunicados"
+    },
+    {
+      "root": "83:9838",
+      "header": "83:9839",
+      "gutter": "83:9852",
+      "content": "83:9853",
+      "view": "83:9854",
+      "width": 320,
+      "kind": "Article",
+      "state": "LongTitle"
+    },
+    {
+      "root": "83:15197",
+      "header": "83:15198",
+      "gutter": "83:15229",
+      "content": "83:15230",
+      "view": "83:15278",
+      "width": 1440,
+      "kind": "Article",
+      "state": "SubscriptionsClosed"
+    },
+    {
+      "root": "83:15340",
+      "header": "83:15341",
+      "gutter": "83:15372",
+      "content": "83:15373",
+      "view": "83:15374",
+      "width": 1440,
+      "kind": "Article",
+      "state": "NoBody"
+    },
+    {
+      "root": "83:15480",
+      "header": "83:15481",
+      "gutter": "83:15494",
+      "content": "83:15495",
+      "view": "83:15540",
+      "width": 390,
+      "kind": "Article",
+      "state": "SubscriptionsClosed"
+    },
+    {
+      "root": "83:15599",
+      "header": "83:15600",
+      "gutter": "83:15613",
+      "content": "83:15614",
+      "view": "83:15615",
+      "width": 390,
+      "kind": "Article",
+      "state": "NoBody"
+    }
+  ],
+  "masters": {
+    "Wide": {
+      "id": "83:3729",
+      "filters": [
+        "83:3623",
+        "83:3629",
+        "83:3635",
+        "83:3642",
+        "83:3648"
+      ],
+      "hero": "83:3655",
+      "rows": [
+        "83:3676",
+        "83:3694",
+        "83:3711"
+      ]
+    },
+    "Compact": {
+      "id": "83:3843",
+      "filters": [
+        "83:3737",
+        "83:3743",
+        "83:3749",
+        "83:3756",
+        "83:3762"
+      ],
+      "hero": "83:3769",
+      "rows": [
+        "83:3790",
+        "83:3808",
+        "83:3825"
+      ]
+    },
+    "ArticleWide": {
+      "id": "83:3891",
+      "back": "83:3846",
+      "save": "83:3851",
+      "share": "83:3855",
+      "related": "83:3884"
+    },
+    "ArticleCompact": {
+      "id": "83:3936",
+      "back": "83:3894",
+      "save": "83:3898",
+      "share": "83:3901",
+      "related": "83:3929"
+    }
+  },
+  "articleVariants": [
+    {
+      "id": "83:5196",
+      "size": "Wide",
+      "kind": "Resultado",
+      "context": "83:5243"
+    },
+    {
+      "id": "83:5279",
+      "size": "Wide",
+      "kind": "Inscrições",
+      "context": "83:5326"
+    },
+    {
+      "id": "83:5341",
+      "size": "Wide",
+      "kind": "Comunicado",
+      "context": "83:5388"
+    },
+    {
+      "id": "83:5398",
+      "size": "Compact",
+      "kind": "Resultado",
+      "context": "83:5442"
+    },
+    {
+      "id": "83:5478",
+      "size": "Compact",
+      "kind": "Inscrições",
+      "context": "83:5522"
+    },
+    {
+      "id": "83:5537",
+      "size": "Compact",
+      "kind": "Comunicado",
+      "context": "83:5581"
+    },
+    {
+      "id": "83:15135",
+      "size": "Wide",
+      "kind": "Inscrições encerradas",
+      "context": "83:15152"
+    },
+    {
+      "id": "83:15421",
+      "size": "Compact",
+      "kind": "Inscrições encerradas",
+      "context": "83:15438"
+    }
+  ],
+  "prototype": [
+    {
+      "root": "83:9998",
+      "header": "83:3938",
+      "gutter": "83:3969",
+      "content": "83:3970",
+      "view": "83:3971",
+      "width": 1440,
+      "kind": "List",
+      "state": null,
+      "source": "83:3937"
+    },
+    {
+      "root": "83:10143",
+      "header": "83:4085",
+      "gutter": "83:4116",
+      "content": "83:4117",
+      "view": "83:4118",
+      "width": 1440,
+      "kind": "Article",
+      "state": null,
+      "source": "83:4084"
+    },
+    {
+      "root": "83:10222",
+      "header": "83:4166",
+      "gutter": "83:4179",
+      "content": "83:4180",
+      "view": "83:4181",
+      "width": 390,
+      "kind": "List",
+      "state": null,
+      "source": "83:4165"
+    },
+    {
+      "root": "83:10353",
+      "header": "83:4295",
+      "gutter": "83:4308",
+      "content": "83:4309",
+      "view": "83:4310",
+      "width": 390,
+      "kind": "Article",
+      "state": null,
+      "source": "83:4294"
+    },
+    {
+      "root": "83:10413",
+      "header": "83:5592",
+      "gutter": "83:5623",
+      "content": "83:5624",
+      "view": "83:5672",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Resultado",
+      "source": "83:5591"
+    },
+    {
+      "root": "83:10528",
+      "header": "83:5756",
+      "gutter": "83:5787",
+      "content": "83:5788",
+      "view": "83:5836",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Inscrições",
+      "source": "83:5755"
+    },
+    {
+      "root": "83:10622",
+      "header": "83:5899",
+      "gutter": "83:5930",
+      "content": "83:5931",
+      "view": "83:5979",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Comunicado",
+      "source": "83:5898"
+    },
+    {
+      "root": "83:10711",
+      "header": "83:6037",
+      "gutter": "83:6050",
+      "content": "83:6051",
+      "view": "83:6096",
+      "width": 390,
+      "kind": "Article",
+      "state": "Resultado",
+      "source": "83:6036"
+    },
+    {
+      "root": "83:10807",
+      "header": "83:6177",
+      "gutter": "83:6190",
+      "content": "83:6191",
+      "view": "83:6236",
+      "width": 390,
+      "kind": "Article",
+      "state": "Inscrições",
+      "source": "83:6176"
+    },
+    {
+      "root": "83:10882",
+      "header": "83:6296",
+      "gutter": "83:6309",
+      "content": "83:6310",
+      "view": "83:6355",
+      "width": 390,
+      "kind": "Article",
+      "state": "Comunicado",
+      "source": "83:6295"
+    },
+    {
+      "root": "83:10952",
+      "header": "83:6410",
+      "gutter": "83:6441",
+      "content": "83:6442",
+      "view": "83:6443",
+      "width": 1440,
+      "kind": "List",
+      "state": "Empty",
+      "source": "83:6409"
+    },
+    {
+      "root": "83:11103",
+      "header": "83:6563",
+      "gutter": "83:6594",
+      "content": "83:6595",
+      "view": "83:6596",
+      "width": 1440,
+      "kind": "List",
+      "state": "FilterEmpty",
+      "clear": "83:6715",
+      "source": "83:6562"
+    },
+    {
+      "root": "83:11258",
+      "header": "83:6720",
+      "gutter": "83:6751",
+      "content": "83:6752",
+      "view": "83:6753",
+      "width": 1440,
+      "kind": "List",
+      "state": "Loading",
+      "source": "83:6719"
+    },
+    {
+      "root": "83:11415",
+      "header": "83:6879",
+      "gutter": "83:6910",
+      "content": "83:6911",
+      "view": "83:6912",
+      "width": 1440,
+      "kind": "List",
+      "state": "Error",
+      "retry": "83:7031",
+      "source": "83:6878"
+    },
+    {
+      "root": "83:11570",
+      "header": "83:7036",
+      "gutter": "83:7067",
+      "content": "83:7068",
+      "view": "83:7069",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Missing",
+      "clear": "83:7126",
+      "source": "83:7035"
+    },
+    {
+      "root": "83:11663",
+      "header": "83:7131",
+      "gutter": "83:7162",
+      "content": "83:7163",
+      "view": "83:7164",
+      "width": 1440,
+      "kind": "Article",
+      "state": "ArticleError",
+      "retry": "83:7221",
+      "source": "83:7130"
+    },
+    {
+      "root": "83:11756",
+      "header": "83:7226",
+      "gutter": "83:7257",
+      "content": "83:7258",
+      "view": "83:7259",
+      "width": 1440,
+      "kind": "Article",
+      "state": "NoCover",
+      "source": "83:7225"
+    },
+    {
+      "root": "83:11835",
+      "header": "83:7307",
+      "gutter": "83:7338",
+      "content": "83:7339",
+      "view": "83:7340",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Saved",
+      "source": "83:7306"
+    },
+    {
+      "root": "83:11914",
+      "header": "83:7391",
+      "gutter": "83:7422",
+      "content": "83:7423",
+      "view": "83:7424",
+      "width": 1440,
+      "kind": "Article",
+      "state": "Copied",
+      "source": "83:7390"
+    },
+    {
+      "root": "83:11998",
+      "header": "83:7657",
+      "gutter": "83:7670",
+      "content": "83:7671",
+      "view": "83:7672",
+      "width": 390,
+      "kind": "List",
+      "state": "Empty",
+      "source": "83:7656"
+    },
+    {
+      "root": "83:12135",
+      "header": "83:7794",
+      "gutter": "83:7807",
+      "content": "83:7808",
+      "view": "83:7809",
+      "width": 390,
+      "kind": "List",
+      "state": "FilterEmpty",
+      "clear": "83:7930",
+      "source": "83:7793"
+    },
+    {
+      "root": "83:12277",
+      "header": "83:7935",
+      "gutter": "83:7948",
+      "content": "83:7949",
+      "view": "83:7950",
+      "width": 390,
+      "kind": "List",
+      "state": "Loading",
+      "source": "83:7934"
+    },
+    {
+      "root": "83:12420",
+      "header": "83:8078",
+      "gutter": "83:8091",
+      "content": "83:8092",
+      "view": "83:8093",
+      "width": 390,
+      "kind": "List",
+      "state": "Error",
+      "retry": "83:8214",
+      "source": "83:8077"
+    },
+    {
+      "root": "83:12561",
+      "header": "83:8219",
+      "gutter": "83:8232",
+      "content": "83:8233",
+      "view": "83:8234",
+      "width": 390,
+      "kind": "Article",
+      "state": "Missing",
+      "clear": "83:8287",
+      "source": "83:8218"
+    },
+    {
+      "root": "83:12634",
+      "header": "83:8292",
+      "gutter": "83:8305",
+      "content": "83:8306",
+      "view": "83:8307",
+      "width": 390,
+      "kind": "Article",
+      "state": "ArticleError",
+      "retry": "83:8360",
+      "source": "83:8291"
+    },
+    {
+      "root": "83:12707",
+      "header": "83:8365",
+      "gutter": "83:8378",
+      "content": "83:8379",
+      "view": "83:8380",
+      "width": 390,
+      "kind": "Article",
+      "state": "NoCover",
+      "source": "83:8364"
+    },
+    {
+      "root": "83:12767",
+      "header": "83:8425",
+      "gutter": "83:8438",
+      "content": "83:8439",
+      "view": "83:8440",
+      "width": 390,
+      "kind": "Article",
+      "state": "Saved",
+      "source": "83:8424"
+    },
+    {
+      "root": "83:12827",
+      "header": "83:8487",
+      "gutter": "83:8500",
+      "content": "83:8501",
+      "view": "83:8502",
+      "width": 390,
+      "kind": "Article",
+      "state": "Copied",
+      "source": "83:8486"
+    },
+    {
+      "root": "83:12892",
+      "header": "83:8552",
+      "gutter": "83:8565",
+      "content": "83:8566",
+      "view": "83:8567",
+      "width": 390,
+      "kind": "List",
+      "state": "SelectorOpen",
+      "options": [
+        "83:8683",
+        "83:8689",
+        "83:8695",
+        "83:8702",
+        "83:8708"
+      ],
+      "source": "83:8551"
+    },
+    {
+      "root": "83:13056",
+      "header": "83:8719",
+      "gutter": "83:8750",
+      "content": "83:8751",
+      "view": "83:8752",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Notícias",
+      "source": "83:8718"
+    },
+    {
+      "root": "83:13201",
+      "header": "83:8866",
+      "gutter": "83:8897",
+      "content": "83:8898",
+      "view": "83:8899",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Resultados",
+      "source": "83:8865"
+    },
+    {
+      "root": "83:13346",
+      "header": "83:9013",
+      "gutter": "83:9044",
+      "content": "83:9045",
+      "view": "83:9046",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Inscrições",
+      "source": "83:9012"
+    },
+    {
+      "root": "83:13491",
+      "header": "83:9160",
+      "gutter": "83:9191",
+      "content": "83:9192",
+      "view": "83:9193",
+      "width": 1440,
+      "kind": "List",
+      "state": "Filter / Comunicados",
+      "source": "83:9159"
+    },
+    {
+      "root": "83:13636",
+      "header": "83:9307",
+      "gutter": "83:9320",
+      "content": "83:9321",
+      "view": "83:9322",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Notícias",
+      "source": "83:9306"
+    },
+    {
+      "root": "83:13767",
+      "header": "83:9438",
+      "gutter": "83:9451",
+      "content": "83:9452",
+      "view": "83:9453",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Resultados",
+      "source": "83:9437"
+    },
+    {
+      "root": "83:13899",
+      "header": "83:9572",
+      "gutter": "83:9585",
+      "content": "83:9586",
+      "view": "83:9587",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Inscrições",
+      "source": "83:9571"
+    },
+    {
+      "root": "83:14030",
+      "header": "83:9705",
+      "gutter": "83:9718",
+      "content": "83:9719",
+      "view": "83:9720",
+      "width": 390,
+      "kind": "List",
+      "state": "Filter / Comunicados",
+      "source": "83:9704"
+    },
+    {
+      "root": "83:14162",
+      "width": 1440,
+      "kind": "Match",
+      "state": "Related",
+      "source": "64:43164"
+    },
+    {
+      "root": "83:14752",
+      "width": 390,
+      "kind": "Match",
+      "state": "Related",
+      "source": "64:43481"
+    }
+  ],
+  "reactions": [
+    {
+      "source": "I83:10002;83:3655",
+      "destination": "83:10143"
+    },
+    {
+      "source": "I83:10002;83:3676",
+      "destination": "83:10413"
+    },
+    {
+      "source": "I83:10002;83:3694",
+      "destination": "83:10528"
+    },
+    {
+      "source": "I83:10002;83:3711",
+      "destination": "83:10622"
+    },
+    {
+      "source": "I83:10147;83:3846",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:10417;83:5198",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:10532;83:5281",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:10626;83:5343",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:10233;83:3769",
+      "destination": "83:10353"
+    },
+    {
+      "source": "I83:10233;83:3790",
+      "destination": "83:10711"
+    },
+    {
+      "source": "I83:10233;83:3808",
+      "destination": "83:10807"
+    },
+    {
+      "source": "I83:10233;83:3825",
+      "destination": "83:10882"
+    },
+    {
+      "source": "I83:10364;83:3894",
+      "destination": "83:10222"
+    },
+    {
+      "source": "83:12909",
+      "destination": "83:13636"
+    },
+    {
+      "source": "83:12913",
+      "destination": "83:13767"
+    },
+    {
+      "source": "83:12917",
+      "destination": "83:13899"
+    },
+    {
+      "source": "83:12921",
+      "destination": "83:14030"
+    },
+    {
+      "source": "I83:10722;83:5400",
+      "destination": "83:10222"
+    },
+    {
+      "source": "I83:10818;83:5480",
+      "destination": "83:10222"
+    },
+    {
+      "source": "I83:10893;83:5539",
+      "destination": "83:10222"
+    },
+    {
+      "source": "I83:10147;83:3851",
+      "destination": "83:11835"
+    },
+    {
+      "source": "I83:10147;83:3855",
+      "destination": "83:11914"
+    },
+    {
+      "source": "I83:10002;83:3629",
+      "destination": "83:13056"
+    },
+    {
+      "source": "I83:10002;83:3635",
+      "destination": "83:13201"
+    },
+    {
+      "source": "I83:10002;83:3642",
+      "destination": "83:13346"
+    },
+    {
+      "source": "I83:10002;83:3648",
+      "destination": "83:13491"
+    },
+    {
+      "source": "83:11112",
+      "destination": "83:9998"
+    },
+    {
+      "source": "83:11424",
+      "destination": "83:9998"
+    },
+    {
+      "source": "83:11580",
+      "destination": "83:9998"
+    },
+    {
+      "source": "83:11673",
+      "destination": "83:10143"
+    },
+    {
+      "source": "I83:11839;83:3846",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:11839;83:3851",
+      "destination": "83:10143"
+    },
+    {
+      "source": "I83:11918;83:3846",
+      "destination": "83:9998"
+    },
+    {
+      "source": "I83:10417;83:5243",
+      "destination": "83:14162"
+    },
+    {
+      "source": "I83:10364;83:3898",
+      "destination": "83:12767"
+    },
+    {
+      "source": "I83:10364;83:3901",
+      "destination": "83:12827"
+    },
+    {
+      "source": "I83:10233;83:3737",
+      "destination": "83:12892"
+    },
+    {
+      "source": "83:12151",
+      "destination": "83:10222"
+    },
+    {
+      "source": "83:12436",
+      "destination": "83:10222"
+    },
+    {
+      "source": "83:12578",
+      "destination": "83:10222"
+    },
+    {
+      "source": "83:12651",
+      "destination": "83:10353"
+    },
+    {
+      "source": "I83:12778;83:3894",
+      "destination": "83:10222"
+    },
+    {
+      "source": "I83:12778;83:3898",
+      "destination": "83:10353"
+    },
+    {
+      "source": "I83:12838;83:3894",
+      "destination": "83:10222"
+    },
+    {
+      "source": "83:12905",
+      "destination": "83:10222"
+    },
+    {
+      "source": "I83:10722;83:5442",
+      "destination": "83:14752"
+    }
+  ],
+  "note": "Illustrative native Figma fixtures; no app or database mutation. Original official CPM logo and shared SVG component icons reused. No penalties."
+}

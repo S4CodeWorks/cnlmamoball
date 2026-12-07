@@ -12,33 +12,10 @@ export interface Competition {
   id: string;
   nome: string;
   edicao: string;
-  status: 'planejado' | 'inscricoes' | 'em_andamento' | 'encerrado';
+  status: 'planejado' | 'em_andamento' | 'encerrado';
   rodada_atual: number;
   total_rodadas: number;
   classification_format: CompetitionFormat;
-}
-
-// Jogador proposto numa inscrição — ainda não é um Player real (sem club_id, o time não existe ainda)
-export interface InscricaoJogador {
-  nick: string;
-  game_id: string;
-  discord?: string | null;
-  posicao?: Position | null;
-}
-
-export interface Inscricao {
-  id: number;
-  competition_id: string;
-  nome: string;
-  tag: string;
-  capitao: string;
-  capitao_game_id: string;
-  capitao_discord: string;
-  roster: string;
-  jogadores: InscricaoJogador[];
-  status: 'pendente' | 'aprovado' | 'recusado';
-  created_at: string;
-  reviewed_at: string | null;
 }
 
 // ── Helpers de mapeamento ─────────────────────────────────────────────────
@@ -115,17 +92,18 @@ function rowToScorer(r: Record<string, unknown>): Scorer {
 }
 
 function rowToNews(r: Record<string, unknown>): NewsItem {
+  const legacyRegistration = r.category === 'inscricoes';
   return {
     id:       r.id        as string,
     title:    r.title     as string,
     excerpt:  r.excerpt   as string,
     body:     (r.body as string | null | undefined) ?? '',
-    tag:      r.tag       as string,
+    tag:      legacyRegistration ? 'Comunicado' : r.tag as string,
     date:     r.date_str  as string,
     readTime: r.read_time as string,
     author:   r.author    as string,
     img:      r.img       as string,
-    category: (r.category as NewsItem['category'] | null) ?? 'noticia',
+    category: legacyRegistration ? 'comunicado' : (r.category as NewsItem['category'] | null) ?? 'noticia',
     match_id: (r.match_id as number | null) ?? null,
     competition_id: (r.competition_id as string | null) ?? null,
   };
@@ -189,16 +167,22 @@ export async function fetchNewsById(id: string, signal?: AbortSignal): Promise<N
   return data ? rowToNews(data) : null;
 }
 
+function rowToCompetition(row: Record<string, unknown>): Competition {
+  const competition = row as unknown as Competition;
+  return {
+    ...competition,
+    status: row.status === 'inscricoes' ? 'planejado' : competition.status,
+    classification_format: competition.classification_format ?? 'league',
+  };
+}
+
 export async function fetchCompetitions(): Promise<Competition[]> {
   const { data, error } = await supabase
     .from('competitions')
     .select('*')
     .order('created_at', { ascending: false });
   if (error) throw error;
-  return (data ?? []).map(row => ({
-    ...(row as Omit<Competition, 'classification_format'> & { classification_format?: CompetitionFormat }),
-    classification_format: (row as { classification_format?: CompetitionFormat }).classification_format ?? 'league',
-  }));
+  return (data ?? []).map(rowToCompetition);
 }
 
 export async function fetchBracketTies(competitionId: string): Promise<BracketTie[]> {
@@ -266,19 +250,6 @@ export async function fetchMatchesForCompetitions(competitionIds: string[]): Pro
   return (data ?? []).map(rowToMatch);
 }
 
-// Inscrições aprovadas de várias competições de uma vez — idem, feed da Home.
-export async function fetchApprovedInscricoesForCompetitions(competitionIds: string[]): Promise<Inscricao[]> {
-  if (competitionIds.length === 0) return [];
-  const { data, error } = await supabase
-    .from('inscricoes')
-    .select('*')
-    .in('competition_id', competitionIds)
-    .eq('status', 'aprovado')
-    .order('reviewed_at', { ascending: false, nullsFirst: false });
-  if (error) throw error;
-  return (data ?? []) as Inscricao[];
-}
-
 export async function fetchScorers(competitionId: string): Promise<Scorer[]> {
   const { data, error } = await supabase
     .from('scorers')
@@ -299,17 +270,6 @@ export async function fetchNews(signal?: AbortSignal): Promise<NewsItem[]> {
   const { data, error } = await query;
   if (error) throw error;
   return (data ?? []).map(rowToNews);
-}
-
-export async function fetchInscricoes(competitionId?: string): Promise<Inscricao[]> {
-  let q = supabase
-    .from('inscricoes')
-    .select('*')
-    .order('created_at', { ascending: false });
-  if (competitionId) q = q.eq('competition_id', competitionId);
-  const { data, error } = await q;
-  if (error) throw error;
-  return (data ?? []) as Inscricao[];
 }
 
 // ── Favoritos / salvos (clubes, partidas, notícias) ────────────────────────
@@ -340,7 +300,7 @@ export async function fetchSavedResources(keys: string[], signal?: AbortSignal) 
   const result: { clubs: Club[]; competitions: Competition[]; matches: Match[]; news: NewsItem[] } = { clubs: [], competitions: [], matches: [], news: [] };
   const groups = [
     { prefix: 'club:', table: 'clubs', map: rowToClub, target: result.clubs },
-    { prefix: 'favcomp:', table: 'competitions', map: (r: Record<string, unknown>) => r as unknown as Competition, target: result.competitions },
+    { prefix: 'favcomp:', table: 'competitions', map: rowToCompetition, target: result.competitions },
     { prefix: 'match:', table: 'matches', map: rowToMatch, target: result.matches },
     { prefix: 'art:', table: 'news', map: rowToNews, target: result.news },
   ];
@@ -432,19 +392,6 @@ export async function updatePlayer(id: string, patch: Partial<Omit<PlayerInput, 
 export async function deletePlayer(id: string) {
   const { error } = await supabase.from('players').delete().eq('id', id);
   if (error) throw error;
-}
-
-// Verifica quais desses IDs de jogo já existem no sistema (checagem anti-multi
-// antes de enviar a inscrição — o jogador ainda não é um Player real nesse ponto).
-export async function fetchTakenGameIds(gameIds: string[]): Promise<string[]> {
-  const clean = gameIds.filter(Boolean);
-  if (clean.length === 0) return [];
-  const { data, error } = await supabase
-    .from('players')
-    .select('game_id')
-    .in('game_id', clean);
-  if (error) throw error;
-  return (data ?? []).map(r => (r as { game_id: string }).game_id);
 }
 
 export async function fetchPlayerCompetitions(playerId: string): Promise<string[]> {
@@ -666,42 +613,5 @@ export async function createNews(n: NewsInput) {
 
 export async function deleteNews(id: string) {
   const { error } = await supabase.from('news').delete().eq('id', id);
-  if (error) throw error;
-}
-
-// ── Escrita — Inscrições ──────────────────────────────────────────────────
-
-export async function updateInscricaoStatus(id: number, status: 'aprovado' | 'recusado') {
-  const { error } = await supabase.from('inscricoes')
-    .update({ status, reviewed_at: new Date().toISOString() })
-    .eq('id', id);
-  if (error) throw error;
-}
-
-// ── Escrita — Inscrição de time ───────────────────────────────────────────────
-
-export interface InscricaoInput {
-  competition_id: string;
-  nome: string;
-  tag: string;
-  capitao: string;
-  capitao_game_id?: string;
-  capitao_discord?: string;
-  roster?: string;
-  jogadores: InscricaoJogador[];
-}
-
-export async function createInscricao(i: InscricaoInput) {
-  const { error } = await supabase.from('inscricoes').insert({
-    competition_id: i.competition_id,
-    nome: i.nome,
-    tag: i.tag,
-    capitao: i.capitao,
-    capitao_game_id: i.capitao_game_id ?? '',
-    capitao_discord: i.capitao_discord ?? '',
-    roster: i.roster ?? '',
-    jogadores: i.jogadores,
-    status: 'pendente',
-  });
   if (error) throw error;
 }

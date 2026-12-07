@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "missing session rejected",
+    "invalid session rejected",
+    "consent and duplicate IDs block writes",
+    "closed event and taken IDs block writes",
+    "valid pending payload uses caller RLS authorization",
+    "import preserves incomplete rows and exact Discord captain",
+    "import size bounded"
+  ],
+  "scope": "Isolated route tests with mocked Supabase; no production writes, real auth or Groq execution."
+}

@@ -1,0 +1,2700 @@
+[
+  {
+    "node": "I96:49940;96:37703",
+    "nodeId": "I96:49940;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39276",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49940;96:37709",
+    "nodeId": "I96:49940;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39425",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49956;96:49873",
+    "nodeId": "I96:49956;96:49873",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39001",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49956;96:49883",
+    "nodeId": "I96:49956;96:49883",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39425",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49972;96:49890",
+    "nodeId": "I96:49972;96:49890",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39001",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49972;96:49894",
+    "nodeId": "I96:49972;96:49894",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39276",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49988;96:37703",
+    "nodeId": "I96:49988;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39874",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:49988;96:37709",
+    "nodeId": "I96:49988;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40020",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50004;96:49873",
+    "nodeId": "I96:50004;96:49873",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39602",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50004;96:49883",
+    "nodeId": "I96:50004;96:49883",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40020",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50020;96:49890",
+    "nodeId": "I96:50020;96:49890",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39602",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50020;96:49894",
+    "nodeId": "I96:50020;96:49894",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:39874",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50036;96:37703",
+    "nodeId": "I96:50036;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40469",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50036;96:37709",
+    "nodeId": "I96:50036;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40618",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50052;96:49873",
+    "nodeId": "I96:50052;96:49873",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40194",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50052;96:49883",
+    "nodeId": "I96:50052;96:49883",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40618",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50068;96:49890",
+    "nodeId": "I96:50068;96:49890",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40194",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50068;96:49894",
+    "nodeId": "I96:50068;96:49894",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40469",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50084;96:38120",
+    "nodeId": "I96:50084;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50084;96:38126",
+    "nodeId": "I96:50084;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41167",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50100;96:49907",
+    "nodeId": "I96:50100;96:49907",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40795",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50100;96:49917",
+    "nodeId": "I96:50100;96:49917",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41167",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50116;96:49924",
+    "nodeId": "I96:50116;96:49924",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:40795",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50116;96:49928",
+    "nodeId": "I96:50116;96:49928",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50132;96:38120",
+    "nodeId": "I96:50132;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41555",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50132;96:38126",
+    "nodeId": "I96:50132;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41677",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50148;96:49907",
+    "nodeId": "I96:50148;96:49907",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41305",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50148;96:49917",
+    "nodeId": "I96:50148;96:49917",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41677",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50164;96:49924",
+    "nodeId": "I96:50164;96:49924",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41305",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50164;96:49928",
+    "nodeId": "I96:50164;96:49928",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41555",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50180;96:38120",
+    "nodeId": "I96:50180;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:42065",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50180;96:38126",
+    "nodeId": "I96:50180;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:42187",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50196;96:49907",
+    "nodeId": "I96:50196;96:49907",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41815",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50196;96:49917",
+    "nodeId": "I96:50196;96:49917",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:42187",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50212;96:49924",
+    "nodeId": "I96:50212;96:49924",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:41815",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I96:50212;96:49928",
+    "nodeId": "I96:50212;96:49928",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "96:42065",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:50817;96:37703",
+    "nodeId": "I97:50817;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:50817;96:37709",
+    "nodeId": "I97:50817;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:50816;96:37674",
+    "nodeId": "I97:50816;96:37674",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52392",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:50816;96:37678",
+    "nodeId": "I97:50816;96:37678",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52935",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:50818;96:38615",
+    "nodeId": "I97:50818;96:38615",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51099;96:38120",
+    "nodeId": "I97:51099;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51099;96:38126",
+    "nodeId": "I97:51099;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51098;96:38094",
+    "nodeId": "I97:51098;96:38094",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52676",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51098;96:38097",
+    "nodeId": "I97:51098;96:38097",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53223",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51100;96:38720",
+    "nodeId": "I97:51100;96:38720",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53777",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51342;96:49873",
+    "nodeId": "I97:51342;96:49873",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:50812",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51342;96:49883",
+    "nodeId": "I97:51342;96:49883",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51343;96:38872",
+    "nodeId": "I97:51343;96:38872",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51608",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51341;96:37674",
+    "nodeId": "I97:51341;96:37674",
+    "reactions": []
+  },
+  {
+    "node": "I97:51341;96:37678",
+    "nodeId": "I97:51341;96:37678",
+    "reactions": []
+  },
+  {
+    "node": "I97:51498;96:49907",
+    "nodeId": "I97:51498;96:49907",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51087",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51498;96:49917",
+    "nodeId": "I97:51498;96:49917",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51499;96:38945",
+    "nodeId": "I97:51499;96:38945",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51841",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51497;96:38094",
+    "nodeId": "I97:51497;96:38094",
+    "reactions": []
+  },
+  {
+    "node": "I97:51497;96:38097",
+    "nodeId": "I97:51497;96:38097",
+    "reactions": []
+  },
+  {
+    "node": "I97:51613;96:49873",
+    "nodeId": "I97:51613;96:49873",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:50812",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51613;96:49883",
+    "nodeId": "I97:51613;96:49883",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:51616",
+    "nodeId": "97:51616",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51612;96:37674",
+    "nodeId": "I97:51612;96:37674",
+    "reactions": []
+  },
+  {
+    "node": "I97:51612;96:37678",
+    "nodeId": "I97:51612;96:37678",
+    "reactions": []
+  },
+  {
+    "node": "I97:51853;96:49907",
+    "nodeId": "I97:51853;96:49907",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51087",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51853;96:49917",
+    "nodeId": "I97:51853;96:49917",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:51856",
+    "nodeId": "97:51856",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:51852;96:38094",
+    "nodeId": "I97:51852;96:38094",
+    "reactions": []
+  },
+  {
+    "node": "I97:51852;96:38097",
+    "nodeId": "I97:51852;96:38097",
+    "reactions": []
+  },
+  {
+    "node": "I97:52050;96:49890",
+    "nodeId": "I97:52050;96:49890",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:50812",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52050;96:49894",
+    "nodeId": "I97:52050;96:49894",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52049;96:37674",
+    "nodeId": "I97:52049;96:37674",
+    "reactions": []
+  },
+  {
+    "node": "I97:52049;96:37678",
+    "nodeId": "I97:52049;96:37678",
+    "reactions": []
+  },
+  {
+    "node": "I97:52250;96:49924",
+    "nodeId": "I97:52250;96:49924",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51087",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52250;96:49928",
+    "nodeId": "I97:52250;96:49928",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52249;96:38094",
+    "nodeId": "I97:52249;96:38094",
+    "reactions": []
+  },
+  {
+    "node": "I97:52249;96:38097",
+    "nodeId": "I97:52249;96:38097",
+    "reactions": []
+  },
+  {
+    "node": "I97:52417;96:37703",
+    "nodeId": "I97:52417;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52417;96:37709",
+    "nodeId": "I97:52417;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52402",
+    "nodeId": "97:52402",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:50812",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52405",
+    "nodeId": "97:52405",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52935",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52439",
+    "nodeId": "97:52439",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52705;96:38120",
+    "nodeId": "I97:52705;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52705;96:38126",
+    "nodeId": "I97:52705;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52692",
+    "nodeId": "97:52692",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51087",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52694",
+    "nodeId": "97:52694",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53223",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:52717",
+    "nodeId": "97:52717",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53777",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52940;96:37703",
+    "nodeId": "I97:52940;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52940;96:37709",
+    "nodeId": "I97:52940;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52939;96:37674",
+    "nodeId": "I97:52939;96:37674",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52392",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:52941;96:38615",
+    "nodeId": "I97:52941;96:38615",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53235;96:38120",
+    "nodeId": "I97:53235;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53235;96:38126",
+    "nodeId": "I97:53235;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53234;96:38094",
+    "nodeId": "I97:53234;96:38094",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52676",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53236;96:38720",
+    "nodeId": "I97:53236;96:38720",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53777",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53491;96:37703",
+    "nodeId": "I97:53491;96:37703",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51337",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53491;96:37709",
+    "nodeId": "I97:53491;96:37709",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52045",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53490;96:37674",
+    "nodeId": "I97:53490;96:37674",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52392",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53490;96:37678",
+    "nodeId": "I97:53490;96:37678",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52935",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53494",
+    "nodeId": "97:53494",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:50812",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53497",
+    "nodeId": "97:53497",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:54043",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53500",
+    "nodeId": "97:53500",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:54316",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53789;96:38120",
+    "nodeId": "I97:53789;96:38120",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51486",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53789;96:38126",
+    "nodeId": "I97:53789;96:38126",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52238",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53788;96:38094",
+    "nodeId": "I97:53788;96:38094",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:52676",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:53788;96:38097",
+    "nodeId": "I97:53788;96:38097",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:53223",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53792",
+    "nodeId": "97:53792",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:51087",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53795",
+    "nodeId": "97:53795",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:54189",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "97:53798",
+    "nodeId": "97:53798",
+    "reactions": [
+      {
+        "trigger": {
+          "type": "ON_CLICK"
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "97:54495",
+            "navigation": "NAVIGATE",
+            "transition": {
+              "type": "DISSOLVE",
+              "easing": {
+                "type": "EASE_OUT"
+              },
+              "duration": 0.11999999731779099
+            },
+            "resetVideoPosition": false,
+            "resetScrollPosition": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "I97:54048;96:37703",
+    "nodeId": "I97:54048;96:37703",
+    "reactions": []
+  },
+  {
+    "node": "I97:54048;96:37709",
+    "nodeId": "I97:54048;96:37709",
+    "reactions": []
+  },
+  {
+    "node": "I97:54047;96:37674",
+    "nodeId": "I97:54047;96:37674",
+    "reactions": []
+  },
+  {
+    "node": "I97:54047;96:37678",
+    "nodeId": "I97:54047;96:37678",
+    "reactions": []
+  },
+  {
+    "node": "97:54060",
+    "nodeId": "97:54060",
+    "reactions": []
+  },
+  {
+    "node": "I97:54201;96:38120",
+    "nodeId": "I97:54201;96:38120",
+    "reactions": []
+  },
+  {
+    "node": "I97:54201;96:38126",
+    "nodeId": "I97:54201;96:38126",
+    "reactions": []
+  },
+  {
+    "node": "I97:54200;96:38094",
+    "nodeId": "I97:54200;96:38094",
+    "reactions": []
+  },
+  {
+    "node": "I97:54200;96:38097",
+    "nodeId": "I97:54200;96:38097",
+    "reactions": []
+  },
+  {
+    "node": "97:54213",
+    "nodeId": "97:54213",
+    "reactions": []
+  },
+  {
+    "node": "I97:54321;96:37703",
+    "nodeId": "I97:54321;96:37703",
+    "reactions": []
+  },
+  {
+    "node": "I97:54321;96:37709",
+    "nodeId": "I97:54321;96:37709",
+    "reactions": []
+  },
+  {
+    "node": "I97:54320;96:37674",
+    "nodeId": "I97:54320;96:37674",
+    "reactions": []
+  },
+  {
+    "node": "I97:54320;96:37678",
+    "nodeId": "I97:54320;96:37678",
+    "reactions": []
+  },
+  {
+    "node": "97:54337",
+    "nodeId": "97:54337",
+    "reactions": []
+  },
+  {
+    "node": "I97:54507;96:38120",
+    "nodeId": "I97:54507;96:38120",
+    "reactions": []
+  },
+  {
+    "node": "I97:54507;96:38126",
+    "nodeId": "I97:54507;96:38126",
+    "reactions": []
+  },
+  {
+    "node": "I97:54506;96:38094",
+    "nodeId": "I97:54506;96:38094",
+    "reactions": []
+  },
+  {
+    "node": "I97:54506;96:38097",
+    "nodeId": "I97:54506;96:38097",
+    "reactions": []
+  },
+  {
+    "node": "97:54523",
+    "nodeId": "97:54523",
+    "reactions": []
+  }
+]

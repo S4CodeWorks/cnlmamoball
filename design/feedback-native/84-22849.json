@@ -1,0 +1,144 @@
+{
+  "node": {
+    "id": "84:22849",
+    "name": "Demo / Dismissed",
+    "type": "FRAME",
+    "visible": true,
+    "locked": false,
+    "x": 2820,
+    "y": 400,
+    "width": 390,
+    "height": 72,
+    "parentId": "84:15704",
+    "rotation": 0,
+    "opacity": 1,
+    "cornerRadius": 0,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "color": {
+          "r": 0.0470588244497776,
+          "g": 0.062745101749897,
+          "b": 0.09019608050584793
+        },
+        "boundVariables": {
+          "color": "VariableID:2:79"
+        }
+      }
+    ],
+    "layout": {
+      "mode": "VERTICAL",
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 16,
+      "paddingLeft": 16,
+      "itemSpacing": 16,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutWrap": "NO_WRAP",
+      "strokesIncludedInLayout": true
+    },
+    "constraints": {
+      "horizontal": "MIN",
+      "vertical": "MIN"
+    },
+    "clipsContent": true,
+    "boundVariables": {
+      "itemSpacing": [
+        "VariableID:2:26"
+      ],
+      "paddingLeft": [
+        "VariableID:2:26"
+      ],
+      "paddingTop": [
+        "VariableID:2:26"
+      ],
+      "paddingRight": [
+        "VariableID:2:26"
+      ],
+      "paddingBottom": [
+        "VariableID:2:26"
+      ],
+      "fills": [
+        "VariableID:2:79"
+      ]
+    },
+    "children": [
+      {
+        "id": "84:22850",
+        "name": "Salvos",
+        "type": "TEXT",
+        "visible": true,
+        "locked": false,
+        "x": 16,
+        "y": 16,
+        "width": 358,
+        "height": 40,
+        "parentId": "84:22849",
+        "rotation": 0,
+        "opacity": 1,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.929411768913269,
+              "g": 0.9490196108818054,
+              "b": 0.9764705896377563
+            },
+            "boundVariables": {
+              "color": "VariableID:2:83"
+            }
+          }
+        ],
+        "layoutSizingHorizontal": "FILL",
+        "layoutSizingVertical": "HUG",
+        "layoutAlign": "STRETCH",
+        "styleIds": {
+          "text": "S:5a694d6a01c8f2d9ca99a83a8664fb6ad9fb732c,"
+        },
+        "boundVariables": {
+          "fills": [
+            "VariableID:2:83"
+          ],
+          "lineHeight": [
+            "VariableID:2:51"
+          ],
+          "fontFamily": [
+            "VariableID:4:2929"
+          ],
+          "fontSize": [
+            "VariableID:2:46"
+          ]
+        },
+        "characters": "Salvos",
+        "fontSize": 32,
+        "fontName": {
+          "family": "Barlow Condensed",
+          "style": "SemiBold"
+        },
+        "textAlignHorizontal": "LEFT",
+        "textAlignVertical": "TOP",
+        "lineHeight": {
+          "value": 40,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "value": 0,
+          "unit": "PERCENT"
+        },
+        "textCase": "ORIGINAL",
+        "textDecoration": "NONE",
+        "textAutoResize": "HEIGHT",
+        "textTruncation": "DISABLED",
+        "maxLines": null,
+        "paragraphSpacing": 0,
+        "paragraphIndent": 0,
+        "textWrapStyle": "AUTO"
+      }
+    ]
+  }
+}

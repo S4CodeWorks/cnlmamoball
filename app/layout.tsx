@@ -5,7 +5,7 @@ import './cpm.css';
 import './cpm-feedback.css';
 import './cpm-news.css';
 import './cpm-club.css';
-import './cpm-registration.css';
+import './cpm-settings.css';
 
 export const metadata: Metadata = {
   title: 'CPM MamoBall',

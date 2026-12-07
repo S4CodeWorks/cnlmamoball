@@ -1,0 +1,65 @@
+[
+  {
+    "rootNodeId": "104:3368",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 80,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "104:3448",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 276,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "104:3711",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 81,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "111:6181",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 276,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "111:6667",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 81,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "111:6795",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 64,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  },
+  {
+    "rootNodeId": "111:6881",
+    "coverage": {
+      "status": "complete",
+      "visitedNodes": 236,
+      "animatedNodes": 0
+    },
+    "nodes": []
+  }
+]
