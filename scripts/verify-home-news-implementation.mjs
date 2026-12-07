@@ -11,7 +11,7 @@ const matches=pairs.map(([h,a],i)=>({id:i+1,competition_id:'copa',home_id:'club'
 const standings=clubs.map((c,i)=>({club_id:c.id,competition_id:'copa',p:[15,12,10,8][i],j:6,v:0,e:0,d:0,gp:0,gc:0,sg:0,form:[]}));
 const titles=['A marca da CPM, de perto','Calendário da temporada','O que muda na próxima rodada','Guia da competição'];
 const summaries=['O símbolo que acompanha os clubes em cada rodada.','Datas e informações da próxima etapa da competição.','Horários e confrontos reunidos em um só lugar.','Formato, regras e os caminhos até a decisão.'];
-const articles=titles.map((title,i)=>({id:'news'+i,title,excerpt:summaries[i],body:'',tag:'CPM',author:'CPM',date_str:'06 out',read_time:'2 min',img:i===0?'/cpm-official.jpg':'',category:'noticia',published:true}));
+const articles=titles.map((title,i)=>({id:'news'+i,title,excerpt:summaries[i],body:'',tag:'CPM',author:'CPM',date_str:'06 out',read_time:'2 min',img:i===0?'/brand/cnl-mark.svg':'',category:'noticia',published:true}));
 const edgeArticles=[{...articles[1],title:'Uma publicação com título bastante longo para conferir a leitura e a organização em telas pequenas',body:'conteúdo '.repeat(401),read_time:'inaccurate',tag:'Comunicado da organização da competição',img:'/missing-article-image.png'}, {...articles[2],excerpt:'',date_str:'',read_time:'',tag:''}, {...articles[3],title:'x'.repeat(130)}, {...articles[1],id:'hiddenfourth'}];
 const results=[];const errors=[];
 async function pageFor(theme,width,height,variant='result',real=false){

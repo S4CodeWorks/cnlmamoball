@@ -83,7 +83,7 @@ export function SearchScreen({ onNav, onBack, state, onStateChange }: Props) {
     <div className="cpm-search-content">
       <div className="cpm-search-heading"><button type="button" className="cpm-search-icon-button" aria-label="Voltar" onClick={back}><CpmIcon name="searchBack" /></button><h1>Buscar</h1><span className="cpm-search-escape" aria-hidden="true">Esc</span></div>
       <div className="cpm-search-query">
-        <form role="search" aria-label="Pesquisa da CPM" onSubmit={event => event.preventDefault()} className={'cpm-search-field' + (unavailable ? ' is-disabled' : '')}>
+        <form role="search" aria-label="Pesquisa da CNL" onSubmit={event => event.preventDefault()} className={'cpm-search-field' + (unavailable ? ' is-disabled' : '')}>
           <span className="cpm-search-field-icon"><CpmIcon name="search" /></span>
           <label htmlFor="cpm-search-input" className="cpm-sr-only">Buscar clube por nome ou tag, jogador por nick ou ID, ou notícia por título</label>
           <input ref={input} id="cpm-search-input" type="search" autoFocus autoComplete="off" maxLength={120} value={query} disabled={unavailable} onChange={event => setQuery(event.target.value)} placeholder={placeholder} aria-describedby="cpm-search-status" />

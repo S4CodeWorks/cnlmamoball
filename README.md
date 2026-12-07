@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="public/logo-cfm.png" alt="CPM MamoBall Logo" width="140" style="border-radius: 20px; margin-bottom: 16px;" />
+  <img src="public/brand/cnl-crest.svg" alt="CNL MamoBall Logo" width="140" style="border-radius: 20px; margin-bottom: 16px;" />
 
-  # CPM MamoBall
+  # CNL MamoBall
 
   **Plataforma oficial de gestão, classificação e acompanhamento em tempo real da liga de MamoBall.**
 
@@ -31,7 +31,7 @@
 
 ## 📌 Visão Geral do Produto
 
-O **CPM MamoBall** é um ecossistema completo de gestão esportiva desenvolvido para ligas competitivas do jogo **MamoBall**. Desenvolvido com foco em alta performance, estética esportiva contemporânea (*dark mode* com paleta de contraste refinada) e responsividade absoluta, o sistema entrega tanto a experiência de um aplicativo mobile nativo quanto um dashboard robusto para desktop.
+O **CNL MamoBall** é um ecossistema completo de gestão esportiva desenvolvido para ligas competitivas do jogo **MamoBall**. Desenvolvido com foco em alta performance, estética esportiva contemporânea (*dark mode* com paleta de contraste refinada) e responsividade absoluta, o sistema entrega tanto a experiência de um aplicativo mobile nativo quanto um dashboard robusto para desktop.
 
 A plataforma unifica a experiência dos atletas e torcedores com uma suíte administrativa que simplifica o gerenciamento de campeonatos, calendários de jogos, súmulas em tempo real, artilharia, transferências de elencos e notificações instantâneas via Web Push.
 
@@ -200,8 +200,8 @@ O banco de dados relacional é orquestrado no PostgreSQL via Supabase. A estrutu
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/S4CodeWorks/cpmmamoball.git
-cd cpmmamoball
+git clone https://github.com/S4CodeWorks/cnlmamoball.git
+cd cnlmamoball
 ```
 
 ### 2. Instalar Dependências
@@ -254,7 +254,7 @@ npx web-push generate-vapid-keys
 ## 📂 Estrutura do Projeto
 
 ```
-cpmmamoball/
+cnlmamoball/
 ├── app/                        # Next.js App Router
 │   ├── api/notify/             # Rota serverless de disparo de Web Push
 │   ├── clube/[id]/             # Rota dinâmica e Open Graph de clubes
@@ -282,7 +282,7 @@ cpmmamoball/
 │   ├── supabase.ts             # Cliente inicializado do Supabase
 │   └── types.ts                # Definições estritas de tipos em TypeScript
 ├── public/                     # Ativos estáticos e Service Worker
-│   ├── logo-cfm.png            # Escudo oficial da liga
+│   ├── brand/                  # Identidade visual da CNL
 │   ├── escudo-generico.png     # Escudo padrão fallback
 │   └── sw.js                   # Service worker nativo para Web Push
 ├── scripts/                    # Scripts utilitários e de automação

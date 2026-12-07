@@ -40,6 +40,12 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  async redirects() {
+    return [
+      { source: '/cpm-official.jpg', destination: '/brand/cnl-mark.svg', permanent: true },
+      { source: '/logo-cfm.png', destination: '/brand/cnl-icon.png', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

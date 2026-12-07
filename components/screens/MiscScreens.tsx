@@ -1,5 +1,6 @@
 'use client';
 
+import { ORGANIZATION_NAME } from '@/lib/brand';
 import { useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { I } from '@/components/icons';
@@ -63,8 +64,8 @@ export function MoreScreen({ onNav }: NavProps) {
         </div>
       </div>
       <div style={{ padding: '32px 24px 16px', textAlign: 'center', color: 'var(--on-surface-variant)' }}>
-        <div className="mono" style={{ fontSize: 11, letterSpacing: '0.08em', textTransform: 'uppercase' }}>v2026.05 · CPM</div>
-        <div style={{ fontSize: 12, marginTop: 4 }}>Confederação MamoBall · Brasil</div>
+        <div className="mono" style={{ fontSize: 11, letterSpacing: '0.08em', textTransform: 'uppercase' }}>v2026.05 · CNL</div>
+        <div style={{ fontSize: 12, marginTop: 4 }}>{ORGANIZATION_NAME}</div>
       </div>
     </>
   );
@@ -109,7 +110,7 @@ function FAQItem({ q, a, last }: { q: string; a: string; last?: boolean }) {
 export function SupportScreen({ onBack }: { onBack?: () => void }) {
   const faqs = [
     { q: 'Como funciona o fair play?', a: 'Gravação obrigatória do lance, enviada em até 7 minutos.' },
-    { q: 'Quem pode jogar?', a: 'FBM aceita sD+, CPM aceita Séries ou WK CBM.' },
+    { q: 'Quem pode jogar?', a: 'Os critérios de participação dependem do regulamento de cada competição.' },
     { q: 'Como troco meu nick?', a: 'Em Perfil → Editar perfil. Mudanças passam por validação.' },
   ];
   return (

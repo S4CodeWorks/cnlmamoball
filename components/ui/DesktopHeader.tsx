@@ -1,6 +1,8 @@
 'use client';
+import Image from 'next/image';
 import { useApp } from '@/contexts/AppContext';
 import { useAuth } from '@/contexts/AuthContext';
+import { BRAND_MARK, ORGANIZATION_NAME, SITE_NAME } from '@/lib/brand';
 import { CpmIcon, CpmMenuItem, CpmPopover } from './CpmUi';
 import type { Page } from '@/lib/types';
 interface Props { page: Page; param: string|number|null; onTab:(id:string)=>void; onNav:(page:string,param?:string|number|null)=>void; }
@@ -33,9 +35,9 @@ export function DesktopHeader({page,onTab,onNav}:Props) {
  return <header className="cpm-header">
   <a className="cpm-skip" href="#cpm-main">Pular para o conteúdo</a>
   <div className="cpm-header-inner">
-   <button type="button" className="cpm-brand" aria-label="CPM MamoBall — início" onClick={()=>onTab('home')}>
-    <img src="/cpm-official.jpg" alt="" width="72" height="72"/>
-    <span className="cpm-brand-copy"><span className="cpm-brand-name">CPM MamoBall</span><span className="cpm-brand-league">Campeonato Paulista</span></span>
+   <button type="button" className="cpm-brand" aria-label={`${SITE_NAME} — início`} onClick={()=>onTab('home')}>
+    <Image unoptimized src={BRAND_MARK} alt="" width={72} height={72}/>
+    <span className="cpm-brand-copy"><span className="cpm-brand-name">{SITE_NAME}</span><span className="cpm-brand-league">{ORGANIZATION_NAME}</span></span>
    </button>
    <nav className="cpm-desktop-nav" aria-label="Navegação principal">{nav.map(item=><button key={item.id} type="button" className={'cpm-nav-item'+(active===item.id?' is-active':'')} aria-current={active===item.id?'page':undefined} onClick={()=>onTab(item.id)}>{item.label}</button>)}<CpmPopover label="Mais opções" className="cpm-more" trigger={<><span>Mais</span><CpmIcon name="chevron"/></>}>{links}</CpmPopover></nav>
    <div className="cpm-header-actions">

@@ -1,12 +1,12 @@
 self.addEventListener('push', (event) => {
   let data = {};
-  try { data = event.data ? event.data.json() : {}; } catch { data = { title: 'CPM MamoBall', body: event.data ? event.data.text() : '' }; }
+  try { data = event.data ? event.data.json() : {}; } catch { data = { title: 'CNL MamoBall', body: event.data ? event.data.text() : '' }; }
 
-  const title = data.title || 'CPM MamoBall';
+  const title = data.title || 'CNL MamoBall';
   const options = {
     body: data.body || '',
-    icon: '/logo-cfm.png',
-    badge: '/logo-cfm.png',
+    icon: '/brand/cnl-icon.png',
+    badge: '/brand/cnl-icon.png',
     data: { url: data.url || '/' },
   };
   event.waitUntil(self.registration.showNotification(title, options));

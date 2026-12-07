@@ -1,5 +1,6 @@
 'use client';
 
+import { SITE_NAME } from '@/lib/brand';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { CpmIcon, CpmMenuItem, CpmPopover } from '@/components/ui/CpmUi';
@@ -416,7 +417,7 @@ export function ClassificacaoScreen({ onNav, initialTab, initialCompetitionId }:
 
   const shareCompetition = async (close: () => void) => {
     close();
-    const result = await shareLink({ title: selected ? `${selected.nome} ${selected.edicao}` : 'CPM MamoBall', text: 'CPM MamoBall' });
+    const result = await shareLink({ title: selected ? `${selected.nome} ${selected.edicao}` : SITE_NAME, text: SITE_NAME });
     if (result === 'copied') showToast('Link copiado');
     else if (result === 'failed') showToast('Não foi possível compartilhar. Tente novamente.', { variant: 'error' });
   };

@@ -1,3 +1,4 @@
+import { SITE_NAME } from '@/lib/brand';
 import { ImageResponse } from 'next/og';
 import { fetchNewsById } from '@/lib/db';
 
@@ -18,20 +19,20 @@ export default async function Image({ params }: { params: Promise<{ id: string }
     (
       <div style={{
         width: '100%', height: '100%', display: 'flex', flexDirection: 'column',
-        justifyContent: 'center', background: '#0a0c08', padding: '80px 90px',
+        justifyContent: 'center', background: '#180f26', padding: '80px 90px',
         fontFamily: 'sans-serif',
       }}>
         <div style={{
           display: 'flex', alignSelf: 'flex-start', fontSize: 26, fontWeight: 800,
-          color: '#0a0c08', background: '#c8e06d', padding: '10px 24px', borderRadius: 999,
+          color: '#180f26', background: '#dcc0fa', padding: '10px 24px', borderRadius: 999,
           marginBottom: 36, letterSpacing: 1,
         }}>
           {CATEGORY_LABEL[n?.category ?? 'noticia'] ?? 'Notícia'}
         </div>
-        <div style={{ display: 'flex', fontSize: 64, fontWeight: 800, color: '#e6e9dd', lineHeight: 1.15, maxWidth: 1000 }}>
-          {n?.title ?? 'CPM MamoBall'}
+        <div style={{ display: 'flex', fontSize: 64, fontWeight: 800, color: '#f6efff', lineHeight: 1.15, maxWidth: 1000 }}>
+          {n?.title ?? SITE_NAME}
         </div>
-        <div style={{ display: 'flex', marginTop: 40, fontSize: 24, fontWeight: 700, color: '#5f6a4d', letterSpacing: 4 }}>CPM MAMOBALL</div>
+        <div style={{ display: 'flex', marginTop: 40, fontSize: 24, fontWeight: 700, color: '#d1b4ee', letterSpacing: 4 }}>{SITE_NAME.toUpperCase()}</div>
       </div>
     ),
     { ...size }

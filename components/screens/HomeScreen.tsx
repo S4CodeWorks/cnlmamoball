@@ -1,4 +1,5 @@
 'use client';
+import { SITE_NAME } from '@/lib/brand';
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useApp } from '@/contexts/AppContext';
@@ -103,7 +104,7 @@ export function HomeScreen({onNav}:Props) {
  const retryLoad=()=>{if(needsFetch)setRetry(value=>value+1);if(data.error||!needsFetch)data.refresh();};
  const featureKey=loading?'loading':error?'error':feed.featured.kind==='none'?'empty':feed.featured.kind+':'+feed.featured.match.id;
  return <div className="cpm-home">
-  <h1 className="cpm-sr-only">Jogos, resultados e classificação CPM MamoBall</h1>
+  <h1 className="cpm-sr-only">Jogos, resultados e classificação da {SITE_NAME}</h1>
   <div className="cpm-home-context">{hasFavorites?<div className="cpm-saved-context"><CpmIcon name="bookmark"/><span>Competições salvas</span><span className="cpm-saved-count">{favIds.length}</span></div>:<div className="cpm-competition-controls">
    <CpmPopover label="Selecionar competição" className="cpm-competition-selector" disabled={!competitions.length} role="listbox" trigger={<><CpmIcon name="trophy"/><span>{competition?competition.nome+' '+competition.edicao:loading?'Carregando competições':'Sem competições'}</span><CpmIcon name="chevron"/></>}>{close=><>{competitions.map(c=><button type="button" role="option" aria-selected={c.id===selectedId} key={c.id} className={'cpm-competition-option'+(c.id===selectedId?' is-selected':'')} onClick={()=>{setSelection(c.id);close();}}><span className="cpm-menu-icon"><CpmIcon name="trophy"/></span><span>{c.nome} {c.edicao}</span>{c.id===selectedId&&<CpmIcon name="check"/>}</button>)}</>}</CpmPopover>
    <motion.button type="button" className="cpm-favorite" disabled={!selectedId} aria-label="Salvar competição" aria-pressed={selectedId?favComps.has(selectedId):false} onClick={()=>{if(selectedId)toggleFavComp(selectedId);}} whileTap={{scale:0.9}}><CpmIcon name="star"/></motion.button>

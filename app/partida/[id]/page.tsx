@@ -1,3 +1,4 @@
+import { SITE_NAME } from '@/lib/brand';
 import type { Metadata } from 'next';
 import { PhoneShell } from '@/components/PhoneShell';
 import { fetchMatchById, fetchClubById } from '@/lib/db';
@@ -8,7 +9,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
   const matchId = Number(id);
   const m = Number.isFinite(matchId) ? await fetchMatchById(matchId).catch(() => null) : null;
-  if (!m) return { title: 'Partida · CPM MamoBall' };
+  if (!m) return { title: `Partida · ${SITE_NAME}` };
 
   const [home, away] = await Promise.all([fetchClubById(m.home), fetchClubById(m.away)]);
   const homeName = home?.tag ?? 'Time A';
@@ -16,12 +17,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const title = m.status === 'finalizado'
     ? `${homeName} ${m.scoreH} × ${m.scoreA} ${awayName}`
     : `${homeName} × ${awayName} — ${m.date}`;
-  const description = `${m.stage} · CPM MamoBall`;
+  const description = `${m.stage} · ${SITE_NAME}`;
 
   return {
-    title: `${title} · CPM MamoBall`,
+    title: `${title} · ${SITE_NAME}`,
     description,
-    openGraph: { title, description, type: 'website' },
+    openGraph: { siteName: SITE_NAME, locale: 'pt_BR', title, description, type: 'website' },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

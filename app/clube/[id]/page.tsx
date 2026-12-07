@@ -1,3 +1,4 @@
+import { SITE_NAME } from '@/lib/brand';
 import type { Metadata } from 'next';
 import { PhoneShell } from '@/components/PhoneShell';
 import { fetchClubById } from '@/lib/db';
@@ -7,14 +8,14 @@ type Params = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
   const c = await fetchClubById(id).catch(() => null);
-  if (!c) return { title: 'Clube · CPM MamoBall' };
+  if (!c) return { title: `Clube · ${SITE_NAME}` };
 
   const title = `${c.nome} (${c.tag})`;
-  const description = `${c.nome} · CPM MamoBall`;
+  const description = `${c.nome} · ${SITE_NAME}`;
   return {
-    title: `${title} · CPM MamoBall`,
+    title: `${title} · ${SITE_NAME}`,
     description,
-    openGraph: { title, description, type: 'website' },
+    openGraph: { siteName: SITE_NAME, locale: 'pt_BR', title, description, type: 'website' },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

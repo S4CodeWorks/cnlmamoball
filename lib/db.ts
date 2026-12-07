@@ -601,7 +601,7 @@ export async function createNews(n: NewsInput) {
     tag: n.tag ?? 'Liga',
     date_str: n.date_str,
     read_time: n.read_time ?? '3 min',
-    author: n.author ?? 'Redação CPM',
+    author: n.author ?? 'Redação CNL',
     img: n.img ?? '',
     category: n.category ?? 'noticia',
     match_id: n.match_id ?? null,

@@ -1,5 +1,6 @@
 'use client';
 
+import { BRAND_CREST, BRAND_MARK, ORGANIZATION_NAME, SITE_NAME } from '@/lib/brand';
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import Image from 'next/image';
 import { motion, useReducedMotion } from 'framer-motion';
@@ -105,8 +106,21 @@ export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmai
  const leave=()=>{if(busy)return;if(mode!=='login'){returnLogin();return;}onBack?.();};
  return <main className="cpm-auth" aria-label={title}>
   <div className="cpm-auth-scaffold">
-   <aside className="cpm-auth-brand-panel"><button type="button" className="cpm-auth-return" onClick={mode==='forgot'?returnLogin:leave}><CpmIcon name="authBack"/>{mode==='forgot'?'Voltar ao login':'Voltar aos jogos'}</button><div className="cpm-auth-identity"><Image unoptimized src="/cpm-official.jpg" alt="Campeonato Paulista de MamoBall" width="192" height="192"/><p>CPM<br/>MamoBall</p></div><div className="cpm-auth-destinations"><button type="button" onClick={()=>onNav?.('saved')}><CpmIcon name="bookmark"/>Salvos</button><button type="button" onClick={()=>onNav?.('notices')}><CpmIcon name="authBell"/>Avisos</button></div></aside>
-   <div className="cpm-auth-compact-header"><button type="button" className="cpm-auth-compact-brand" onClick={()=>onNav?.('home')} aria-label="CPM MamoBall — início"><Image unoptimized src="/cpm-official.jpg" alt="" width="72" height="72"/><span>CPM MamoBall</span></button><button type="button" className="cpm-auth-back" aria-label={mode==='login'?'Voltar aos jogos':'Voltar ao login'} onClick={leave}><CpmIcon name="authBack"/></button></div>
+   <aside className="cpm-auth-brand-panel">
+    <button type="button" className="cpm-auth-return" onClick={mode==='forgot'?returnLogin:leave}><CpmIcon name="authBack"/>{mode==='forgot'?'Voltar ao login':'Voltar aos jogos'}</button>
+    <div className="cpm-auth-identity">
+     <Image unoptimized src={BRAND_CREST} alt={ORGANIZATION_NAME} width={192} height={192}/>
+     <p>CNL<br/>MamoBall</p>
+    </div>
+    <div className="cpm-auth-destinations"><button type="button" onClick={()=>onNav?.('saved')}><CpmIcon name="bookmark"/>Salvos</button><button type="button" onClick={()=>onNav?.('notices')}><CpmIcon name="authBell"/>Avisos</button></div>
+   </aside>
+   <div className="cpm-auth-compact-header">
+    <button type="button" className="cpm-auth-compact-brand" onClick={()=>onNav?.('home')} aria-label={`${SITE_NAME} — início`}>
+     <Image unoptimized src={BRAND_MARK} alt="" width={72} height={72}/>
+     <span>{SITE_NAME}</span>
+    </button>
+    <button type="button" className="cpm-auth-back" aria-label={mode==='login'?'Voltar aos jogos':'Voltar ao login'} onClick={leave}><CpmIcon name="authBack"/></button>
+   </div>
    <section className="cpm-auth-form-region"><motion.form ref={formRef} className="cpm-auth-form" onSubmit={submit} noValidate aria-busy={busy} initial={false} animate={{opacity:1}} transition={{duration:reduced?0:0.12}}>
     <div className="cpm-auth-title"><span><CpmIcon name={mode==='login'?'authLogin':mode==='register'?'user':'authLock'}/></span><h1 ref={titleRef} tabIndex={-1}>{title}</h1></div>
     {mode!=='login'&&<Steps stage={stage} recovery={mode==='forgot'}/>}

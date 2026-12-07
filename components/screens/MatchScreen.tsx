@@ -1,5 +1,6 @@
 'use client';
 
+import { SITE_NAME } from '@/lib/brand';
 import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { useApp } from '@/contexts/AppContext';
@@ -192,7 +193,7 @@ export function MatchScreen({ onNav, matchId }: Props) {
   const share = async () => {
     if (!detail) return;
     const id = detail.id;
-    const result = await shareLink({ title: `${detail.home.nome} × ${detail.away.nome}`, text: `${detail.home.tag} × ${detail.away.tag} · CPM MamoBall`, url: window.location.origin + pathForPage('match', id) });
+    const result = await shareLink({ title: `${detail.home.nome} × ${detail.away.nome}`, text: `${detail.home.tag} × ${detail.away.tag} · ${SITE_NAME}`, url: window.location.origin + pathForPage('match', id) });
     if (operationId.current !== id) return;
     if (result === 'copied') app.showToast('Link copiado', { variant: 'copied' });
     else if (result === 'failed') app.showError(new Error('Não foi possível compartilhar'));

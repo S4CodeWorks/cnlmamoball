@@ -1,6 +1,6 @@
 ---
 name: Sugestão de Funcionalidade
-about: Proponha uma nova funcionalidade ou melhoria para a plataforma CPM MamoBall
+about: Proponha uma nova funcionalidade ou melhoria para a plataforma CNL MamoBall
 title: '[FEAT]: '
 labels: ['enhancement']
 assignees: ''

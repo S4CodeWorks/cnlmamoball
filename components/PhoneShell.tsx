@@ -36,7 +36,7 @@ function UnauthorizedScreen({ onBack }: { onBack: () => void }) {
       <div className="empty-icon" style={{ color: 'var(--error)' }}>{I.shield}</div>
       <h3 style={{ margin: '0 0 8px', fontSize: 18, fontWeight: 700 }}>Acesso restrito</h3>
       <p style={{ margin: '0 0 24px', fontSize: 14, color: 'var(--on-surface-variant)', lineHeight: 1.5, maxWidth: 280 }}>
-        Esta área é exclusiva para o staff da CPM. Se você é staff, entre com sua conta autorizada.
+        Esta área é exclusiva para o staff da CNL. Se você é staff, entre com sua conta autorizada.
       </p>
       <button onClick={onBack} className="btn btn-tonal">Voltar</button>
     </div>

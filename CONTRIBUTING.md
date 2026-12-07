@@ -1,6 +1,6 @@
-# Diretrizes de Contribuição — CPM MamoBall
+# Diretrizes de Contribuição — CNL MamoBall
 
-Agradecemos o interesse em contribuir com o ecossistema da **CPM MamoBall**! Para garantir um desenvolvimento ágil, código sustentável e colaboração profissional, siga os padrões descritos neste documento.
+Agradecemos o interesse em contribuir com o ecossistema da **CNL MamoBall**! Para garantir um desenvolvimento ágil, código sustentável e colaboração profissional, siga os padrões descritos neste documento.
 
 ---
 

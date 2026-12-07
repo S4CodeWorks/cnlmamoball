@@ -1,12 +1,12 @@
 {
-  "name": "cpm-mamoball",
+  "name": "cnl-mamoball",
   "version": "1.0.0",
-  "description": "Plataforma oficial da CPM MamoBall — Gestão de ligas, tabelas, súmulas e partidas em tempo real",
+  "description": "Plataforma oficial da CNL MamoBall — Gestão de ligas, tabelas, súmulas e partidas em tempo real",
   "private": true,
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/S4CodeWorks/cpmmamoball.git"
+    "url": "https://github.com/S4CodeWorks/cnlmamoball.git"
   },
   "scripts": {
     "dev": "next dev",

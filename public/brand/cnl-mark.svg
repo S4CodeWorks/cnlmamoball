@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="clip0">
+      <rect width="1024" height="1024"/>
+    </clipPath>
+    <radialGradient id="grad1" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(1.5 0 0 1.5 -0.28 -0.42)">
+      <stop offset="0%" stop-color="#321744"/>
+      <stop offset="53%" stop-color="#1E102B"/>
+      <stop offset="100%" stop-color="#100A18"/>
+    </radialGradient>
+    <linearGradient id="grad2" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 0.914103 -0.998599 0 0.9993 0.034615)">
+      <stop offset="0%" stop-color="#F8EFFF"/>
+      <stop offset="13%" stop-color="#E8CBFB"/>
+      <stop offset="32%" stop-color="#9764CC"/>
+      <stop offset="71%" stop-color="#592B8D"/>
+      <stop offset="100%" stop-color="#BD90EB"/>
+    </linearGradient>
+    <linearGradient id="grad3" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.021368 -1.089666 0 1.044833 0.008547)">
+      <stop offset="0%" stop-color="#381953"/>
+      <stop offset="45%" stop-color="#211132"/>
+      <stop offset="100%" stop-color="#241137"/>
+    </linearGradient>
+    <linearGradient id="grad4" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 3.668508 -1.117845 0 1.058923 -2.80663)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#E6DEF4"/>
+      <stop offset="59%" stop-color="#F6EFFE"/>
+      <stop offset="100%" stop-color="#C9B3E1"/>
+    </linearGradient>
+    <linearGradient id="grad5" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 12.769231 -7.72093 0 4.360465 1.519231)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#E6DEF4"/>
+      <stop offset="59%" stop-color="#F6EFFE"/>
+      <stop offset="100%" stop-color="#C9B3E1"/>
+    </linearGradient>
+    <linearGradient id="grad6" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 3.345794 -1.371648 0 1.185824 -0.53271)">
+      <stop offset="0%" stop-color="#BF9FE3"/>
+      <stop offset="40%" stop-color="#8F62BD"/>
+      <stop offset="59%" stop-color="#6C459B"/>
+      <stop offset="100%" stop-color="#A168D3"/>
+    </linearGradient>
+    <linearGradient id="grad7" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0.315603 0.960993 -0.960993 0.315603 0.810284 -0.132979)">
+      <stop offset="0%" stop-color="#C297EF"/>
+      <stop offset="19%" stop-color="#8B55C4"/>
+      <stop offset="50%" stop-color="#4B2A73"/>
+      <stop offset="81%" stop-color="#28163D"/>
+      <stop offset="100%" stop-color="#5A3974"/>
+    </linearGradient>
+    <radialGradient id="grad8" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(1.642336 0 0 1.642336 -0.343066 -0.638686)">
+      <stop offset="0%" stop-color="#AF82E9"/>
+      <stop offset="33%" stop-color="#7045A3"/>
+      <stop offset="61%" stop-color="#3D235D"/>
+      <stop offset="84%" stop-color="#211333"/>
+      <stop offset="100%" stop-color="#29183E"/>
+    </radialGradient>
+    <radialGradient id="grad9" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(5.334526 0 0 5.195122 -1.880143 -1.939024)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad10" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(8.073679 0 0 3 -1.823893 -1.323944)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad11" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(6.955141 0 0 2.833911 -1.827629 -1.663093)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad12" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(-5.334526 0 0 5.195122 2.880143 -1.939024)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad13" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(-8.073679 0 0 3 2.823893 -1.323944)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad14" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(-6.955141 0 0 2.833911 2.827629 -1.663093)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <radialGradient id="grad15" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(3.482237 0 0 9.231158 -1.429127 -8.277705)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#FDFCFF"/>
+      <stop offset="59%" stop-color="#E7E2F1"/>
+      <stop offset="76%" stop-color="#ABA0BF"/>
+      <stop offset="90%" stop-color="#6C5E85"/>
+      <stop offset="100%" stop-color="#403355"/>
+    </radialGradient>
+    <linearGradient id="grad16" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0.322034 0.971751 -0.971751 0.322034 0.844633 -0.141243)">
+      <stop offset="0%" stop-color="#DCB0FF"/>
+      <stop offset="24%" stop-color="#9C62CE"/>
+      <stop offset="54%" stop-color="#6C399F"/>
+      <stop offset="86%" stop-color="#3B245D"/>
+      <stop offset="100%" stop-color="#5E3B87"/>
+    </linearGradient>
+    <radialGradient id="grad17" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(1.478261 0 0 1.478261 -0.350932 -0.431677)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="46%" stop-color="#FBFAFF"/>
+      <stop offset="70%" stop-color="#E6E0EF"/>
+      <stop offset="87%" stop-color="#B7ACCD"/>
+      <stop offset="100%" stop-color="#8B7CA9"/>
+    </radialGradient>
+    <linearGradient id="grad18" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.013889 -0.579365 0 0.789683 -0.013889)">
+      <stop offset="0%" stop-color="#995BD6"/>
+      <stop offset="39%" stop-color="#7338B3"/>
+      <stop offset="73%" stop-color="#532489"/>
+      <stop offset="100%" stop-color="#3A165F"/>
+    </linearGradient>
+    <linearGradient id="grad19" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.085973 -1.20603 0 2.286432 0.0181)">
+      <stop offset="0%" stop-color="#7A39B0"/>
+      <stop offset="32%" stop-color="#582583"/>
+      <stop offset="100%" stop-color="#432165"/>
+    </linearGradient>
+    <linearGradient id="grad20" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.20603 -1.188119 0 1.09901 0.015075)">
+      <stop offset="0%" stop-color="#7A39B0"/>
+      <stop offset="32%" stop-color="#582583"/>
+      <stop offset="100%" stop-color="#432165"/>
+    </linearGradient>
+    <linearGradient id="grad21" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.081081 -1.176471 0 -0.088235 0.004505)">
+      <stop offset="0%" stop-color="#7A39B0"/>
+      <stop offset="32%" stop-color="#582583"/>
+      <stop offset="100%" stop-color="#432165"/>
+    </linearGradient>
+    <linearGradient id="grad22" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.176471 -1.306533 0 2.346734 -0.076923)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="47%" stop-color="#F9F6FF"/>
+      <stop offset="100%" stop-color="#DFCCEF"/>
+    </linearGradient>
+    <linearGradient id="grad23" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.306533 -1.287129 0 1.158416 -0.090452)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="47%" stop-color="#F9F6FF"/>
+      <stop offset="100%" stop-color="#DFCCEF"/>
+    </linearGradient>
+    <linearGradient id="grad24" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox" gradientTransform="matrix(0 1.171171 -1.27451 0 -0.029412 -0.09009)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="47%" stop-color="#F9F6FF"/>
+      <stop offset="100%" stop-color="#DFCCEF"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip0)">
+    <g>
+      <path d="M0 512C0 794.77 229.23 1024 512 1024C794.77 1024 1024 794.77 1024 512C1024 229.23 794.77 0 512 0C229.23 0 0 229.23 0 512Z" fill="url(#grad1)"/>
+      <g transform="translate(48, 48)" opacity="0.6">
+        <path d="M0 464C0 720.26 207.74 928 464 928C720.26 928 928 720.26 928 464C928 207.74 720.26 0 464 0C207.74 0 0 207.74 0 464Z" fill="none" stroke="#59317C" stroke-width="10"/>
+      </g>
+      <g transform="translate(155, 105)">
+        <path d="M357 0L313 45L263 48L237 26L113 26L23 108L3 150L0 487L20 581L81 637L137 640L220 720L270 726L357 780L444 726L494 720L577 640L633 637L694 581L714 487L711 150L691 108L601 26L477 26L451 48L401 45L357 0Z" fill="url(#grad2)"/>
+      </g>
+      <g transform="translate(183, 144)">
+        <path d="M329 0L300 28L227 37L196 14L97 14L19 87L0 124L2 445L21 525L67 567L122 573L210 654L257 663L329 702L401 663L448 654L536 573L591 567L637 525L656 445L658 124L639 87L561 14L462 14L431 37L358 28L329 0Z" fill="url(#grad3)"/>
+      </g>
+      <g transform="translate(215, 700)">
+        <path d="M0 0L37 18L89 18L180 102L225 110L297 153L369 110L414 102L505 18L557 18L594 0L593 17L571 42L518 42L430 126L389 131L297 181L205 131L164 126L76 42L23 42L1 17L0 0Z" fill="url(#grad4)"/>
+      </g>
+      <g transform="translate(469, 113)">
+        <path d="M0 44L43 0L86 44L67 52L43 30L19 52L0 44Z" fill="url(#grad5)"/>
+      </g>
+      <g transform="translate(251, 238)">
+        <path d="M0 0L522 0L522 214L486 208L486 35L36 35L36 208L0 214L0 0Z" fill="url(#grad6)"/>
+      </g>
+      <g transform="translate(218, 224)">
+        <path d="M0 21L21 0L21 236L0 254L0 21Z" fill="#B884E8"/>
+      </g>
+      <g transform="translate(785, 224)">
+        <path d="M21 21L0 0L0 236L21 254L21 21Z" fill="#B884E8"/>
+      </g>
+      <g transform="translate(382.32, 277.2)">
+        <path d="M0 129.72C0 201.36 58.08 259.44 129.72 259.44C201.36 259.44 259.44 201.36 259.44 129.72C259.44 58.08 201.36 0 129.72 0C58.08 0 0 58.08 0 129.72Z" fill="url(#grad7)"/>
+        <g transform="translate(3.68, 3.68)">
+          <path d="M0 126.04C0 195.65 56.43 252.08 126.04 252.08C195.65 252.08 252.08 195.65 252.08 126.04C252.08 56.43 195.65 0 126.04 0C56.43 0 0 56.43 0 126.04Z" fill="url(#grad8)"/>
+        </g>
+        <g transform="translate(1.14, 10.12)">
+          <g transform="translate(49.59, 0)">
+            <path d="M68.87 0C39.43 0.92 16.43 13.8 6.31 33.12C-1.05 46.92 -1.97 61.64 3.55 75.44C19.19 57.96 46.79 42.32 72.55 40.48L73.47 8.28C73.47 3.68 72.55 0 68.87 0Z" fill="url(#grad9)"/>
+          </g>
+          <g transform="translate(0, 26.68)">
+            <path d="M43.02 0C20.02 18.4 5.3 43.24 1.62 70.84C-2.06 94.76 0.7 115.92 8.06 130.64C12.66 105.8 25.54 80.04 36.58 59.8L48.54 45.08C43.02 29.44 45.78 15.64 43.02 0Z" fill="url(#grad10)"/>
+          </g>
+          <g transform="translate(14.45, 83.72)">
+            <path d="M34.09 0C19.37 18.4 4.65 45.08 0.97 66.24C-3.63 93.84 8.33 115.92 31.33 132.48C45.13 142.6 58.01 138.92 56.17 126.04C55.25 118.68 50.65 113.16 46.05 107.64C20.29 84.64 20.29 58.88 26.73 35.88C30.41 24.84 35.93 14.72 39.61 9.2L34.09 0Z" fill="url(#grad11)"/>
+          </g>
+          <g transform="translate(14.52, 149.96)" opacity="0.55">
+            <path d="M0.91 0C-2.77 22.08 4.59 44.16 25.75 61.64" fill="none" stroke="#D8BBF8" stroke-width="1.47" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g transform="translate(135.24, 10.12)">
+          <path d="M4.6 0C34.04 0.92 57.04 13.8 67.16 33.12C74.52 46.92 75.44 61.64 69.92 75.44C54.28 57.96 26.68 42.32 0.92 40.48L0 8.28C0 3.68 0.92 0 4.6 0Z" fill="url(#grad12)"/>
+          <g transform="translate(74.52, 26.68)">
+            <path d="M5.52 0C28.52 18.4 43.24 43.24 46.92 70.84C50.6 94.76 47.84 115.92 40.48 130.64C35.88 105.8 23 80.04 11.96 59.8L0 45.08C5.52 29.44 2.76 15.64 5.52 0Z" fill="url(#grad13)"/>
+          </g>
+          <g transform="translate(52.26, 83.72)">
+            <path d="M22.26 0C36.98 18.4 51.7 45.08 55.38 66.24C59.98 93.84 48.02 115.92 25.02 132.48C11.22 142.6 -1.66 138.92 0.18 126.04C1.1 118.68 5.7 113.16 10.3 107.64C36.06 84.64 36.06 58.88 29.62 35.88C25.94 24.84 20.42 14.72 16.74 9.2L22.26 0Z" fill="url(#grad14)"/>
+          </g>
+          <g transform="translate(82.8, 149.96)" opacity="0.55">
+            <path d="M24.84 0C28.52 22.08 21.16 44.16 0 61.64" fill="none" stroke="#D8BBF8" stroke-width="1.47" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g transform="translate(73.45, 215.28)">
+          <path d="M2.91 0C20.39 11.04 37.87 16.56 56.27 16.56C74.67 16.56 92.15 11.04 109.63 0C115.15 11.04 112.39 23.92 105.03 29.44C88.47 39.56 67.31 43.24 56.27 42.32C45.23 43.24 24.07 39.56 7.51 29.44C0.15 23.92 -2.61 11.04 2.91 0Z" fill="url(#grad15)"/>
+        </g>
+        <g transform="translate(44.16, 49.68)">
+          <path d="M0 85.56C0 132.81 38.31 171.12 85.56 171.12C132.81 171.12 171.12 132.81 171.12 85.56C171.12 38.31 132.81 0 85.56 0C38.31 0 0 38.31 0 85.56Z" fill="#251439"/>
+        </g>
+        <g transform="translate(48.3, 53.82)">
+          <path d="M0 81.42C0 126.39 36.45 162.84 81.42 162.84C126.39 162.84 162.84 126.39 162.84 81.42C162.84 36.45 126.39 0 81.42 0C36.45 0 0 36.45 0 81.42Z" fill="url(#grad16)"/>
+        </g>
+        <g transform="translate(55.66, 61.18)">
+          <path d="M0 74.06C0 114.96 33.16 148.12 74.06 148.12C114.96 148.12 148.12 114.96 148.12 74.06C148.12 33.16 114.96 0 74.06 0C33.16 0 0 33.16 0 74.06Z" fill="url(#grad17)"/>
+        </g>
+        <g transform="translate(71.76, 95.68)">
+          <path d="M0 57.04L29.44 0L47.84 0L57.96 19.32L68.08 0L86.48 0L115.92 57.04L89.24 43.24L70.84 16.56L57.96 66.24L45.08 16.56L26.68 43.24L0 57.04Z" fill="url(#grad18)"/>
+        </g>
+      </g>
+      <g transform="translate(175, 484)">
+        <path d="M14 45L199 0L199 51L76 78L68 155L199 130L199 182L13 221L0 209L14 45Z" fill="url(#grad19)" stroke="#7A39B0" stroke-width="24" stroke-linejoin="bevel"/>
+      </g>
+      <g transform="translate(408, 485)">
+        <path d="M0 0L44 0L147 106L147 0L202 0L202 199L160 199L56 97L56 188L0 188L0 0Z" fill="url(#grad20)" stroke="#7A39B0" stroke-width="24" stroke-linejoin="bevel"/>
+      </g>
+      <g transform="translate(648, 487)">
+        <path d="M0 0L56 12L63 139L191 172L204 222L3 182L0 0Z" fill="url(#grad21)" stroke="#7A39B0" stroke-width="24" stroke-linejoin="bevel"/>
+      </g>
+      <g transform="translate(175, 484)">
+        <path d="M14 45L199 0L199 51L76 78L68 155L199 130L199 182L13 221L0 209L14 45Z" fill="url(#grad22)"/>
+      </g>
+      <g transform="translate(408, 485)">
+        <path d="M0 0L44 0L147 106L147 0L202 0L202 199L160 199L56 97L56 188L0 188L0 0Z" fill="url(#grad23)"/>
+      </g>
+      <g transform="translate(648, 487)">
+        <path d="M0 0L56 12L63 139L191 172L204 222L3 182L0 0Z" fill="url(#grad24)"/>
+      </g>
+    </g>
+  </g>
+</svg>

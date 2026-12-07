@@ -1,5 +1,6 @@
 'use client';
 
+import { BRAND_MARK, SITE_NAME } from '@/lib/brand';
 import { useEffect, useState, type MouseEvent, type ReactNode } from 'react';
 import { useApp } from '@/contexts/AppContext';
 import { CpmIcon, CpmPopover, type CpmIconName } from '@/components/ui/CpmUi';
@@ -57,7 +58,8 @@ function Metadata({ item, author = false }: { item: NewsItem; author?: boolean }
 function Cover({ src, reading = false }: { src?: string; reading?: boolean }) {
   const [failed, setFailed] = useState<string | null>(null);
   if (!src?.trim() || failed === src) return null;
-  const brand = src.split('?')[0] === '/cpm-official.jpg';
+  const path = src.split('?')[0];
+  const brand = path === BRAND_MARK || path === '/cpm-official.jpg';
   return <div className={'cpm-editorial-cover' + (reading ? ' is-reading' : '') + (brand ? ' is-brand' : '')}>
     {/* eslint-disable-next-line @next/next/no-img-element -- preserve original uploaded editorial imagery. */}
     <img src={src} alt="" decoding="async" onError={() => setFailed(src)}/>
@@ -130,7 +132,7 @@ export function ArticleScreen({ onNav, articleId }: Props) {
   const back = () => onNav('news');
   const controls = <div className="cpm-editorial-controls"><button type="button" aria-label="Voltar às notícias" onClick={back}><CpmIcon name="searchBack"/><span>Notícias</span></button><span className="cpm-editorial-controls-spacer"/>{item && <>
     <button type="button" aria-label={app.bookmarks.has('art:' + item.id) ? 'Remover notícia dos salvos' : 'Salvar notícia'} aria-pressed={app.bookmarks.has('art:' + item.id)} disabled={pending || app.savedLoading} onClick={async () => { setPending(true); try { await app.saveWithFeedback('art:' + item.id, !app.bookmarks.has('art:' + item.id), 'Notícia'); } finally { setPending(false); } }}><CpmIcon name="bookmark"/><span>{app.bookmarks.has('art:' + item.id) ? 'Salvo' : 'Salvar'}</span></button>
-    <button type="button" aria-label="Compartilhar notícia" onClick={async () => { const result = await shareLink({ title: item.title, text: item.title + ' · CPM MamoBall', url: window.location.origin + pathForPage('article', item.id) }); if (result === 'copied') app.showToast('Link copiado', { variant: 'copied' }); else if (result === 'failed') app.showError(new Error('Não foi possível compartilhar. Tente novamente.')); }}><CpmIcon name="matchShare"/><span>Compartilhar</span></button>
+    <button type="button" aria-label="Compartilhar notícia" onClick={async () => { const result = await shareLink({ title: item.title, text: `${item.title} · ${SITE_NAME}`, url: window.location.origin + pathForPage('article', item.id) }); if (result === 'copied') app.showToast('Link copiado', { variant: 'copied' }); else if (result === 'failed') app.showError(new Error('Não foi possível compartilhar. Tente novamente.')); }}><CpmIcon name="matchShare"/><span>Compartilhar</span></button>
   </>}</div>;
   return <main className="cpm-editorial cpm-editorial-article">{controls}{state === 'loading' ? <Loading article/> : state === 'error' ? <NewsState icon="searchAlert" title="Não foi possível carregar" action="Tentar novamente" onAction={retry}/> : !item ? <NewsState title="Notícia não encontrada" action="Ver notícias" onAction={back}/> : <article key={item.id}>
     <h1>{item.title}</h1><Metadata item={item} author/><Cover src={item.img} reading/>{item.excerpt?.trim() && <p className="cpm-editorial-excerpt">{item.excerpt}</p>}

@@ -1,6 +1,6 @@
 ---
 name: Reporte de Bug
-about: Relate um problema ou comportamento inesperado na plataforma CPM MamoBall
+about: Relate um problema ou comportamento inesperado na plataforma CNL MamoBall
 title: '[BUG]: '
 labels: ['bug']
 assignees: ''

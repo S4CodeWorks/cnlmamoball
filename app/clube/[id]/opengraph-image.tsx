@@ -1,3 +1,4 @@
+import { SITE_NAME } from '@/lib/brand';
 import { ImageResponse } from 'next/og';
 import { fetchClubById } from '@/lib/db';
 
@@ -15,7 +16,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
     (
       <div style={{
         width: '100%', height: '100%', display: 'flex', flexDirection: 'column',
-        alignItems: 'center', justifyContent: 'center', background: '#0a0c08',
+        alignItems: 'center', justifyContent: 'center', background: '#180f26',
         fontFamily: 'sans-serif',
       }}>
         <div style={{
@@ -25,8 +26,8 @@ export default async function Image({ params }: { params: Promise<{ id: string }
         }}>
           {c?.tag ?? '?'}
         </div>
-        <div style={{ display: 'flex', marginTop: 48, fontSize: 56, fontWeight: 800, color: '#e6e9dd' }}>{c?.nome ?? 'Clube'}</div>
-        <div style={{ display: 'flex', marginTop: 16, fontSize: 24, fontWeight: 700, color: '#5f6a4d', letterSpacing: 4 }}>CPM MAMOBALL</div>
+        <div style={{ display: 'flex', marginTop: 48, fontSize: 56, fontWeight: 800, color: '#f6efff' }}>{c?.nome ?? 'Clube'}</div>
+        <div style={{ display: 'flex', marginTop: 16, fontSize: 24, fontWeight: 700, color: '#d1b4ee', letterSpacing: 4 }}>{SITE_NAME.toUpperCase()}</div>
       </div>
     ),
     { ...size }
