@@ -11,6 +11,7 @@ export const VERIFICATION_TARGETS = {
   official: {
     guild: '1578957236389150880',
     channel: '1578960569866780803',
+    returnChannel: '1578967127640121344',
     button: 'cnl-verificacao-oficial-v1',
     action: 'cnl_discord_official',
     roleName: '「✅」Verifcado',
@@ -19,6 +20,7 @@ export const VERIFICATION_TARGETS = {
   test: {
     guild: '1579636390751248477',
     channel: '1579636537275191376',
+    returnChannel: '1579636537275191376',
     button: 'cnl-verificacao-teste-v1',
     action: 'cnl_discord_test',
     roleName: 'Verificado · Teste CNL',

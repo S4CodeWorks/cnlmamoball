@@ -23,6 +23,7 @@ type LiveVerification = {
   loginUrl: string | null;
   completeUrl: string;
   channelUrl: string;
+  returnUrl: string;
   official: boolean;
   siteKey: string;
   action: string;
@@ -370,7 +371,7 @@ export function VerificationScreen({ preview = false, live }: { preview?: boolea
               <p className="dv-result-copy">{preview
                 ? 'A simulação foi concluída. Nenhum acesso foi liberado no Discord.'
                 : 'Sua conta foi verificada. O acesso foi liberado no Discord.'}</p>
-              <a className="dv-primary dv-return" href={live?.channelUrl ?? 'https://discord.com/app'}>
+              <a className="dv-primary dv-return" href={live?.returnUrl ?? 'https://discord.com/app'}>
                 <DiscordMark /><span className="dv-button-divider" aria-hidden="true" />Voltar ao Discord<VerificationIcon name="external" />
               </a>
             </>

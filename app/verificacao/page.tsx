@@ -29,13 +29,17 @@ export default async function VerificationPage({ searchParams }: {
   const config = scope === 'official' ? official : test;
   if (!config) return <VerificationScreen />;
 
+  const { guild, channel, returnChannel, action } = config.target;
+  const guildUrl = `https://discord.com/channels/${guild}`;
+
   return <VerificationScreen live={{
     loginUrl: invite ? `${VERIFICATION_API}/login` : null,
     completeUrl: `${VERIFICATION_API}/concluir`,
-    channelUrl: `https://discord.com/channels/${config.target.guild}/${config.target.channel}`,
+    channelUrl: `${guildUrl}/${channel}`,
+    returnUrl: `${guildUrl}/${returnChannel}`,
     official: scope === 'official',
     siteKey: config.siteKey,
-    action: config.target.action,
+    action,
     challenge: session?.challenge,
     profile: session?.profile,
     completed: session?.completed,
