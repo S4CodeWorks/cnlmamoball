@@ -4,9 +4,9 @@ import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import type { CpmIconName } from '@/components/ui/CpmUi';
 import { fetchBookmarkKeys, addBookmarkKey, removeBookmarkKey } from '@/lib/db';
+import { LS_CONSENT, LS_THEME, readConsent, readTheme, type CookieConsent, type Theme } from '@/lib/visitor-theme';
 
-type Theme = 'auto' | 'light' | 'dark';
-export type CookieConsent = 'unset' | 'accepted' | 'declined';
+export type { CookieConsent } from '@/lib/visitor-theme';
 
 interface ConfirmOptions {
   title: string;
@@ -61,22 +61,6 @@ const LS_CLUBS = 'cpm_fav_clubs';
 const LS_BOOKMARKS = 'cpm_bookmarks';
 const LS_NOTIFS = 'cpm_notifs';
 const LS_COMPS = 'cpm_fav_comps';
-const LS_THEME = 'cpm_theme';
-// Guarda a própria decisão do banner — essa chave é a única "essencial",
-// sempre salva independente da escolha (senão o banner nunca pararia de aparecer).
-const LS_CONSENT = 'cpm_cookie_consent';
-
-function readTheme(): Theme {
-  if (typeof window === 'undefined') return 'auto';
-  const saved = localStorage.getItem(LS_THEME);
-  return saved === 'light' || saved === 'dark' || saved === 'auto' ? saved : 'auto';
-}
-function readConsent(): CookieConsent {
-  if (typeof window === 'undefined') return 'unset';
-  const v = localStorage.getItem(LS_CONSENT);
-  return v === 'accepted' || v === 'declined' ? v : 'unset';
-}
-
 // Lê um array JSON do localStorage com segurança (SSR, JSON inválido, etc.)
 function readLS(key: string): string[] {
   if (typeof window === 'undefined') return [];
