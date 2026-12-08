@@ -23,6 +23,7 @@ type LiveVerification = {
   loginUrl: string | null;
   completeUrl: string;
   channelUrl: string;
+  official: boolean;
   siteKey: string;
   action: string;
   profile?: TestProfile;
@@ -259,7 +260,7 @@ export function VerificationScreen({ preview = false, live }: { preview?: boolea
       if (result.ok && body.ok === true) {
         setStage('success');
       } else if (body.error === 'sessao' || body.error === 'servidor') {
-        setError('Abra um novo link pela sua conta no canal de testes.');
+        setError('Abra um novo link pela sua conta no canal de verificação.');
       } else if (body.error === 'captcha') {
         setError('A verificação expirou ou não foi aceita. Resolva o desafio novamente.');
       } else {
@@ -275,9 +276,12 @@ export function VerificationScreen({ preview = false, live }: { preview?: boolea
     }
   }
 
-  const summary = preview || live
-    ? 'Você está verificando sua conta no servidor de testes da CNL.'
-    : 'A verificação pelo site está desativada.';
+  let summary = 'A verificação pelo site está desativada.';
+  if (live?.official) {
+    summary = 'Verifique sua conta para liberar o acesso à comunidade oficial da CNL.';
+  } else if (preview || live) {
+    summary = 'Você está verificando sua conta no servidor de testes da CNL.';
+  }
 
   const loginLabel = (
     <>
@@ -322,7 +326,7 @@ export function VerificationScreen({ preview = false, live }: { preview?: boolea
                     {preview || live?.loginUrl ? (
                       <p>Faça login no Discord e autorize o acesso.</p>
                     ) : live ? (
-                      <p>Abra seu link pessoal no <a href={live.channelUrl}>canal privado de testes</a>.</p>
+                      <p>Abra seu link pessoal no <a href={live.channelUrl}>canal de verificação</a>.</p>
                     ) : (
                       <p>O login para verificação ainda está indisponível.</p>
                     )}
@@ -365,7 +369,7 @@ export function VerificationScreen({ preview = false, live }: { preview?: boolea
               <h2 id="dv-view-title" ref={viewHeading} tabIndex={-1}>Verificação concluída</h2>
               <p className="dv-result-copy">{preview
                 ? 'A simulação foi concluída. Nenhum acesso foi liberado no Discord.'
-                : 'Sua conta foi verificada e recebeu o cargo de teste no Discord.'}</p>
+                : 'Sua conta foi verificada. O acesso foi liberado no Discord.'}</p>
               <a className="dv-primary dv-return" href={live?.channelUrl ?? 'https://discord.com/app'}>
                 <DiscordMark /><span className="dv-button-divider" aria-hidden="true" />Voltar ao Discord<VerificationIcon name="external" />
               </a>

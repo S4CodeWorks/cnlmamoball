@@ -3,16 +3,29 @@ import {
 } from 'node:crypto';
 
 export const DISCORD_APP = '1579179349129568388';
-export const TEST_GUILD = '1579636390751248477';
-export const TEST_CHANNEL = '1579636537275191376';
-export const TEST_CHANNEL_URL = `https://discord.com/channels/${TEST_GUILD}/${TEST_CHANNEL}`;
 export const VERIFICATION_ORIGIN = 'https://cnlmamoball.vercel.app';
 export const VERIFICATION_API = '/api/verificacao/discord';
 export const OAUTH_CALLBACK = `${VERIFICATION_ORIGIN}${VERIFICATION_API}/callback`;
-export const TURNSTILE_ACTION = 'cnl_discord_test';
-export const PANEL_BUTTON = 'cnl-verificacao-teste-v1';
-export const TEST_ROLE_NAME = 'Verificado · Teste CNL';
-export const TEST_PENDING_ROLE_NAME = 'Não verificado · Teste CNL';
+
+export const VERIFICATION_TARGETS = {
+  official: {
+    guild: '1578957236389150880',
+    channel: '1578960569866780803',
+    button: 'cnl-verificacao-oficial-v1',
+    action: 'cnl_discord_official',
+    roleName: '「✅」Verifcado',
+    pendingRoleName: 'Unverified',
+  },
+  test: {
+    guild: '1579636390751248477',
+    channel: '1579636537275191376',
+    button: 'cnl-verificacao-teste-v1',
+    action: 'cnl_discord_test',
+    roleName: 'Verificado · Teste CNL',
+    pendingRoleName: 'Não verificado · Teste CNL',
+  },
+} as const;
+export type VerificationScope = keyof typeof VERIFICATION_TARGETS;
 
 const appPublicKey = createPublicKey({
   key: Buffer.from('302a300506032b6570032100262d9d8247e69b88f4c051d0fefd9ebfc6e208d220d7f216967de887981a8965', 'hex'),
@@ -34,23 +47,26 @@ export const OAUTH_TTL = 10 * 60;
 export const SESSION_TTL = 15 * 60;
 
 export type TestProfile = { name: string; avatar: string };
-type Invite = { userId: string };
+type Invite = { userId: string; scope: VerificationScope };
 type OAuth = Invite & { nonce: string; verifier: string };
 type Session = Invite & { profile: TestProfile; challenge: string; completed: boolean };
 type Tickets = { invite: Invite; oauth: OAuth; session: Session };
 
-export function verificationConfig() {
-  if (process.env.CNL_DISCORD_VERIFICATION_ENABLED !== '1') return null;
+export function verificationConfig(scope: VerificationScope) {
+  const target = VERIFICATION_TARGETS[scope];
+  const official = scope === 'official';
+  const enabled = official ? process.env.CNL_DISCORD_OFFICIAL_ENABLED : process.env.CNL_DISCORD_VERIFICATION_ENABLED;
+  if (enabled !== '1') return null;
   const key = Buffer.from(process.env.CNL_DISCORD_SESSION_KEY || '', 'base64url');
-  const role = process.env.CNL_DISCORD_TEST_ROLE_ID || '';
-  const pendingRole = process.env.CNL_DISCORD_TEST_PENDING_ROLE_ID || '';
+  const role = official ? '1578958853696000010' : process.env.CNL_DISCORD_TEST_ROLE_ID || '';
+  const pendingRole = official ? '1578976883935289446' : process.env.CNL_DISCORD_TEST_PENDING_ROLE_ID || '';
   const botToken = process.env.CNL_DISCORD_BOT_TOKEN;
   const siteKey = process.env.CNL_DISCORD_TURNSTILE_SITE_KEY;
   const secret = process.env.CNL_DISCORD_TURNSTILE_SECRET;
-  if (key.length !== 32 || !snowflake.test(role) || role === TEST_GUILD || !botToken || !siteKey || !secret) return null;
-  if (pendingRole && (!snowflake.test(pendingRole) || pendingRole === role || pendingRole === TEST_GUILD)) return null;
+  if (key.length !== 32 || !snowflake.test(role) || role === target.guild || !botToken || !siteKey || !secret) return null;
+  if (pendingRole && (!snowflake.test(pendingRole) || pendingRole === role || pendingRole === target.guild)) return null;
   if (siteKey.startsWith('1x') || siteKey.startsWith('2x') || siteKey.startsWith('3x') || secret.startsWith('1x') || secret.startsWith('2x') || secret.startsWith('3x')) return null;
-  return { key, role, pendingRole, botToken, siteKey, secret };
+  return { target, key, role, pendingRole, botToken, siteKey, secret };
 }
 
 export function nonce() {
@@ -58,26 +74,31 @@ export function nonce() {
 }
 
 export function seal<K extends keyof Tickets>(key: Buffer, purpose: K, value: Tickets[K], ttl: number) {
+  // Test links can outlive a deploy. Official links must never be accepted by the test-only code.
+  const prefix = value.scope === 'official' ? 'o.' : '';
   const iv = randomBytes(12);
   const cipher = createCipheriv('aes-256-gcm', key, iv);
-  cipher.setAAD(Buffer.from(`cnl-verification:${purpose}:v1`));
+  cipher.setAAD(Buffer.from(`cnl-verification:${purpose}:${prefix}v1`));
   const data = Buffer.concat([
     cipher.update(JSON.stringify({ ...value, exp: Date.now() + ttl * 1000 })),
     cipher.final(),
   ]);
-  return Buffer.concat([iv, cipher.getAuthTag(), data]).toString('base64url');
+  return prefix + Buffer.concat([iv, cipher.getAuthTag(), data]).toString('base64url');
 }
 
 export function unseal<K extends keyof Tickets>(key: Buffer, purpose: K, token?: string | null): Tickets[K] | null {
-  if (!token || token.length > 2048 || !/^[a-zA-Z0-9_-]+$/.test(token)) return null;
+  if (!token || token.length > 2048 || !/^(o\.)?[a-zA-Z0-9_-]+$/.test(token)) return null;
+  const prefix = token.startsWith('o.') ? 'o.' : '';
+  const scope = prefix ? 'official' : 'test';
+  const encoded = token.slice(prefix.length);
   try {
-    const raw = Buffer.from(token, 'base64url');
-    if (raw.length <= 28 || raw.toString('base64url') !== token) return null;
+    const raw = Buffer.from(encoded, 'base64url');
+    if (raw.length <= 28 || raw.toString('base64url') !== encoded) return null;
     const decipher = createDecipheriv('aes-256-gcm', key, raw.subarray(0, 12));
-    decipher.setAAD(Buffer.from(`cnl-verification:${purpose}:v1`));
+    decipher.setAAD(Buffer.from(`cnl-verification:${purpose}:${prefix}v1`));
     decipher.setAuthTag(raw.subarray(12, 28));
     const payload = JSON.parse(Buffer.concat([decipher.update(raw.subarray(28)), decipher.final()]).toString());
-    return payload.exp > Date.now() && snowflake.test(payload.userId) ? payload : null;
+    return payload.exp > Date.now() && snowflake.test(payload.userId) ? { ...payload, scope } : null;
   } catch {
     return null;
   }
@@ -147,12 +168,12 @@ export async function validateChallenge(config: Config, token: string, session: 
   const check = await response.json();
   return check.success === true
     && check.hostname === new URL(VERIFICATION_ORIGIN).hostname
-    && check.action === TURNSTILE_ACTION
+    && check.action === config.target.action
     && check.cdata === session.challenge;
 }
 
 function guildFetch(config: Config, path: string, init?: RequestInit) {
-  return fetch(`${discord}/guilds/${TEST_GUILD}/${path}`, {
+  return fetch(`${discord}/guilds/${config.target.guild}/${path}`, {
     ...init,
     headers: { Authorization: `Bot ${config.botToken}`, ...init?.headers },
     cache: 'no-store',
@@ -162,19 +183,19 @@ function guildFetch(config: Config, path: string, init?: RequestInit) {
 
 type GuildRole = { id: string; name: string; permissions: string; managed: boolean };
 
-function isTestRole(roles: GuildRole[], id: string, name: string) {
+function isVerificationRole(roles: GuildRole[], id: string, name: string) {
   return roles.some(role => role.id === id && role.name === name && role.permissions === '0' && !role.managed);
 }
 
-async function changeTestRole(config: Config, userId: string, role: string, method: 'PUT' | 'DELETE') {
+async function changeRole(config: Config, userId: string, role: string, method: 'PUT' | 'DELETE') {
   const response = await guildFetch(config, `members/${userId}/roles/${role}`, {
     method,
-    headers: { 'X-Audit-Log-Reason': 'CNL Discord verification test' },
+    headers: { 'X-Audit-Log-Reason': `CNL Discord verification (${config.target.action})` },
   });
   return response.status === 204;
 }
 
-export async function grantTestRole(config: Config, userId: string) {
+export async function grantVerifiedRole(config: Config, userId: string) {
   const [roles, member] = await Promise.all([
     guildFetch(config, 'roles'),
     guildFetch(config, `members/${userId}`),
@@ -182,16 +203,16 @@ export async function grantTestRole(config: Config, userId: string) {
   if (member.status === 404) return 'not-member';
   if (!roles.ok || !member.ok) return 'unavailable';
   const guildRoles = await roles.json() as GuildRole[];
-  if (!isTestRole(guildRoles, config.role, TEST_ROLE_NAME)) return 'unavailable';
-  if (config.pendingRole && !isTestRole(guildRoles, config.pendingRole, TEST_PENDING_ROLE_NAME)) return 'unavailable';
+  if (!isVerificationRole(guildRoles, config.role, config.target.roleName)) return 'unavailable';
+  if (config.pendingRole && !isVerificationRole(guildRoles, config.pendingRole, config.target.pendingRoleName)) return 'unavailable';
   const target = await member.json() as { pending?: boolean; user?: { id: string; bot?: boolean }; roles?: string[] };
   if (target.pending || target.user?.id !== userId || target.user.bot) return 'not-member';
   const memberRoles = target.roles ?? [];
-  if (!memberRoles.includes(config.role) && !await changeTestRole(config, userId, config.role, 'PUT')) {
+  if (!memberRoles.includes(config.role) && !await changeRole(config, userId, config.role, 'PUT')) {
     return 'unavailable';
   }
   // Grant first so a failed verification never removes the member's existing role.
-  if (memberRoles.includes(config.pendingRole) && !await changeTestRole(config, userId, config.pendingRole, 'DELETE')) {
+  if (memberRoles.includes(config.pendingRole) && !await changeRole(config, userId, config.pendingRole, 'DELETE')) {
     return 'unavailable';
   }
   return 'granted';

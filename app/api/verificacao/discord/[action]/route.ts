@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import {
-  COOKIE, COOKIE_OPTIONS, DISCORD_APP, INVITE_TTL, OAUTH_TTL, PANEL_BUTTON, SESSION_TTL,
-  TEST_CHANNEL, TEST_GUILD, VERIFICATION_API, VERIFICATION_ORIGIN,
-  discordAuthorization, discordProfile, grantTestRole, nonce, seal, unseal,
+  COOKIE, COOKIE_OPTIONS, DISCORD_APP, INVITE_TTL, OAUTH_TTL, SESSION_TTL,
+  VERIFICATION_API, VERIFICATION_ORIGIN, VERIFICATION_TARGETS,
+  discordAuthorization, discordProfile, grantVerifiedRole, nonce, seal, unseal,
   validDiscordInteraction, validateChallenge, verificationConfig,
 } from '@/lib/discord-verification';
 
@@ -27,12 +27,14 @@ function originMatches(request: NextRequest) {
 export async function GET(request: NextRequest, { params }: Context) {
   const { action } = await params;
   if (!originMatches(request)) return json({ error: 'indisponivel' }, 404);
-  const config = verificationConfig();
-  if (!config) return page('indisponivel');
+  const key = (verificationConfig('official') ?? verificationConfig('test'))?.key;
+  if (!key) return page('indisponivel');
 
   if (action === 'convite') {
     const token = request.nextUrl.searchParams.get('token');
-    if (!token || !unseal(config.key, 'invite', token)) return page('convite');
+    const invite = unseal(key, 'invite', token);
+    if (!token || !invite) return page('convite');
+    if (!verificationConfig(invite.scope)) return page('indisponivel');
     const response = page();
     response.cookies.set(COOKIE.invite, token, { ...COOKIE_OPTIONS, maxAge: INVITE_TTL });
     response.cookies.set(COOKIE.session, '', { ...COOKIE_OPTIONS, maxAge: 0 });
@@ -40,21 +42,24 @@ export async function GET(request: NextRequest, { params }: Context) {
     return response;
   }
 
-  const invite = unseal(config.key, 'invite', request.cookies.get(COOKIE.invite)?.value);
+  const invite = unseal(key, 'invite', request.cookies.get(COOKIE.invite)?.value);
   if (!invite) return page('convite');
+  if (!verificationConfig(invite.scope)) return page('indisponivel');
 
   if (action === 'login') {
-    const oauth = { userId: invite.userId, nonce: nonce(), verifier: nonce() };
+    const oauth = { userId: invite.userId, scope: invite.scope, nonce: nonce(), verifier: nonce() };
     const response = NextResponse.redirect(discordAuthorization(oauth), { status: 303, headers: privateHeaders });
-    response.cookies.set(COOKIE.oauth, seal(config.key, 'oauth', oauth, OAUTH_TTL), { ...COOKIE_OPTIONS, maxAge: OAUTH_TTL });
+    response.cookies.set(COOKIE.oauth, seal(key, 'oauth', oauth, OAUTH_TTL), { ...COOKIE_OPTIONS, maxAge: OAUTH_TTL });
     response.cookies.set(COOKIE.session, '', { ...COOKIE_OPTIONS, maxAge: 0 });
     return response;
   }
   if (action !== 'callback') return json({ error: 'rota' }, 404);
 
   const query = request.nextUrl.searchParams;
-  const oauth = unseal(config.key, 'oauth', request.cookies.get(COOKIE.oauth)?.value);
-  if (!oauth || query.get('state') !== oauth.nonce || oauth.userId !== invite.userId) return page('sessao');
+  const oauth = unseal(key, 'oauth', request.cookies.get(COOKIE.oauth)?.value);
+  if (!oauth || query.get('state') !== oauth.nonce || oauth.userId !== invite.userId || oauth.scope !== invite.scope) {
+    return page('sessao');
+  }
   const code = query.get('code');
   let response: NextResponse;
   try {
@@ -65,9 +70,9 @@ export async function GET(request: NextRequest, { params }: Context) {
       if (!profile || profile === 'wrong-account') {
         response = page(profile === 'wrong-account' ? 'conta' : 'autorizacao');
       } else {
-        const session = { userId: oauth.userId, profile, challenge: nonce(), completed: false };
+        const session = { userId: oauth.userId, scope: oauth.scope, profile, challenge: nonce(), completed: false };
         response = page();
-        response.cookies.set(COOKIE.session, seal(config.key, 'session', session, SESSION_TTL), { ...COOKIE_OPTIONS, maxAge: SESSION_TTL });
+        response.cookies.set(COOKIE.session, seal(key, 'session', session, SESSION_TTL), { ...COOKIE_OPTIONS, maxAge: SESSION_TTL });
       }
     }
   } catch {
@@ -103,15 +108,18 @@ async function interactions(request: NextRequest) {
 
   const ephemeral = (content: string) => json({ type: 4, data: { flags: 64, content, allowed_mentions: { parse: [] } } });
   const user = event.member?.user;
-  if (event.guild_id !== TEST_GUILD || event.channel_id !== TEST_CHANNEL
-      || event.data?.custom_id !== PANEL_BUTTON || event.data.component_type !== 2
-      || !user?.id || !/^\d{17,20}$/.test(user.id) || user.bot || event.member?.pending) {
-    return ephemeral('Este botão de verificação funciona no canal privado de testes da CNL.');
+  const scope = (['official', 'test'] as const).find(scope => {
+    const { guild, channel, button } = VERIFICATION_TARGETS[scope];
+    return event.guild_id === guild && event.channel_id === channel && event.data?.custom_id === button;
+  });
+  if (!scope || event.data?.component_type !== 2 || !user?.id || !/^\d{17,20}$/.test(user.id) || user.bot) {
+    return ephemeral('Use o botão no canal de verificação da CNL.');
   }
-  const config = verificationConfig();
-  if (!config) return ephemeral('A verificação de teste está temporariamente indisponível.');
+  if (event.member?.pending) return ephemeral('Aceite as regras do servidor no Discord e depois tente novamente.');
+  const config = verificationConfig(scope);
+  if (!config) return ephemeral('A verificação está temporariamente indisponível.');
   const url = new URL(`${VERIFICATION_API}/convite`, VERIFICATION_ORIGIN);
-  url.searchParams.set('token', seal(config.key, 'invite', { userId: user.id }, INVITE_TTL));
+  url.searchParams.set('token', seal(config.key, 'invite', { userId: user.id, scope }, INVITE_TTL));
   return json({
     type: 4,
     data: {
@@ -130,10 +138,12 @@ export async function POST(request: NextRequest, { params }: Context) {
   if (action !== 'concluir') return json({ error: 'rota' }, 404);
   if (request.headers.get('origin') !== VERIFICATION_ORIGIN) return json({ error: 'origem' }, 403);
 
-  const config = verificationConfig();
-  if (!config) return json({ error: 'indisponivel' }, 503);
-  const session = unseal(config.key, 'session', request.cookies.get(COOKIE.session)?.value);
+  const key = (verificationConfig('official') ?? verificationConfig('test'))?.key;
+  if (!key) return json({ error: 'indisponivel' }, 503);
+  const session = unseal(key, 'session', request.cookies.get(COOKIE.session)?.value);
   if (!session) return json({ error: 'sessao' }, 401);
+  const config = verificationConfig(session.scope);
+  if (!config) return json({ error: 'indisponivel' }, 503);
   if (session.completed) return json({ ok: true });
 
   try {
@@ -142,7 +152,7 @@ export async function POST(request: NextRequest, { params }: Context) {
     if (typeof token !== 'string' || !token || token.length > 2048 || !await validateChallenge(config, token, session)) {
       return json({ error: 'captcha' }, 422);
     }
-    const result = await grantTestRole(config, session.userId);
+    const result = await grantVerifiedRole(config, session.userId);
     if (result === 'not-member') return json({ error: 'servidor' }, 403);
     if (result !== 'granted') return json({ error: 'indisponivel' }, 503);
 

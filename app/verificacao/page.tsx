@@ -1,15 +1,15 @@
 import { VerificationScreen } from './VerificationScreen';
 import { cookies } from 'next/headers';
 import {
-  COOKIE, TEST_CHANNEL_URL, TURNSTILE_ACTION, VERIFICATION_API, unseal, verificationConfig,
+  COOKIE, VERIFICATION_API, unseal, verificationConfig,
 } from '@/lib/discord-verification';
 
 const messages: Record<string, string> = {
   autorizacao: 'A autorização com o Discord não foi concluída. Tente novamente.',
-  conta: 'Autorize com a mesma conta que abriu o link no canal de testes.',
-  convite: 'O link pessoal expirou. Abra um novo link no canal de testes.',
+  conta: 'Autorize com a mesma conta que abriu o link no Discord.',
+  convite: 'O link pessoal expirou. Abra um novo link no canal de verificação.',
   indisponivel: 'A verificação está indisponível agora. Tente novamente mais tarde.',
-  sessao: 'Sua sessão expirou. Abra um novo link no canal de testes.',
+  sessao: 'Sua sessão expirou. Abra um novo link no canal de verificação.',
 };
 
 export default async function VerificationPage({ searchParams }: {
@@ -17,18 +17,25 @@ export default async function VerificationPage({ searchParams }: {
 }) {
   const { erro } = await searchParams;
   const error = typeof erro === 'string' && Object.hasOwn(messages, erro) ? messages[erro] : undefined;
-  const config = verificationConfig();
-  if (!config) return <VerificationScreen />;
+  const official = verificationConfig('official');
+  const test = verificationConfig('test');
+  const baseConfig = official ?? test;
+  if (!baseConfig) return <VerificationScreen />;
 
   const jar = await cookies();
-  const invite = unseal(config.key, 'invite', jar.get(COOKIE.invite)?.value);
-  const session = unseal(config.key, 'session', jar.get(COOKIE.session)?.value);
+  const invite = unseal(baseConfig.key, 'invite', jar.get(COOKIE.invite)?.value);
+  const session = unseal(baseConfig.key, 'session', jar.get(COOKIE.session)?.value);
+  const scope = invite?.scope ?? session?.scope ?? (official ? 'official' : 'test');
+  const config = scope === 'official' ? official : test;
+  if (!config) return <VerificationScreen />;
+
   return <VerificationScreen live={{
     loginUrl: invite ? `${VERIFICATION_API}/login` : null,
     completeUrl: `${VERIFICATION_API}/concluir`,
-    channelUrl: TEST_CHANNEL_URL,
+    channelUrl: `https://discord.com/channels/${config.target.guild}/${config.target.channel}`,
+    official: scope === 'official',
     siteKey: config.siteKey,
-    action: TURNSTILE_ACTION,
+    action: config.target.action,
     challenge: session?.challenge,
     profile: session?.profile,
     completed: session?.completed,
