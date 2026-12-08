@@ -12,6 +12,7 @@ export const OAUTH_CALLBACK = `${VERIFICATION_ORIGIN}${VERIFICATION_API}/callbac
 export const TURNSTILE_ACTION = 'cnl_discord_test';
 export const PANEL_BUTTON = 'cnl-verificacao-teste-v1';
 export const TEST_ROLE_NAME = 'Verificado · Teste CNL';
+export const TEST_PENDING_ROLE_NAME = 'Não verificado · Teste CNL';
 
 const appPublicKey = createPublicKey({
   key: Buffer.from('302a300506032b6570032100262d9d8247e69b88f4c051d0fefd9ebfc6e208d220d7f216967de887981a8965', 'hex'),
@@ -42,12 +43,14 @@ export function verificationConfig() {
   if (process.env.CNL_DISCORD_VERIFICATION_ENABLED !== '1') return null;
   const key = Buffer.from(process.env.CNL_DISCORD_SESSION_KEY || '', 'base64url');
   const role = process.env.CNL_DISCORD_TEST_ROLE_ID || '';
+  const pendingRole = process.env.CNL_DISCORD_TEST_PENDING_ROLE_ID || '';
   const botToken = process.env.CNL_DISCORD_BOT_TOKEN;
   const siteKey = process.env.CNL_DISCORD_TURNSTILE_SITE_KEY;
   const secret = process.env.CNL_DISCORD_TURNSTILE_SECRET;
   if (key.length !== 32 || !snowflake.test(role) || role === TEST_GUILD || !botToken || !siteKey || !secret) return null;
+  if (pendingRole && (!snowflake.test(pendingRole) || pendingRole === role || pendingRole === TEST_GUILD)) return null;
   if (siteKey.startsWith('1x') || siteKey.startsWith('2x') || siteKey.startsWith('3x') || secret.startsWith('1x') || secret.startsWith('2x') || secret.startsWith('3x')) return null;
-  return { key, role, botToken, siteKey, secret };
+  return { key, role, pendingRole, botToken, siteKey, secret };
 }
 
 export function nonce() {
@@ -157,6 +160,20 @@ function guildFetch(config: Config, path: string, init?: RequestInit) {
   });
 }
 
+type GuildRole = { id: string; name: string; permissions: string; managed: boolean };
+
+function isTestRole(roles: GuildRole[], id: string, name: string) {
+  return roles.some(role => role.id === id && role.name === name && role.permissions === '0' && !role.managed);
+}
+
+async function changeTestRole(config: Config, userId: string, role: string, method: 'PUT' | 'DELETE') {
+  const response = await guildFetch(config, `members/${userId}/roles/${role}`, {
+    method,
+    headers: { 'X-Audit-Log-Reason': 'CNL Discord verification test' },
+  });
+  return response.status === 204;
+}
+
 export async function grantTestRole(config: Config, userId: string) {
   const [roles, member] = await Promise.all([
     guildFetch(config, 'roles'),
@@ -164,15 +181,18 @@ export async function grantTestRole(config: Config, userId: string) {
   ]);
   if (member.status === 404) return 'not-member';
   if (!roles.ok || !member.ok) return 'unavailable';
-  const role = (await roles.json() as { id: string; name: string; permissions: string; managed: boolean }[])
-    .find(r => r.id === config.role);
-  if (!role || role.name !== TEST_ROLE_NAME || role.permissions !== '0' || role.managed) return 'unavailable';
+  const guildRoles = await roles.json() as GuildRole[];
+  if (!isTestRole(guildRoles, config.role, TEST_ROLE_NAME)) return 'unavailable';
+  if (config.pendingRole && !isTestRole(guildRoles, config.pendingRole, TEST_PENDING_ROLE_NAME)) return 'unavailable';
   const target = await member.json() as { pending?: boolean; user?: { id: string; bot?: boolean }; roles?: string[] };
   if (target.pending || target.user?.id !== userId || target.user.bot) return 'not-member';
-  if (target.roles?.includes(role.id)) return 'granted';
-  const grant = await guildFetch(config, `members/${userId}/roles/${role.id}`, {
-    method: 'PUT',
-    headers: { 'X-Audit-Log-Reason': 'CNL Discord verification test' },
-  });
-  return grant.status === 204 ? 'granted' : 'unavailable';
+  const memberRoles = target.roles ?? [];
+  if (!memberRoles.includes(config.role) && !await changeTestRole(config, userId, config.role, 'PUT')) {
+    return 'unavailable';
+  }
+  // Grant first so a failed verification never removes the member's existing role.
+  if (memberRoles.includes(config.pendingRole) && !await changeTestRole(config, userId, config.pendingRole, 'DELETE')) {
+    return 'unavailable';
+  }
+  return 'granted';
 }
