@@ -30,7 +30,7 @@ const securityHeaders = [
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com https://js.hcaptcha.com", // unsafe-* necessário para Next.js dev + RSC
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
-      "img-src 'self' data: blob: https://*.supabase.co https://*.hcaptcha.com",
+      "img-src 'self' data: blob: https://*.supabase.co https://*.hcaptcha.com https://cdn.discordapp.com",
       "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.hcaptcha.com https://challenges.cloudflare.com",
       "frame-src https://challenges.cloudflare.com https://newassets.hcaptcha.com", // iframes do CAPTCHA
       "frame-ancestors 'none'",

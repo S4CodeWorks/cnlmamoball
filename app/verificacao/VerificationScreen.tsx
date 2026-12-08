@@ -6,17 +6,30 @@ import {
   type CSSProperties, type PointerEvent, type RefObject,
 } from 'react';
 import { LS_CONSENT, LS_THEME, readConsent, readTheme, type Theme } from '@/lib/visitor-theme';
+import type { TestProfile } from '@/lib/discord-verification';
+import { LiveTurnstile } from './LiveTurnstile';
 
 const art = '/verificacao-assets';
 const steps = ['Discord', 'Humano', 'Resultado'] as const;
 const accounts = [
-  { name: '@usuario', avatar: 'conta.png', pickerAvatar: 'conta-seletor.png' },
-  { name: '@usuario2', avatar: 'segunda-conta.png', pickerAvatar: 'segunda-conta.png' },
+  { name: '@usuario', avatar: art + '/conta.png', pickerAvatar: art + '/conta-seletor.png' },
+  { name: '@usuario2', avatar: art + '/segunda-conta.png', pickerAvatar: art + '/segunda-conta.png' },
 ] as const;
 
-type Account = typeof accounts[number];
+type Account = TestProfile & { pickerAvatar?: string };
 type Stage = 'empty' | 'identified' | 'human' | 'success';
 type IconName = 'discord' | 'check' | 'success-check' | 'switch' | 'close' | 'chevron' | 'external';
+type LiveVerification = {
+  loginUrl: string | null;
+  completeUrl: string;
+  channelUrl: string;
+  siteKey: string;
+  action: string;
+  profile?: TestProfile;
+  completed?: boolean;
+  challenge?: string;
+  error?: string;
+};
 
 function subscribeTheme(callback: () => void): () => void {
   function onStorage(event: StorageEvent) {
@@ -72,7 +85,7 @@ function AccountAvatar({ account, picker = false, active = false }: {
 }) {
   return (
     <span className="dv-avatar" data-active={active}>
-      <Image src={`${art}/${picker ? account.pickerAvatar : account.avatar}`} width={94} height={94} alt="" unoptimized />
+      <Image src={(picker && account.pickerAvatar) || account.avatar} width={94} height={94} alt="" unoptimized />
       <span className="dv-avatar-status" aria-hidden="true" />
     </span>
   );
@@ -82,7 +95,7 @@ function AccountBadge({ children }: { children: string }) {
   return <span className="dv-account-badge"><VerificationIcon name="check" />{children}</span>;
 }
 
-function AccountCard({ account, onSwitch }: { account: Account; onSwitch: () => void }) {
+function AccountCard({ account, onSwitch, preview }: { account: Account; onSwitch: () => void; preview: boolean }) {
   return (
     <div className="dv-account-card">
       <AccountAvatar account={account} active />
@@ -90,7 +103,7 @@ function AccountCard({ account, onSwitch }: { account: Account; onSwitch: () => 
         <strong>{account.name}</strong>
         <AccountBadge>Conta identificada</AccountBadge>
       </div>
-      <button className="dv-switch" type="button" onClick={onSwitch} aria-haspopup="dialog">
+      <button className="dv-switch" type="button" onClick={onSwitch} aria-haspopup={preview ? 'dialog' : undefined}>
         <VerificationIcon name="switch" />
         Trocar conta
       </button>
@@ -188,11 +201,19 @@ function HumanCheck({ checked, onChange }: { checked: boolean; onChange: (value:
   );
 }
 
-export function VerificationScreen({ preview = false }: { preview?: boolean }) {
+export function VerificationScreen({ preview = false, live }: { preview?: boolean; live?: LiveVerification }) {
   const theme = useSyncExternalStore<Theme | undefined>(subscribeTheme, getTheme, () => undefined);
-  const [stage, setStage] = useState<Stage>('empty');
-  const [account, setAccount] = useState<Account>(accounts[0]);
+  const [stage, setStage] = useState<Stage>(() => {
+    if (live?.completed) return 'success';
+    return live?.profile ? 'identified' : 'empty';
+  });
+  const [account, setAccount] = useState<Account>(live?.profile ?? accounts[0]);
   const [human, setHuman] = useState(false);
+  const [token, setToken] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const [error, setError] = useState(live?.error);
+  const submitting = useRef(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const viewHeading = useRef<HTMLHeadingElement>(null);
   const previousStage = useRef(stage);
@@ -205,6 +226,7 @@ export function VerificationScreen({ preview = false }: { preview?: boolean }) {
 
   function continueWithDiscord() {
     if (preview) setStage(stage === 'empty' ? 'identified' : 'human');
+    else if (live?.profile) setStage('human');
   }
 
   function chooseAccount(nextAccount: Account) {
@@ -218,17 +240,65 @@ export function VerificationScreen({ preview = false }: { preview?: boolean }) {
     setStage('empty');
   }
 
-  const summary = preview
+  async function finish() {
+    if (preview && human) {
+      setStage('success');
+      return;
+    }
+    if (!live || !token || submitting.current) return;
+    submitting.current = true;
+    setBusy(true);
+    setError(undefined);
+    try {
+      const result = await fetch(live.completeUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token }),
+      });
+      const body = await result.json();
+      if (result.ok && body.ok === true) {
+        setStage('success');
+      } else if (body.error === 'sessao' || body.error === 'servidor') {
+        setError('Abra um novo link pela sua conta no canal de testes.');
+      } else if (body.error === 'captcha') {
+        setError('A verificação expirou ou não foi aceita. Resolva o desafio novamente.');
+      } else {
+        setError('Não foi possível concluir agora. Tente novamente.');
+      }
+    } catch {
+      setError('Não foi possível concluir agora. Tente novamente.');
+    } finally {
+      setToken(null);
+      setAttempt(x => x + 1);
+      submitting.current = false;
+      setBusy(false);
+    }
+  }
+
+  const summary = preview || live
     ? 'Você está verificando sua conta no servidor de testes da CNL.'
     : 'A verificação pelo site está desativada.';
 
-  const login = (
-    <button className="dv-primary dv-login" type="button" disabled={!preview || theme === undefined} onClick={continueWithDiscord}>
+  const loginLabel = (
+    <>
       <DiscordMark /><span className="dv-button-divider" aria-hidden="true" />Continuar com Discord
+    </>
+  );
+  const login = stage === 'empty' && live?.loginUrl ? (
+    <a className="dv-primary dv-login" href={live.loginUrl}>{loginLabel}</a>
+  ) : (
+    <button className="dv-primary dv-login" type="button" disabled={(!preview && !live?.profile) || theme === undefined} onClick={continueWithDiscord}>
+      {loginLabel}
     </button>
   );
 
-  const accountCard = <AccountCard account={account} onSwitch={() => dialog.current?.showModal()} />;
+  function switchAccount() {
+    if (preview) dialog.current?.showModal();
+    else if (live) window.location.assign(live.loginUrl ?? live.channelUrl);
+  }
+
+  const accountCard = <AccountCard account={account} preview={preview} onSwitch={switchAccount} />;
+  const canFinish = preview ? human : Boolean(token) && !busy;
 
   return (
     <main className="discord-verification" data-theme={theme ?? 'auto'} data-stage={stage} aria-labelledby="dv-title">
@@ -249,7 +319,13 @@ export function VerificationScreen({ preview = false }: { preview?: boolean }) {
                   <span className="dv-discord-tile"><DiscordMark /></span>
                   <div>
                     <strong>Nenhuma conta identificada</strong>
-                    <p>{preview ? 'Faça login no Discord e autorize o acesso.' : 'O login para verificação ainda está indisponível.'}</p>
+                    {preview || live?.loginUrl ? (
+                      <p>Faça login no Discord e autorize o acesso.</p>
+                    ) : live ? (
+                      <p>Abra seu link pessoal no <a href={live.channelUrl}>canal privado de testes</a>.</p>
+                    ) : (
+                      <p>O login para verificação ainda está indisponível.</p>
+                    )}
                   </div>
                 </div>
               )}
@@ -264,9 +340,17 @@ export function VerificationScreen({ preview = false }: { preview?: boolean }) {
               {accountCard}
               <div className="dv-human">
                 <h2>2. Confirmar que você é humano</h2>
-                <HumanCheck checked={human} onChange={setHuman} />
-                <button className="dv-primary dv-finish" type="button" disabled={!human} onClick={() => setStage('success')}>
-                  <VerificationIcon name="check" />Concluir verificação
+                {live?.challenge && <LiveTurnstile
+                  key={attempt}
+                  siteKey={live.siteKey}
+                  action={live.action}
+                  challenge={live.challenge}
+                  theme={theme ?? 'auto'}
+                  onToken={setToken}
+                />}
+                {preview && <HumanCheck checked={human} onChange={setHuman} />}
+                <button className="dv-primary dv-finish" type="button" disabled={!canFinish} aria-busy={busy} onClick={() => void finish()}>
+                  <VerificationIcon name="check" />{busy ? 'Concluindo…' : 'Concluir verificação'}
                 </button>
               </div>
             </>
@@ -279,12 +363,15 @@ export function VerificationScreen({ preview = false }: { preview?: boolean }) {
                 <span className="dv-success-tile"><VerificationIcon name="success-check" /></span>
               </div>
               <h2 id="dv-view-title" ref={viewHeading} tabIndex={-1}>Verificação concluída</h2>
-              <p className="dv-result-copy">A simulação foi concluída. Nenhum acesso foi liberado no Discord.</p>
-              <a className="dv-primary dv-return" href="https://discord.com/app">
+              <p className="dv-result-copy">{preview
+                ? 'A simulação foi concluída. Nenhum acesso foi liberado no Discord.'
+                : 'Sua conta foi verificada e recebeu o cargo de teste no Discord.'}</p>
+              <a className="dv-primary dv-return" href={live?.channelUrl ?? 'https://discord.com/app'}>
                 <DiscordMark /><span className="dv-button-divider" aria-hidden="true" />Voltar ao Discord<VerificationIcon name="external" />
               </a>
             </>
           )}
+          {error && <p role="alert" className="dv-live-error">{error}</p>}
         </section>
         {preview && <p className="dv-preview-note">Prévia com contas fictícias <span aria-hidden="true">·</span> Sem verificação real</p>}
       </div>

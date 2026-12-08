@@ -326,6 +326,20 @@
   transition: background-color 140ms ease-out, color 140ms ease-out;
 }
 .dv-checkbox .dv-icon { opacity: 0; }
+.dv-live-captcha {
+  width: min(100%, calc(786 * var(--dv-u)));
+  min-height: 65px;
+  justify-self: center;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--dv-muted);
+  font-size: 14px;
+  text-align: center;
+}
+.dv-live-captcha > div { width: 100%; }
+.dv-live-captcha button, .dv-empty a { color: var(--dv-accent); text-decoration: underline; text-underline-offset: 3px; }
+.dv-live-error { color: var(--dv-ink); font-size: 14px; font-weight: 700; }
 .dv-captcha input:checked + .dv-checkbox { background: var(--dv-step-number); border-color: transparent; color: var(--dv-step-ink); }
 .dv-captcha input:checked + .dv-checkbox .dv-icon { opacity: 1; }
 .dv-turnstile { display: grid; justify-items: end; margin-left: auto; color: light-dark(#55555c, #b1b1b1); font-size: calc(13 * var(--dv-u)); font-weight: 600; }

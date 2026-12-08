@@ -8,20 +8,8 @@ import { supabase } from '@/lib/supabase';
 import { useAuth } from '@/contexts/AuthContext';
 import { useApp } from '@/contexts/AppContext';
 import { CpmIcon, type CpmIconName } from '@/components/ui/CpmUi';
+import { loadTurnstile } from '@/lib/turnstile-client';
 
-declare global {
- interface Window { turnstile?: { render:(el:HTMLElement,opts:object)=>string;reset:(id:string)=>void;remove:(id:string)=>void }; __cfTurnstileReady?:()=>void }
-}
-let scriptPromise: Promise<void> | null = null;
-function loadTurnstile() {
- if (window.turnstile) return Promise.resolve();
- if (!scriptPromise) scriptPromise = new Promise<void>((resolve,reject)=>{
-  window.__cfTurnstileReady=resolve;
-  const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__cfTurnstileReady&render=explicit';s.async=true;
-  s.onerror=()=>{scriptPromise=null;s.remove();reject(new Error('security provider'));};document.head.appendChild(s);
- });
- return scriptPromise;
-}
 function useTurnstile() {
  const divRef=useRef<HTMLDivElement>(null),widRef=useRef<string|null>(null);
  const [token,setToken]=useState<string|null>(null),[failed,setFailed]=useState(false),[attempt,setAttempt]=useState(0);
