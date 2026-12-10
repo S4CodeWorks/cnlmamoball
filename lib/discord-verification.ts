@@ -14,7 +14,7 @@ export const VERIFICATION_TARGETS = {
     returnChannel: '1578967127640121344',
     button: 'cnl-verificacao-oficial-v1',
     action: 'cnl_discord_official',
-    roleName: '「✅」Verifcado',
+    roleName: '「✅」Verificado',
     pendingRoleName: 'Unverified',
   },
   test: {
