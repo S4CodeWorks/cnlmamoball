@@ -23,5 +23,5 @@
  .cpm-cookie-terms { align-self: flex-start; }
  .cpm-cookie-choices > button { flex: 1; }
 }
-@media (max-width: 1023px) { .app-root:has(.bottom-nav) .cpm-cookie-notice { bottom: calc(var(--cpm-cookie-bottom) + 80px + env(safe-area-inset-bottom)); } }
+
 @media (prefers-reduced-motion: reduce) { .cpm-cookie-notice button { transition: none; } }

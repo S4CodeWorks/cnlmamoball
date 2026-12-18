@@ -2,27 +2,22 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 const assets = {
- settingsSun:'settings/112-19003', settingsDevice:'settings/112-19007', settingsLogout:'settings/112-19010',
- registrationEdit:'registration/104-3321', registrationTrash:'registration/104-3324',
- feedbackProgress: 'feedback-progress',
- matchAssist: 'match/64-42513', matchShare: 'match/21-24682', matchBell: 'match/21-24678', matchBall: 'match/21-24674',
- authMail: 'auth/54-8007', authLock: 'auth/54-8011', authEye: 'auth/54-8015', authEyeOff: 'auth/54-8018',
- authBack: 'auth/54-8021', authLogin: 'auth/54-8024', authAlert: 'auth/54-8028', authShield: 'auth/54-8031', authBell: 'auth/54-8034', authCheck: 'auth/54-8911', libraryBall: 'auth/21-24674',
- cookie: 'cookie', search: '2-112', chevron: '2-115', user: '2-119', moon: '2-122', menu: '2-125',
- arrow: '2-128', ticket: '2-885', bookmark: '2-888', rules: '2-892', support: '2-898',
- settings: '2-902', calendar: '3-1144', check: '3-1147', star: '3-1150', clock: '3-1154',
- trophy: '3-1158', eventArrow: '4-3067', sun: '8-16187',
- eventTrophy: 'event/I4-1700-4-2936', eventCheck: 'event/I4-1700-4-2941', eventClock: 'event/I4-1700-4-3041',
- classificationBall: 'classification-ball', classificationBell: 'classification-bell',
- classificationShare: 'classification-share', classificationRules: 'classification-rules',
- classificationMenuDots: 'classification-menuDotsH', classificationChevronUp: 'classification-chevronUp',
- searchClose: '42-40209', searchNews: '42-40213', searchShield: '42-40216', searchBack: '42-40219',
- searchChevron: '42-40222', searchAlert: '42-40226', searchFilter: '42-40229',
+ home:'home', table:'table', more:'more', team:'team', dashboard:'dashboard', bracket:'bracket',
+ add:'add',minus:'minus',image:'image',saved:'saved',settingsSun:'sun',settingsDevice:'settings',settingsLogout:'logout',
+ registrationEdit:'edit',registrationTrash:'trash',matchAssist:'team',matchShare:'share',matchBell:'bell',matchBall:'ball',
+ authMail:'email',authLock:'lock',authEye:'show',authEyeOff:'hide',authBack:'back',authLogin:'arrow',authAlert:'alert',
+ authShield:'shield',authBell:'bell',authCheck:'check',libraryBall:'ball',search:'search',chevron:'down',user:'user',
+ moon:'moon',menu:'more',arrow:'arrow',ticket:'cup',bookmark:'bookmark',rules:'rules',support:'support',
+ settings:'settings',calendar:'calendar',check:'check',star:'bookmark',clock:'clock',trophy:'cup',eventArrow:'arrow',sun:'sun',
+ eventTrophy:'cup',eventCheck:'check',eventClock:'clock',classificationBall:'ball',classificationBell:'bell',
+ classificationShare:'share',classificationRules:'rules',classificationMenuDots:'more',classificationChevronUp:'down',
+ searchClose:'close',searchNews:'news',searchShield:'shield',searchBack:'back',searchChevron:'right',searchAlert:'alert',
+ feedbackProgress:'../feedback-progress',cookie:'../cookie',searchFilter:'../42-40229'
 } as const;
 export type CpmIconName = keyof typeof assets;
 /** Original exported SVG silhouettes, retaining every path and contextual stroke. */
 export function CpmIcon({ name, className = '' }: { name: CpmIconName; className?: string }) {
- return <span aria-hidden="true" className={'cpm-icon '+className} style={{ '--cpm-icon-url': 'url("/cpm-icons/'+assets[name]+'.svg")' } as CSSProperties} />;
+ return <span aria-hidden="true" className={'cpm-icon '+className} style={{ '--cpm-icon-url': 'url("/cpm-icons/caderno/'+assets[name]+'.svg")' } as CSSProperties} />;
 }
 export function CpmAction({ children, onClick, primary = false, type = 'button', disabled = false, busy = false, className = '' }: {
  children: ReactNode; onClick?: () => void; primary?: boolean; type?: 'button' | 'submit'; disabled?: boolean; busy?: boolean; className?: string;

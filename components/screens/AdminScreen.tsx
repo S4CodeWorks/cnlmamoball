@@ -5,7 +5,10 @@ import React, { useRef, useState, useEffect } from 'react';
 import { useApp } from '@/contexts/AppContext';
 import { useData } from '@/contexts/DataContext';
 import { I } from '@/components/icons';
-import { TopAppBar } from '@/components/ui/TopAppBar';
+import Image from 'next/image';
+import { CpmIcon, CpmPopover } from '@/components/ui/CpmUi';
+import { HEADER_CREST } from '@/lib/brand';
+import { useAuth } from '@/contexts/AuthContext';
 import { useIsDesktop } from '@/hooks/useIsDesktop';
 import { Crest } from '@/components/ui/Crest';
 import { FieldLabel, usePagination, PageBar, Modal } from '@/components/ui/Primitives';
@@ -24,7 +27,6 @@ import {
   fetchMatches, createMatch, updateMatch, deleteMatch,
   createNews, deleteNews,
   fetchPlayers, createPlayer, updatePlayer, deletePlayer,
-  fetchPlayerCompetitions, setPlayerCompetitions,
   fetchClubsInCompetition, enrollClubWithRoster, unenrollClubWithRoster,
   upsertScorer, deleteScorersForCompetition, upsertStanding,
 } from '@/lib/db';
@@ -61,80 +63,43 @@ function uniqueSlug(base: string, takenIds: string[]): string {
 
 type Section = 'dashboard' | 'times' | 'partidas' | 'noticias' | 'competicoes' | 'avisos';
 
-const SECTIONS: { id: Section; label: string; icon: string }[] = [
-  { id: 'dashboard',   label: 'Início',      icon: 'dashboard' },
-  { id: 'times',       label: 'Times',       icon: 'shield' },
-  { id: 'partidas',    label: 'Partidas',    icon: 'ball' },
-  { id: 'noticias',    label: 'Notícias',    icon: 'news' },
-  { id: 'avisos', label: 'Avisos', icon: 'bell' },
-  { id: 'competicoes', label: 'Competições', icon: 'trophy' },
-];
+const SECTIONS = [
+  {id:'dashboard', label:'Painel', icon:'dashboard'},
+  {id:'times', label:'Times', icon:'team'},
+  {id:'competicoes', label:'Competições', icon:'trophy'},
+  {id:'partidas', label:'Partidas', icon:'matchBall'},
+  {id:'noticias', label:'Notícias', icon:'searchNews'},
+  {id:'avisos', label:'Avisos', icon:'authBell'},
+] as const;
 
-function DashStat({ n, l }: { n: string; l: string }) {
-  return (
-    <div style={{ padding: '16px 18px', borderRadius: 'var(--r-lg)', background: 'var(--surface-c)', border: '1px solid transparent' }}>
-      <div className="mono tabular" style={{ fontSize: 22, fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1, color: 'var(--on-surface)' }}>{n}</div>
-      <div style={{ fontSize: 12, color: 'var(--on-surface-variant)', marginTop: 6 }}>{l}</div>
-    </div>
-  );
-}
-
-function AdminAction({ icon, label, sub, onClick, last }: { icon: string; label: string; sub: string; onClick: () => void; last?: boolean }) {
-  return (
-    <button onClick={onClick} className="tap"
-      style={{ width: '100%', textAlign: 'left', display: 'grid', gridTemplateColumns: '44px 1fr 24px', alignItems: 'center', gap: 14, padding: '14px 16px', borderBottom: last ? 'none' : '1px solid var(--outline-variant)' }}>
-      <span style={{ width: 40, height: 40, borderRadius: 12, background: 'var(--surface-c-high)', color: 'var(--on-surface)', display: 'grid', placeItems: 'center' }}>
-        {I[icon]}
-      </span>
-      <div>
-        <div style={{ fontSize: 14.5, fontWeight: 600 }}>{label}</div>
-        <div style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>{sub}</div>
-      </div>
-      <span style={{ color: 'var(--on-surface-variant)' }}>{I.chevR}</span>
+function AdminDashboard({ onSection }: { onSection: (section: Section, create?: boolean) => void }) {
+  const { clubs, matches, competitions, activeComp } = useData();
+  const pending = matches.filter(m => m.status === 'agendado').length;
+  const details = {
+    times: clubs.length===1?'1 clube':clubs.length+' clubes', competicoes: competitions.length===1?'1 competição':competitions.length+' competições',
+    partidas: pending===1?'1 jogo agendado':pending+' jogos agendados', noticias:'Publicações da liga', avisos:'Rascunhos e publicações',
+    dashboard:''
+  };
+  return <>
+    <button className="cnl-season" onClick={()=>onSection('competicoes')}>
+      <span><strong>{activeComp?.nome || 'Competições'}</strong>
+      {activeComp && <small>{rodadaLabel(activeComp.rodada_atual,activeComp.total_rodadas)}　/　{activeComp.edicao}</small>}</span>
     </button>
-  );
-}
-
-// ── Dashboard ─────────────────────────────────────────────────────────────────
-
-function AdminDashboard({ onSection }: { onSection: (s: Section) => void }) {
-  const { clubs, matches, news, standings, activeComp } = useData();
-  const semResultado = matches.filter(m => m.status === 'agendado').length;
-
-  return (
-    <div style={{ padding: '0 16px' }}>
-      <h2 style={{ margin: '0 0 14px', fontSize: 22, fontWeight: 700 }}>Painel Admin</h2>
-      {activeComp ? (
-        <div style={{ padding: '12px 16px', borderRadius: 'var(--r-lg)', background: 'color-mix(in srgb, var(--primary) 8%, var(--surface-c))', marginBottom: 14, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <div>
-            <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary)' }}>{activeComp.nome} · {activeComp.edicao}</div>
-            <div style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>{rodadaLabel(activeComp.rodada_atual, activeComp.total_rodadas)}</div>
-          </div>
-          <span className="chip" style={{ background: 'var(--primary-container)', color: 'var(--on-primary-container)', height: 26, padding: '0 10px', fontSize: 11 }}>Em andamento</span>
-        </div>
-      ) : (
-        <div style={{ padding: '12px 16px', borderRadius: 'var(--r-lg)', background: 'color-mix(in srgb, var(--warning) 10%, var(--surface-c))', marginBottom: 14 }}>
-          <div style={{ fontSize: 13, fontWeight: 600, color: 'var(--warning)' }}>Nenhuma competição ativa</div>
-          <div style={{ fontSize: 12, color: 'var(--on-surface-variant)' }}>Crie uma competição para começar.</div>
-        </div>
-      )}
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginBottom: 14 }}>
-        <DashStat n={String(clubs.length)}    l="Clubes cadastrados" />
-        <DashStat n={String(standings.length)} l="Na classificação" />
-        <DashStat n={String(matches.length)}  l="Partidas" />
-        <DashStat n={String(news.length)} l="Notícias publicadas" />
-      </div>
-      <div className="eyebrow" style={{ padding: '12px 4px 10px' }}>AÇÕES RÁPIDAS</div>
-      <div className="card-filled">
-        <AdminAction icon="ball"    label="Lançar resultado"      sub={`${semResultado} agendados`} onClick={() => onSection('partidas')} />
-        <AdminAction icon="news"    label="Publicar notícia"      sub="Editor rápido" onClick={() => onSection('noticias')} />
-        <AdminAction icon="trophy"  label="Gerenciar competições" sub={`${activeComp ? '1 ativa' : 'Nenhuma ativa'}`} onClick={() => onSection('competicoes')} last />
-      </div>
+    <div className="cnl-management">
+      <section><h2>Gestão</h2>
+        {SECTIONS.slice(1).map(s=><button key={s.id} className="cnl-menu-row" onClick={()=>onSection(s.id)}>
+          <CpmIcon name={s.icon}/><span>{s.label}<small>{details[s.id]}</small></span><CpmIcon name="searchChevron"/>
+        </button>)}
+      </section>
+      <section className="cnl-shortcuts"><h2>Atalhos</h2>
+        <button className="btn btn-primary" onClick={()=>onSection('partidas')}>Registrar resultado</button>
+        <button className="btn btn-tonal" onClick={()=>onSection('partidas',true)}>Agendar partida</button>
+        <button className="btn btn-tonal" onClick={()=>onSection('times',true)}>Novo clube</button>
+        <button className="btn btn-tonal" onClick={()=>onSection('avisos')}>Escrever aviso</button>
+      </section>
     </div>
-  );
+  </>;
 }
-
-// ── Times ─────────────────────────────────────────────────────────────────────
 
 const BLANK_CLUB_FORM = { id: '', nome: '', tag: '', color: '#3b82f6', color2: '#ffffff' };
 const BLANK_PLAYER_FORM = { nick: '', game_id: '', discord: '', posicao: '' as Position | '', is_captain: false };
@@ -143,11 +108,9 @@ const BLANK_PLAYER_FORM = { nick: '', game_id: '', discord: '', posicao: '' as P
 function RosterPanel({
   club,
   onBack,
-  refresh: _refresh,
 }: {
   club: Club;
   onBack: () => void;
-  refresh: () => void;
 }) {
   const { confirm, showToast, showError } = useApp();
   const [players, setPlayers] = useState<Player[]>([]);
@@ -166,7 +129,7 @@ function RosterPanel({
       .finally(() => setLoading(false));
   };
 
-  useEffect(() => { reload(); }, [club.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { queueMicrotask(reload); }, [club.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const formSnapshot = useRef('');
   const openAdd = () => { setMode('add'); setForm(BLANK_PLAYER_FORM); setEditingPlayer(null); formSnapshot.current = JSON.stringify(BLANK_PLAYER_FORM); };
@@ -317,6 +280,7 @@ function RosterPanel({
             <span style={{ width: 18, height: 18 }}>{I.plus}</span>Adicionar jogador
           </button>
           <div style={{ textAlign: 'center', fontSize: 11.5, color: players.length < MIN_ROSTER ? 'var(--warning)' : 'var(--on-surface-variant)', marginTop: 8 }}>
+            <progress className="cnl-capacity" aria-label="Vagas preenchidas" max={MAX_ROSTER} value={players.length}/>
             {players.length}/{MAX_ROSTER} jogadores {players.length < MIN_ROSTER ? `· mínimo ${MIN_ROSTER} pra competir` : ''}
           </div>
         </>
@@ -325,13 +289,13 @@ function RosterPanel({
   );
 }
 
-function AdminTimes() {
+function AdminTimes({ create }: { create:boolean }) {
   const { showToast, showError, confirm } = useApp();
   const { clubs, refresh } = useData();
   const isDesktop = useIsDesktop();
 
   // ── Club form ──
-  const [clubFormMode, setClubFormMode] = useState<'none' | 'add' | 'edit'>('none');
+  const [clubFormMode, setClubFormMode] = useState<'none' | 'add' | 'edit'>(create?'add':'none');
   const [editingClub, setEditingClub] = useState<Club | null>(null);
   const [clubForm, setClubForm] = useState(BLANK_CLUB_FORM);
   const [busyClub, setBusyClub] = useState(false);
@@ -465,7 +429,7 @@ function AdminTimes() {
     <button type="button" onClick={() => triggerLogo('form')} className="tap"
       style={{ width: 64, height: 64, borderRadius: 14, background: 'var(--surface-c-high)', overflow: 'hidden', display: 'grid', placeItems: 'center', flexShrink: 0, border: '2px dashed var(--outline-variant)' }}>
       {currentEditLogo
-        ? <img src={currentEditLogo} alt="preview" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+        ? <Image unoptimized width={80} height={80} src={currentEditLogo} alt="Prévia do escudo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
         : <span style={{ color: 'var(--on-surface-variant)', width: 22, height: 22 }}>{I.plus}</span>}
     </button>
   );
@@ -535,7 +499,7 @@ function AdminTimes() {
           {clubs.map(c => {
             const isSel = selectedClubId === c.id;
             return (
-              <div key={c.id} className="tap"
+              <div key={c.id} className="tap cnl-club-admin"
                 style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 10px 10px 12px', borderRadius: 'var(--r-lg)', background: isSel ? 'var(--primary-container)' : 'var(--surface-c)', transition: 'background .15s' }}>
                 {/* Logo */}
                 <button onClick={() => triggerLogo(c.id)} className="tap" style={{ width: 44, height: 44, display: 'grid', placeItems: 'center', flexShrink: 0 }} title="Alterar logo">
@@ -548,8 +512,8 @@ function AdminTimes() {
                 </button>
                 {/* Actions */}
                 <div style={{ display: 'flex', gap: 2, flexShrink: 0 }}>
-                  <button onClick={() => openEditClub(c)} className="icon-btn" style={{ width: 32, height: 32, color: isSel ? 'var(--on-primary-container)' : 'var(--on-surface-variant)' }} title="Editar clube">{I.edit}</button>
-                  <button onClick={() => removeClub(c.id, c.nome)} className="icon-btn" style={{ width: 32, height: 32, color: isSel ? 'var(--on-primary-container)' : 'var(--on-surface-variant)' }} title="Remover clube">{I.trash}</button>
+                  <button onClick={() => openEditClub(c)} className="icon-btn" style={{ width: 32, height: 32, color: isSel ? 'var(--on-primary-container)' : 'var(--on-surface-variant)' }} title="Editar clube"><CpmIcon name="registrationEdit"/></button>
+                  <button onClick={() => removeClub(c.id, c.nome)} className="icon-btn" style={{ width: 32, height: 32, color: isSel ? 'var(--on-primary-container)' : 'var(--on-surface-variant)' }} title="Remover clube"><CpmIcon name="registrationTrash"/></button>
                 </div>
               </div>
             );
@@ -578,7 +542,7 @@ function AdminTimes() {
         </div>
         <div style={{ overflowY: 'auto' }}>
           {selectedClub
-            ? <RosterPanel key={selectedClub.id} club={selectedClub} onBack={() => setSelectedClubId(null)} refresh={refresh} />
+            ? <RosterPanel key={selectedClub.id} club={selectedClub} onBack={() => setSelectedClubId(null)} />
             : emptyRoster}
         </div>
       </div>
@@ -587,7 +551,7 @@ function AdminTimes() {
 
   // Mobile: lista ou painel de elenco
   if (selectedClub) {
-    return <RosterPanel key={selectedClub.id} club={selectedClub} onBack={() => setSelectedClubId(null)} refresh={refresh} />;
+    return <RosterPanel key={selectedClub.id} club={selectedClub} onBack={() => setSelectedClubId(null)} />;
   }
   return <div style={{ paddingTop: 4 }}>{clubListPanel}</div>;
 }
@@ -615,20 +579,14 @@ function isoFromParts(dateISO: string, hour: number, minute: number): string | n
 }
 
 // ScoreEditor com botões grandes para mobile
-function ScoreEditor({ initial, onChange }: { initial: number; onChange: (v: number) => void }) {
+function ScoreEditor({ initial, onChange, team }: { initial: number; team:string; onChange: (v: number) => void }) {
   const [v, setV] = useState(initial);
   const set = (n: number) => { const c = Math.max(0, n); setV(c); onChange(c); };
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: 12, justifyContent: 'center' }}>
-      <button onClick={() => set(v - 1)} className="tap"
-        style={{ width: 52, height: 52, borderRadius: 999, background: 'var(--surface-c-high)', display: 'grid', placeItems: 'center', fontSize: 24, fontWeight: 700, flexShrink: 0 }}>−</button>
-      <input
-        className="mono tabular" type="number" min={0} value={v}
-        onChange={e => set(e.target.value === '' ? 0 : parseInt(e.target.value, 10) || 0)}
-        style={{ fontSize: 44, fontWeight: 800, letterSpacing: '-0.04em', width: 68, textAlign: 'center', lineHeight: 1, background: 'transparent', border: 'none', color: 'var(--on-surface)', appearance: 'textfield' }}
-      />
-      <button onClick={() => set(v + 1)} className="tap"
-        style={{ width: 52, height: 52, borderRadius: 999, background: 'var(--primary)', color: 'var(--on-primary)', display: 'grid', placeItems: 'center', fontSize: 24, fontWeight: 700, flexShrink: 0 }}>+</button>
+    <div className="cnl-goal-input">
+      <input type="number" min={0} value={v} aria-label={'Gols de '+team} inputMode="numeric" onChange={e=>set(parseInt(e.target.value,10)||0)}/>
+      <button aria-label={'Remover gol de '+team} disabled={!v} onClick={()=>set(v-1)}><CpmIcon name="minus"/></button>
+      <button aria-label={'Adicionar gol de '+team} onClick={()=>set(v+1)}><CpmIcon name="add"/></button>
     </div>
   );
 }
@@ -1076,7 +1034,7 @@ type AddMatchForm = {
   dateISO: string; hour: number; minute: number; stage: string;
 };
 
-function AdminPartidas() {
+function AdminPartidas({ create }: { create:boolean }) {
   const { showToast, showError, confirm } = useApp();
   const { clubs, competitions, activeComp, clubById, refresh } = useData();
 
@@ -1097,11 +1055,11 @@ function AdminPartidas() {
       .finally(() => setLoadingMatches(false));
   };
 
-  useEffect(() => { reloadMatches(); }, [compId]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { queueMicrotask(reloadMatches); }, [compId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!compId && competitions.length > 0) {
-      setCompId(activeComp?.id ?? competitions[0].id);
+      queueMicrotask(()=>setCompId(activeComp?.id ?? competitions[0].id));
     }
   }, [competitions]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1124,7 +1082,7 @@ function AdminPartidas() {
     rodada: (selectedComp?.rodada_atual ?? 0) + 1,
     dateISO: '', hour: 20, minute: 0, stage: '',
   });
-  const [adding, setAdding] = useState(false);
+  const [adding, setAdding] = useState(create);
   const [addForm, setAddForm] = useState<AddMatchForm>(blankForm);
 
   const openAdd = () => { setAddForm(blankForm()); setEditingDetailsId(null); setAdding(true); };
@@ -1195,7 +1153,8 @@ function AdminPartidas() {
   };
 
   const saveResult = async () => {
-    if (editing === null) return;
+    if (editing === null || busy) return;
+    let recorded = false;
     setBusy(true);
     try {
       // 1. Salva o resultado na partida
@@ -1205,6 +1164,7 @@ function AdminPartidas() {
         finalized_at: new Date().toISOString(),
       });
 
+      recorded = true;
       // 2. Re-busca todas as partidas da competição (já com o resultado recém salvo)
       //    e reconstrói artilharia + classificação do zero
       const freshMatches = await fetchMatches(compId);
@@ -1223,8 +1183,14 @@ function AdminPartidas() {
       }
       setEditing(null);
       reloadMatches(); refresh();
-    } catch (e: unknown) { showError(e); }
-    finally { setBusy(false); }
+    } catch (e: unknown) {
+      if (recorded) {
+        setEditing(null);
+        reloadMatches();
+        refresh();
+        showError(new Error('Placar salvo. O recálculo falhou. Confira a tabela e a artilharia antes de editar novamente.'));
+      } else showError(e);
+    } finally { setBusy(false); }
   };
 
   const addMatch = async () => {
@@ -1309,18 +1275,18 @@ function AdminPartidas() {
 
         {/* W.O. toggle */}
         <button
-          onClick={() => { const next = !isWO; setIsWO(next); if (next) { setHomeScorers([]); setAwayScorers([]); } }}
+          aria-pressed={isWO} onClick={() => { const next = !isWO; setIsWO(next); if (next) { setHomeScorers([]); setAwayScorers([]); } }}
           style={{ width: '100%', height: 44, borderRadius: 'var(--r-md)', marginBottom: 16, border: 'none', cursor: 'pointer', fontWeight: 700, fontSize: 14, background: isWO ? 'color-mix(in srgb, var(--error) 15%, transparent)' : 'var(--surface-c-high)', color: isWO ? 'var(--error)' : 'var(--on-surface-variant)', outline: isWO ? '1.5px solid var(--error)' : 'none' }}>
-          {isWO ? '⚠ W.O. Ativado — toque para desativar' : 'Marcar como W.O.'}
+          {isWO ? 'W.O. ativado · Desativar' : 'Vitória por W.O.'}
         </button>
 
         {/* Placar */}
-        <div className="card-filled" style={{ padding: '24px 16px 20px', marginBottom: 4 }}>
+        <div className="cnl-score-editor">
           <div style={{ display: 'grid', gridTemplateColumns: '1fr auto 1fr', alignItems: 'center', gap: 8 }}>
             <div style={{ textAlign: 'center' }}>
               <Crest id={home.id} size={56} radius={16} />
               <div style={{ fontSize: 14, fontWeight: 700, marginTop: 10, marginBottom: 16 }}>{home.tag}</div>
-              <ScoreEditor initial={m.scoreH ?? 0} onChange={setScoreH} />
+              <ScoreEditor team={home.nome} initial={m.scoreH ?? 0} onChange={setScoreH} />
             </div>
             <div style={{ textAlign: 'center', paddingBottom: 52 }}>
               <span className="mono" style={{ fontSize: 20, color: 'var(--outline)', fontWeight: 700 }}>×</span>
@@ -1328,7 +1294,7 @@ function AdminPartidas() {
             <div style={{ textAlign: 'center' }}>
               <Crest id={away.id} size={56} radius={16} />
               <div style={{ fontSize: 14, fontWeight: 700, marginTop: 10, marginBottom: 16 }}>{away.tag}</div>
-              <ScoreEditor initial={m.scoreA ?? 0} onChange={setScoreA} />
+              <ScoreEditor team={away.nome} initial={m.scoreA ?? 0} onChange={setScoreA} />
             </div>
           </div>
           <div style={{ textAlign: 'center', margin: '20px 0 4px' }}>
@@ -1508,7 +1474,7 @@ function AdminPartidas() {
         <div className="empty">
           <div className="empty-icon">{I.ball}</div>
           <h3 style={{ margin: '0 0 6px', fontSize: 17, fontWeight: 700 }}>Nenhuma partida</h3>
-          <p style={{ margin: '0 0 16px', fontSize: 14 }}>Clique em "+ Novo jogo" para agendar.</p>
+          <p style={{ margin: '0 0 16px', fontSize: 14 }}>Selecione Novo jogo para agendar.</p>
         </div>
       ) : rodadas.length === 0 && !adding ? (
         <div className="empty">
@@ -1625,12 +1591,27 @@ function AdminNoticias() {
   const [matchOptions, setMatchOptions] = useState<Match[]>([]);
   const [loadingMatches, setLoadingMatches] = useState(false);
   useEffect(() => {
-    if (form.category !== 'resultado' || !form.competitionId) { setMatchOptions([]); return; }
-    setLoadingMatches(true);
-    fetchMatches(form.competitionId)
-      .then(ms => setMatchOptions(ms.filter(m => m.status === 'finalizado')))
-      .catch(() => setMatchOptions([]))
-      .finally(() => setLoadingMatches(false));
+    let active = true;
+    const competitionId = form.competitionId;
+    async function loadResults() {
+      if (!active) return;
+      setMatchOptions([]);
+      if (form.category !== 'resultado' || !competitionId) {
+        setLoadingMatches(false);
+        return;
+      }
+      setLoadingMatches(true);
+      try {
+        const games = await fetchMatches(competitionId);
+        if (active) setMatchOptions(games.filter(m=>m.status==='finalizado'));
+      } catch {
+        if (active) setMatchOptions([]);
+      } finally {
+        if (active) setLoadingMatches(false);
+      }
+    }
+    void Promise.resolve().then(loadResults);
+    return () => {active=false};
   }, [form.category, form.competitionId]);
 
   const openAdd = () => { setForm(BLANK_NEWS_FORM); formSnapshot.current = JSON.stringify(BLANK_NEWS_FORM); setAdding(true); };
@@ -1732,7 +1713,7 @@ function AdminNoticias() {
         <div className="empty">
           <div className="empty-icon">{I.news}</div>
           <h3 style={{ margin: '0 0 6px', fontSize: 17, color: 'var(--on-surface)', fontWeight: 700 }}>Nenhuma notícia</h3>
-          <p style={{ margin: '0 0 16px', fontSize: 14 }}>Clique em "+ Nova notícia" para publicar.</p>
+          <p style={{ margin: '0 0 16px', fontSize: 14 }}>Selecione Nova notícia para publicar.</p>
         </div>
       ) : (
         <>
@@ -2114,8 +2095,14 @@ function AdminCompeticoes() {
 
 // ── Shell principal ───────────────────────────────────────────────────────────
 
-export function AdminScreen({ onBack, onNav }: NavProps) {
-  const [section, setSection] = useState<Section>('dashboard');
+export function AdminScreen({ onNav }: NavProps) {
+  const [{section,create},open] = useState<{section:Section;create:boolean}>({section:'dashboard',create:false});
+  const {profile} = useAuth();
+  const setSection=(next:Section,adding=false)=>{
+    if(next===section)return;
+    open({section:next,create:adding});
+    document.getElementById('cpm-main')?.scrollTo(0,0);
+  };
   const { loading } = useData();
   const active = SECTIONS.find(s => s.id === section)!;
 
@@ -2126,42 +2113,33 @@ export function AdminScreen({ onBack, onNav }: NavProps) {
   ) : (
     <>
       {section === 'dashboard'   && <AdminDashboard  onSection={setSection} />}
-      {section === 'times'       && <AdminTimes />}
-      {section === 'partidas'    && <AdminPartidas />}
+      {section === 'times'       && <AdminTimes create={create} />}
+      {section === 'partidas'    && <AdminPartidas create={create} />}
       {section === 'noticias'    && <AdminNoticias />}
       {section === 'avisos' && <AdminAnnouncements />}
       {section === 'competicoes' && <AdminCompeticoes />}
     </>
   );
 
-  return (
-    <>
-      <TopAppBar showBack onBack={onBack} title={`Admin · ${active.label}`}
-        rightExtras={<button className="icon-btn" onClick={() => onNav('search')} title="Buscar">{I.search}</button>}
-      />
-
-      {/* Mobile: pills horizontais */}
-      <div className="admin-tabs">
-        {SECTIONS.map(s => (
-          <button key={s.id} onClick={() => setSection(s.id)} className={`admin-tab tap${section === s.id ? ' is-active' : ''}`}>
-            <span style={{ width: 18, height: 18 }}>{I[s.icon]}</span>
-            {s.label}
-          </button>
-        ))}
+  const links = (close?:()=>void) => SECTIONS.map(s=><button key={s.id} type="button"
+    role={close?'menuitem':undefined} aria-current={section===s.id?'page':undefined}
+    onClick={()=>{close?.();setSection(s.id)}}><CpmIcon name={s.icon}/>{s.label}</button>);
+  const exit = () => onNav('home');
+  return <div className="cnl-admin">
+    <nav className="cnl-staff" aria-label="Painel administrativo">
+      <button className="cnl-staff-logo" onClick={()=>setSection('dashboard')}><Image src={HEADER_CREST} unoptimized width={44} height={44} alt=""/>CNL staff</button>
+      <div className="cnl-staff-links">{links()}</div>
+      <button className="cnl-staff-profile" aria-label="Minha conta" onClick={()=>onNav('profile')}><CpmIcon name="user"/><span>{profile?.nick || 'Conta'}　/　Staff</span></button>
+      <button className="cnl-staff-exit" onClick={exit}><CpmIcon name="authBack"/>Voltar ao site</button>
+      <CpmPopover label="Menu administrativo" className="cnl-staff-menu" trigger={<CpmIcon name="more"/>}>{close=><>
+        {links(close)}<button role="menuitem" onClick={exit}><CpmIcon name="authBack"/>Voltar ao site</button></>}</CpmPopover>
+    </nav>
+    <main className="cnl-staff-main">
+      <div className="cnl-admin-title">
+        {section!=='dashboard'&&<button aria-label="Voltar ao painel" onClick={()=>setSection('dashboard')}><CpmIcon name="authBack"/></button>}
+        <h1>{active.label}</h1><span>Temporada {CURRENT_SEASON_EDICAO}</span>
       </div>
-
-      {/* Desktop: sidebar fixa + conteúdo */}
-      <div className="admin-shell">
-        <nav className="admin-sidebar" aria-label="Seções do painel admin">
-          {SECTIONS.map(s => (
-            <button key={s.id} onClick={() => setSection(s.id)} className={`admin-sidebar-item tap${section === s.id ? ' is-active' : ''}`}>
-              <span className="icon">{I[s.icon]}</span>
-              {s.label}
-            </button>
-          ))}
-        </nav>
-        <div className="admin-body">{sectionView}</div>
-      </div>
-    </>
-  );
+      {sectionView}
+    </main>
+  </div>;
 }

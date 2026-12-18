@@ -1,6 +1,6 @@
 'use client';
 
-import { BRAND_CREST, BRAND_MARK, ORGANIZATION_NAME, SITE_NAME } from '@/lib/brand';
+import { HEADER_CREST, ORGANIZATION_NAME, SITE_NAME } from '@/lib/brand';
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import Image from 'next/image';
 import { motion, useReducedMotion } from 'framer-motion';
@@ -40,13 +40,13 @@ function authMessage(raw:string) {
 function Feedback({children}:{children:ReactNode}){return <div className="cpm-auth-feedback" role="alert"><CpmIcon name="authAlert"/><span>{children}</span></div>;}
 function AuthField({label,icon,value,onChange,password=false,autoComplete,placeholder,error,disabled=false}:{label:string;icon:CpmIconName;value:string;onChange:(v:string)=>void;password?:boolean;autoComplete?:string;placeholder:string;error?:string|null;disabled?:boolean}){
  const id=useId(),[visible,setVisible]=useState(false);
- return <div className="cpm-auth-field"><label htmlFor={id}>{label}</label><div className="cpm-auth-input"><span className="cpm-auth-input-icon"><CpmIcon name={icon}/></span><input id={id} type={password?(visible?'text':'password'):icon==='authMail'?'email':'text'} value={value} autoComplete={autoComplete} placeholder={placeholder} onChange={e=>onChange(e.target.value)} disabled={disabled} required aria-invalid={!!error} aria-describedby={error?id+'-error':undefined}/>{password&&<button type="button" className="cpm-auth-eye" aria-label={visible?'Ocultar senha':'Mostrar senha'} aria-pressed={visible} onClick={()=>setVisible(v=>!v)}><CpmIcon name={visible?'authEyeOff':'authEye'}/></button>}</div>{error&&<span id={id+'-error'} className="cpm-auth-field-error"><CpmIcon name="authAlert"/>{error}</span>}</div>;
+ return <div className="cpm-auth-field"><label htmlFor={id}>{label}</label><div className="cpm-auth-input"><span className="cpm-auth-input-icon"><CpmIcon name={icon}/></span><input id={id} type={password?(visible?'text':'password'):icon==='authMail'?'email':'text'} value={value} autoComplete={autoComplete} placeholder={placeholder} onChange={e=>onChange(e.target.value)} disabled={disabled} required maxLength={autoComplete==="nickname"?40:undefined} aria-invalid={!!error} aria-describedby={error?id+'-error':undefined}/>{password&&<button type="button" className="cpm-auth-eye" aria-label={visible?'Ocultar senha':'Mostrar senha'} aria-pressed={visible} onClick={()=>setVisible(v=>!v)}><CpmIcon name={visible?'authEyeOff':'authEye'}/></button>}</div>{error&&<span id={id+'-error'} className="cpm-auth-field-error" role="alert"><CpmIcon name="authAlert"/>{error}</span>}</div>;
 }
 function OtpInput({value,onChange}:{value:string;onChange:(v:string)=>void}){
- const id=useId();return <div className="cpm-auth-field"><label htmlFor={id}>Código de 8 dígitos</label><div className="cpm-auth-otp"><input id={id} name="code" type="text" inputMode="numeric" pattern="[0-9]{8}" autoComplete="one-time-code" maxLength={8} onPaste={event=>{event.preventDefault();onChange(event.clipboardData.getData('text').replace(/\D/g,'').slice(0,8));}} aria-label="Código de 8 dígitos" value={value} onChange={e=>onChange(e.target.value.replace(/\D/g,'').slice(0,8))}/><div className="cpm-auth-otp-slots" aria-hidden="true">{Array.from({length:8},(_,i)=><span key={i}>{value[i]||'0'}</span>)}</div></div></div>;
+ const id=useId();return <div className="cpm-auth-field"><label htmlFor={id}>Código de 8 dígitos</label><div className="cpm-auth-otp"><input id={id} name="code" type="text" inputMode="numeric" pattern="[0-9]{8}" autoComplete="one-time-code" maxLength={8} onPaste={event=>{event.preventDefault();onChange(event.clipboardData.getData('text').replace(/\D/g,'').slice(0,8));}} aria-label="Código de 8 dígitos" value={value} onChange={e=>onChange(e.target.value.replace(/\D/g,'').slice(0,8))}/><div className="cpm-auth-otp-slots" aria-hidden="true">{Array.from({length:8},(_,i)=><span key={i}>{value[i]||''}</span>)}</div></div><small className="cnl-otp-help">Você pode colar o código inteiro.</small></div>;
 }
 function Steps({stage,recovery}:{stage:number;recovery:boolean}){
- const labels=recovery?['E-mail','Código','Senha']:['Dados','Código','Senha'];return <ol className="cpm-auth-steps" aria-label="Etapas">{labels.map((label,i)=><li key={label} aria-current={i===stage?'step':undefined} className={i===stage?'is-current':''}><CpmIcon name={i<stage?'authCheck':i===2?'authLock':i===1||recovery?'authMail':'user'}/><span>{label}</span></li>)}</ol>;
+ const labels=recovery?['E-mail','Código','Senha']:['Dados','Código','Senha'];return <ol className="cpm-auth-steps" aria-label="Etapas">{labels.map((label,i)=><li key={label} aria-current={i===stage?'step':undefined} className={i===stage?'is-current':''}><span>{i+1}  {label}</span></li>)}</ol>;
 }
 function Secondary({children,onClick,recovery=false}:{children:ReactNode;onClick:()=>void;recovery?:boolean}){return <button type="button" className="cpm-auth-secondary" onClick={onClick}><span><CpmIcon name={recovery?'authLogin':'user'}/></span>{children}</button>;}
 
@@ -63,7 +63,7 @@ export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmai
  useEffect(()=>{if(!resendAt)return;const update=()=>setSeconds(Math.max(0,Math.ceil((resendAt-Date.now())/1000)));update();const id=setInterval(update,500);return()=>clearInterval(id);},[resendAt]);
  const advance=(next:number)=>{setStage(next);requestAnimationFrame(()=>formRef.current?.querySelector<HTMLInputElement>(next===1?'input[name="code"]':'input[autocomplete="new-password"]')?.focus());};
  const changeMode=(next:AuthMode)=>{if(busy)return;if(mode==='register'&&stage===2&&!done.current)void supabase.auth.signOut();setMode(next);setStage(0);setPassword('');setCode('');setError(null);setFieldError(null);setResends(0);setResendAt(0);requestAnimationFrame(()=>titleRef.current?.focus());};
- const title=mode==='login'?'Entrar':mode==='register'?'Criar conta':'Redefinir senha';
+ const title=stage===3?(mode==='register'?'Conta criada':'Senha alterada'):mode==='login'?'Entrar':stage===1?'Confirme o e-mail':stage===2?mode==='register'?'Crie sua senha':'Nova senha':mode==='register'?'Criar conta':'Recuperar senha';
  const returnLogin=()=>changeMode('login');
  const action=mode==='login'?'Entrar':stage===0?'Enviar código':stage===1?'Verificar código':mode==='register'?'Criar conta':'Salvar nova senha';
  const loadingText=mode==='login'?'Entrando…':stage===0?'Enviando código…':stage===1?'Verificando código…':mode==='register'?'Criando conta…':'Salvando senha…';
@@ -78,8 +78,10 @@ export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmai
  };
  const submit=(event:FormEvent)=>{
   event.preventDefault();if(busy)return;
+  if(stage===3){onSuccess?.();return;}
   if(needSecurity&&!securityReady)return;
   if((mode==='login'||stage===0)&&(!email.trim()||!/^\S+@\S+\.\S+$/.test(email.trim()))){setFieldError('Confira o e-mail.');return;}
+  if(mode==='login'&&!password){setError('Informe sua senha.');return;}
   if(mode==='register'&&stage===0&&!nick.trim()){setError('Insira seu nick.');return;}
   if(stage===2&&password.length<8){setError('Use pelo menos 8 caracteres.');return;}
   void run(async()=>{
@@ -87,31 +89,33 @@ export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmai
    if(stage===0){if(mode==='register')await sendOtp();else{try{await sendOtp();}catch(err){const message=err instanceof Error?err.message:'';if(/captcha|rate limit|too many|fetch|network/i.test(message))throw err;/* Keep account existence private. */}}if(alive.current){setResendAt(Date.now()+60000);setCode('');advance(1);}return;}
    if(stage===1){if(code.length!==8)return;const {error}=await supabase.auth.verifyOtp({email:email.trim(),token:code,type:'email'});if(error)throw new Error('Código inválido ou expirado.');if(alive.current)advance(2);return;}
    const {error}=await supabase.auth.updateUser({password,...(mode==='register'?{data:{nick:nick.trim()}}:{})});if(error)throw error;
-   if(mode==='register')await updateNick(nick.trim());done.current=true;onSuccess?.();
+   if(mode==='register')await updateNick(nick.trim());done.current=true;setPassword('');setCode('');advance(3);requestAnimationFrame(()=>titleRef.current?.focus());
   });
  };
  const resend=()=>{if(seconds||resends||busy||!securityReady)return;void run(async()=>{await sendOtp();if(alive.current){setResends(1);setResendAt(Date.now()+60000);}});};
- const leave=()=>{if(busy)return;if(mode!=='login'){returnLogin();return;}onBack?.();};
+ const leave=()=>{if(busy)return;if(stage===3){onSuccess?.();return;}if(mode!=='login'){returnLogin();return;}onBack?.();};
  return <main className="cpm-auth" aria-label={title}>
   <div className="cpm-auth-scaffold">
    <aside className="cpm-auth-brand-panel">
-    <button type="button" className="cpm-auth-return" onClick={mode==='forgot'?returnLogin:leave}><CpmIcon name="authBack"/>{mode==='forgot'?'Voltar ao login':'Voltar aos jogos'}</button>
-    <div className="cpm-auth-identity">
-     <Image unoptimized src={BRAND_CREST} alt={ORGANIZATION_NAME} width={192} height={192}/>
-     <p>CNL<br/>MamoBall</p>
-    </div>
-    <div className="cpm-auth-destinations"><button type="button" onClick={()=>onNav?.('saved')}><CpmIcon name="bookmark"/>Salvos</button><button type="button" onClick={()=>onNav?.('notices')}><CpmIcon name="authBell"/>Avisos</button></div>
+    <Image unoptimized priority src={HEADER_CREST} alt="" width={78} height={78}/>
+    <div className="cnl-signature"><strong>{SITE_NAME}</strong><p>{ORGANIZATION_NAME}</p></div>
    </aside>
    <div className="cpm-auth-compact-header">
     <button type="button" className="cpm-auth-compact-brand" onClick={()=>onNav?.('home')} aria-label={`${SITE_NAME} — início`}>
-     <Image unoptimized src={BRAND_MARK} alt="" width={72} height={72}/>
+     <Image unoptimized src={HEADER_CREST} alt="" width={72} height={72}/>
      <span>{SITE_NAME}</span>
     </button>
-    <button type="button" className="cpm-auth-back" aria-label={mode==='login'?'Voltar aos jogos':'Voltar ao login'} onClick={leave}><CpmIcon name="authBack"/></button>
+    <button type="button" className="cpm-auth-back" aria-label={mode==='login'?'Voltar aos jogos':'Voltar ao login'} onClick={leave}><CpmIcon name="searchClose"/></button>
    </div>
-   <section className="cpm-auth-form-region"><motion.form ref={formRef} className="cpm-auth-form" onSubmit={submit} noValidate aria-busy={busy} initial={false} animate={{opacity:1}} transition={{duration:reduced?0:0.12}}>
-    <div className="cpm-auth-title"><span><CpmIcon name={mode==='login'?'authLogin':mode==='register'?'user':'authLock'}/></span><h1 ref={titleRef} tabIndex={-1}>{title}</h1></div>
+   <section className="cpm-auth-form-region">
+    <button type="button" className="cpm-auth-return" onClick={leave}><CpmIcon name="authBack"/>{mode==='login'?'Voltar aos jogos':'Voltar ao login'}</button>
+    <motion.form ref={formRef} className="cpm-auth-form" onSubmit={submit} noValidate aria-busy={busy} initial={false} animate={{opacity:1}} transition={{duration:reduced?0:0.12}}>
+    <h1 ref={titleRef} tabIndex={-1}>{title}</h1>
+    {stage===3?<><p role="status">{mode==='register'?'Seu perfil está pronto.':'A nova senha já está valendo.'}</p>
+     <button className="cpm-button cpm-button-primary cpm-auth-primary" type="button" onClick={onSuccess}>Continuar</button></>:<>
+    {mode==='login'&&<p>Acesse seus salvos e avisos em qualquer aparelho.</p>}
     {mode!=='login'&&<Steps stage={stage} recovery={mode==='forgot'}/>}
+    {mode==='forgot'&&stage===0&&<p>Se o e-mail estiver cadastrado, você receberá um código de oito dígitos.</p>}
     {error&&<Feedback>{error}</Feedback>}
     <div className="cpm-auth-content">
      {mode==='login'||stage===0?<>
@@ -128,8 +132,10 @@ export function AuthGate({onSuccess,onBack,onNav,initialMode='login',initialEmai
      <div ref={securityRef}/>
     </div>
     <button type="submit" className="cpm-button cpm-button-primary cpm-auth-primary" disabled={busy||needSecurity&&!securityReady||mode!=='login'&&stage===1&&code.length!==8}>{busy?loadingText:needSecurity&&!securityReady?'Verificando segurança…':action}</button>
-    {mode!=='login'&&stage===1&&<div className="cpm-auth-resend">{seconds>0?<><CpmIcon name="authMail"/><span>Reenviar em 0:{String(Math.min(seconds,59)).padStart(2,'0')}</span></>:resends?<><CpmIcon name="authAlert"/><span>Reenvio usado · confira o spam</span></>:<button type="button" onClick={resend} disabled={busy||!securityReady}><CpmIcon name="authMail"/>Reenviar código</button>}</div>}
-    <Secondary onClick={mode==='login'?()=>changeMode('register'):returnLogin} recovery={mode==='forgot'}>{mode==='login'?'Criar conta':mode==='forgot'?'Voltar ao login':'Entrar'}</Secondary>
+    {mode!=='login'&&stage===1&&<div className="cpm-auth-resend">{seconds>0?<><CpmIcon name="authMail"/><span>Reenviar em {Math.floor(seconds/60)}:{String(seconds%60).padStart(2,'0')}</span></>:resends?<><CpmIcon name="authAlert"/><span>Reenvio usado · confira o spam</span></>:<button type="button" onClick={resend} disabled={busy||!securityReady}><CpmIcon name="authMail"/>Reenviar código</button>}</div>}
+    {mode==='login'&&<div className="cnl-or">ou</div>}
+    <Secondary onClick={mode==='login'?()=>changeMode('register'):returnLogin} recovery={mode==='forgot'}>{mode==='login'?'Criar conta':'Voltar ao login'}</Secondary>
+    </>}
    </motion.form></section>
   </div>
  </main>;

@@ -30,14 +30,15 @@ import type { HistoryEntry, Page } from '@/lib/types';
 
 // ─── Tela de acesso negado ────────────────────────────────────────────────────
 
-function UnauthorizedScreen({ onBack }: { onBack: () => void }) {
+function UnauthorizedScreen({ onBack,onLogin }: { onBack: () => void; onLogin?:()=>void }) {
   return (
-    <div className="empty" style={{ padding: '48px 24px' }}>
+    <div className="cnl-restricted">
       <div className="empty-icon" style={{ color: 'var(--error)' }}>{I.shield}</div>
       <h3 style={{ margin: '0 0 8px', fontSize: 18, fontWeight: 700 }}>Acesso restrito</h3>
       <p style={{ margin: '0 0 24px', fontSize: 14, color: 'var(--on-surface-variant)', lineHeight: 1.5, maxWidth: 280 }}>
         Esta área é exclusiva para o staff da CNL. Se você é staff, entre com sua conta autorizada.
       </p>
+      {onLogin&&<button onClick={onLogin} className="btn btn-primary">Entrar na conta</button>}
       <button onClick={onBack} className="btn btn-tonal">Voltar</button>
     </div>
   );
@@ -233,9 +234,9 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
   const [gatedPage,setGatedPage]=useState<Page|null>(null);
   const requiresAuth=p==='profile'&&!authLoading&&!isLoggedIn;
   if(requiresAuth&&gatedPage!==p)setGatedPage(p);
-  else if(gatedPage!==null&&(gatedPage!==p||isLoggedIn))setGatedPage(null);
+  else if(gatedPage!==null&&gatedPage!==p)setGatedPage(null);
   const authSurface=p==='login'||requiresAuth||gatedPage===p;
-  const authSuccess=()=>{setGatedPage(null);if(p!=='profile')onBack();};
+  const authSuccess=()=>{setGatedPage(null);if(p!=='profile'){if(current.extra==='forgot'||stack.at(-2)?.page==='admin')void onBack();else void onTab('profile');}};
   let view: React.ReactNode;
   switch (p) {
     case 'tournaments':  view = <TournamentsScreen key={String(current.param)} onNav={onNav} initialTab={current.extra} initialCompetitionId={current.param as string | null} />; break;
@@ -249,8 +250,8 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
     case 'notices': view=<NoticesScreen onNav={onNav} onBack={onBack} filter={noticeFilter} onFilterChange={setNoticeFilter}/>;break;
     case 'notice': view=<NoticeScreen onNav={onNav} onBack={onBack} noticeId={String(current.param)}/>;break;
     case 'profile':
-      view = authLoading ? <InitialLoading /> : !authSurface
-        ? <ProfileScreen onNav={onNav} onBack={onBack} />
+      view = authLoading && !authSurface ? <InitialLoading /> : !authSurface
+        ? <ProfileScreen key={current.extra} edit={current.extra==='edit'} onNav={onNav} onBack={onBack} />
         : <AuthGate onSuccess={authSuccess} onBack={onBack} onNav={onNav} />;
       break;
     case 'settings':     view = <SettingsScreen onBack={onBack} onNav={onNav} />; break;
@@ -259,28 +260,28 @@ function AppRoot({ initialPage, initialParam }: { initialPage?: string; initialP
     case 'search':       view = <SearchScreen onNav={onNav} onBack={onBack} state={searchState} onStateChange={setSearchState} />; break;
     case 'login':        view = <AuthGate key={current.extra ?? 'login'} initialMode={current.extra==='forgot'?'forgot':undefined} initialEmail={user?.email ?? ''} onSuccess={authSuccess} onBack={onBack} onNav={onNav} />; break;
     case 'admin':
-      view = isStaff
+      view = authLoading ? <InitialLoading /> : isStaff
         ? <AdminScreen onNav={onNav} onBack={onBack} />
-        : <UnauthorizedScreen onBack={onBack} />;
+        : <UnauthorizedScreen onBack={onBack} onLogin={!isLoggedIn?()=>onNav('login'):undefined} />;
       break;
     default:             view = <HomeScreen onNav={onNav} />;
   }
 
   // Páginas de conta/config não se beneficiam do container largo — ficam mais
   // legíveis numa coluna estreita centralizada no desktop (ver .d-narrow).
-  const NARROW_PAGES: Page[] = ['more', 'rules', 'support'];
+  const NARROW_PAGES: Page[] = ['rules', 'support'];
   const isNarrow = NARROW_PAGES.includes(p) && !authSurface;
 
   return (
     <div className="app-root" data-theme={resolvedTheme} data-surface={p} data-auth-flow={authSurface}>
       <div className="app-main">
-        {!authSurface&&<DesktopHeader page={current.page} param={current.param} onTab={onTab} onNav={onNav} />}
+        {!authSurface&&!(p==="admin" && isStaff && !initialLoad && !error)&&<DesktopHeader page={current.page} param={current.param} onTab={onTab} onNav={onNav} />}
         <div id="cpm-main" tabIndex={-1} className={`scroll${isNarrow ? ' d-narrow' : ''}`} ref={scrollRef}>
-          {authSurface || ['home','jogos','search','saved','notices','notice','match','news','article','club','profile','settings'].includes(p) ? view : initialLoad ? <InitialLoading /> : error ? <InitialLoadError message={error} onRetry={refresh} /> : view}
+          {authSurface || ['home','more','rules','support','jogos','search','saved','notices','notice','match','news','article','club','profile','settings'].includes(p) ? view : initialLoad ? <InitialLoading /> : error ? <InitialLoadError message={error} onRetry={refresh} /> : view}
         </div>
         <Toast />
         <CookieBanner surface={p} />
-        {!authSurface && !['home','jogos','search','saved','notices','notice','match','news','article','club','profile','settings'].includes(p) && <BottomNav page={current.page} onNav={onTab} />}
+        {!authSurface && p !== 'admin' && <BottomNav page={current.page} onNav={onTab} />}
       </div>
       <ConfirmDialogHost />
     </div>

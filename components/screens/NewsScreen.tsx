@@ -57,7 +57,7 @@ function Metadata({ item, author = false }: { item: NewsItem; author?: boolean }
 
 function Cover({ src, reading = false }: { src?: string; reading?: boolean }) {
   const [failed, setFailed] = useState<string | null>(null);
-  if (!src?.trim() || failed === src) return null;
+  if (!src?.trim() || failed===src || src===BRAND_MARK || src==='/cpm-official.jpg') return <div aria-hidden="true" className="cnl-cover"/>;
   const path = src.split('?')[0];
   const brand = path === BRAND_MARK || path === '/cpm-official.jpg';
   return <div className={'cpm-editorial-cover' + (reading ? ' is-reading' : '') + (brand ? ' is-brand' : '')}>
@@ -84,7 +84,7 @@ export function NewsScreen({ onNav }: { onNav: Navigate }) {
       <a className="cpm-editorial-lead" href={pathForPage('article', lead.id)!} onClick={event => navigate(event, () => onNav('article', lead.id))}>
         <Cover key={lead.id} src={lead.img}/><div className="cpm-editorial-lead-copy"><h2>{lead.title}</h2>{lead.excerpt?.trim() && <p>{lead.excerpt}</p>}<Metadata item={lead}/><span className="cpm-editorial-read">Ler notícia<CpmIcon name="arrow"/></span></div>
       </a>
-      <div className="cpm-editorial-rows">{filtered.slice(1).map(item => <a href={pathForPage('article', item.id)!} key={item.id} onClick={event => navigate(event, () => onNav('article', item.id))} className="cpm-editorial-row">
+      <div className="cpm-editorial-rows">{filtered.length>1&&<h2>Mais notícias</h2>}{filtered.slice(1).map(item => <a href={pathForPage('article', item.id)!} key={item.id} onClick={event => navigate(event, () => onNav('article', item.id))} className="cpm-editorial-row">
         <span className="cpm-editorial-row-icon"><CpmIcon name={categories.find(category => category.value === item.category)?.icon ?? 'searchNews'}/></span>
         <span className="cpm-editorial-row-copy"><h2>{item.title}</h2>{(item.excerpt?.trim() || item.tag?.trim()) && <small>{item.excerpt?.trim() || item.tag}</small>}{item.date?.trim() && <span className="cpm-editorial-row-date"><CpmIcon name="calendar"/>{item.date}</span>}</span><span className="cpm-editorial-row-arrow"><CpmIcon name="arrow"/></span>
       </a>)}</div>
@@ -135,7 +135,7 @@ export function ArticleScreen({ onNav, articleId }: Props) {
     <button type="button" aria-label="Compartilhar notícia" onClick={async () => { const result = await shareLink({ title: item.title, text: `${item.title} · ${SITE_NAME}`, url: window.location.origin + pathForPage('article', item.id) }); if (result === 'copied') app.showToast('Link copiado', { variant: 'copied' }); else if (result === 'failed') app.showError(new Error('Não foi possível compartilhar. Tente novamente.')); }}><CpmIcon name="matchShare"/><span>Compartilhar</span></button>
   </>}</div>;
   return <main className="cpm-editorial cpm-editorial-article">{controls}{state === 'loading' ? <Loading article/> : state === 'error' ? <NewsState icon="searchAlert" title="Não foi possível carregar" action="Tentar novamente" onAction={retry}/> : !item ? <NewsState title="Notícia não encontrada" action="Ver notícias" onAction={back}/> : <article key={item.id}>
-    <h1>{item.title}</h1><Metadata item={item} author/><Cover src={item.img} reading/>{item.excerpt?.trim() && <p className="cpm-editorial-excerpt">{item.excerpt}</p>}
+    <Cover src={item.img} reading/><Metadata item={item} author/><h1>{item.title}</h1>{item.excerpt?.trim() && item.excerpt.trim()!==item.body?.trim() && <p className="cpm-editorial-excerpt">{item.excerpt}</p>}
     <RelatedContent item={item} onNav={onNav}><div className="cpm-editorial-prose">{item.body?.trim() && item.body.split(/\n\s*\n/).filter(paragraph => paragraph.trim()).map((paragraph, index) => <p key={index}>{paragraph.trim()}</p>)}</div></RelatedContent>
   </article>}</main>;
 }

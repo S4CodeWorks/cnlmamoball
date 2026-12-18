@@ -1,0 +1,479 @@
+/* Caderno de jogo • all rules stay inside PhoneShell. */
+.app-root[data-theme="light"] {
+ --paper:#faf9f3; --ink:#132d40; --blue:#124aa4; --muted:#506170; --line:#cfd4cf; --ice:#e5edf8;
+ --bg:var(--paper); --surface:var(--paper); --on-surface:var(--ink); --on-surface-variant:var(--muted);
+ --surface-c:#fff; --surface-c-low:#fff; --surface-c-high:#ecefe9; --surface-c-highest:#ecefe9;
+ --primary:var(--blue); --on-primary:white; --primary-container:var(--ice); --on-primary-container:var(--blue);
+ --secondary-container:var(--ice); --on-secondary-container:var(--ink); --outline:var(--muted); --outline-variant:var(--line);
+ --error:#af3328; --success:#11684c; --cpm-header-height:82px;
+ --sans:'DM Sans Variable',Arial,sans-serif; --cpm-font-ui:var(--sans); --cpm-font-display:Anton,Impact,sans-serif;
+ --edge:clamp(24px,5vw,96px); --width:min(1248px,100% - 2 * var(--edge));
+ font:500 16px/1.42 var(--sans); color:var(--ink); background:var(--paper); font-synthesis:none;
+}
+.app-root :focus-visible {outline:3px solid var(--blue); outline-offset:3px}
+.app-root button {font-family:inherit}
+.app-root .cpm-icon {width:24px;height:24px;flex-basis:24px;mask-size:contain}
+.app-root .cpm-button {font-weight:700;font-size:16px;border-radius:5px}
+.app-root .cpm-button-primary {background:var(--ink);color:white}
+.app-root .cpm-button-primary:enabled:hover {background:var(--blue)}
+.app-root .cpm-button:disabled {background:#ecefe9;color:var(--muted)}
+.app-root .cpm-header {background:white;border-bottom:1px solid var(--line);height:var(--cpm-header-height);flex:0 0 var(--cpm-header-height);padding:0;z-index:60}
+.app-root .cpm-header-inner {width:var(--width);max-width:1248px;gap:8px}
+.app-root .cpm-brand {display:flex;align-items:center;gap:10px;min-height:44px;padding:0}
+.app-root .cpm-brand img {width:48px;height:48px;object-fit:contain}
+.app-root .cpm-brand-name {font:400 23px/1.25 var(--cpm-font-display);color:var(--ink);text-transform:uppercase;white-space:nowrap}
+.app-root .cpm-desktop-nav {display:flex;align-self:stretch;gap:4px;height:auto}
+.app-root .cpm-nav-item {font-size:17px;font-weight:700;border-radius:0;min-height:100%;padding:0 clamp(10px,1.5vw,24px);color:var(--ink)}
+.app-root .cpm-nav-item.is-active {background:none;color:var(--blue);box-shadow:inset 0 -5px}
+.app-root .cpm-header-actions {display:flex;align-items:center;gap:12px}
+.cpm-header .cpm-header-actions :is(.cpm-header-search,.cnl-bell,.cnl-login,.cpm-popover-trigger) {display:grid;place-items:center;position:relative;width:44px;height:46px;padding:0;border-radius:5px;background:none;color:var(--ink)}
+.cpm-header .cpm-header-search>.cpm-icon {display:inline-block}
+.cpm-header-actions .cnl-bell i {position:absolute;width:9px;height:9px;border-radius:50%;background:var(--error);top:5px;right:7px}
+.cpm-header .cpm-header-actions .cnl-login {background:var(--ink);color:white;font-weight:700;width:128px}
+.cnl-login .cpm-icon {display:none}
+.app-root .cpm-popover-panel {border-radius:5px;box-shadow:0 8px 20px #132d4014}
+.app-root .scroll:focus {outline:none}
+.app-root .scroll {scroll-padding-bottom:var(--cpm-cookie-clearance,20px)}
+.app-root .cnl-home {width:var(--width);margin:auto;padding-bottom:40px}
+.cnl-home h2,.cnl-home p {margin:0}
+.cnl-league,.cnl-head,.cnl-next,.cnl-head button {display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}
+.cnl-league {min-height:76px}
+.cnl-league .cpm-competition-selector {width:auto;min-width:0;max-width:calc(100% - 48px)}
+.cnl-league .cpm-popover-trigger {font-size:21px;font-weight:700;padding:0;gap:10px;background:none;color:var(--ink)}
+.cnl-league em {font-size:.9em;font-style:normal;color:var(--muted);font-weight:500;margin-left:7px}
+.cnl-mark {display:grid;place-items:center;width:44px;height:44px}
+.cnl-mark[aria-pressed=true] {color:var(--blue)}
+.app-root .cnl-poster {
+ display:grid;width:100%;grid-template-columns:31% 38% 31%;min-height:clamp(234px,22vw,310px);
+ background:url('/cpm-icons/caderno/flag-left.svg') left center/35% 100% no-repeat,
+ url('/cpm-icons/caderno/flag-right.svg') right center/35% 100% no-repeat,#f1eee0;
+ align-items:center;text-align:center;color:var(--ink);container-type:inline-size;
+}
+.cnl-side,.cnl-score {display:flex;align-items:center;flex-direction:column;font-weight:700;justify-content:center}
+.cnl-side {padding-bottom:6px;gap:6px}
+.cnl-side img {width:clamp(70px,8cqw,100px)!important;height:auto!important;aspect-ratio:1}
+.cnl-side span {max-width:85%;font:400 clamp(26px,3.2cqw,40px)/1.1 var(--cpm-font-display);text-transform:uppercase;color:white;background:#0c3561;padding:4px 10px;overflow-wrap:anywhere}
+.cnl-side:last-child span {background:#7d2327}
+.cnl-side span.long-name {font-size:clamp(21px,2.3cqw,32px)}
+.cnl-score {gap:10px;padding-block:16px;font-size:17px}
+.cnl-score>span:first-child {text-transform:uppercase;font-size:16px}
+.cnl-score strong {font:400 clamp(85px,10.7cqw,134px)/1.13 var(--cpm-font-display);white-space:nowrap}
+.cnl-score strong.cnl-wide-score,.cnl-score strong.cnl-hour {font-size:8cqw}
+.cnl-score .cnl-open {display:flex;align-items:center;justify-content:center;gap:9px;background:var(--ink);border-radius:4px;color:white;font-size:16px;min-height:44px;padding-inline:20px;margin-top:4px}
+.cnl-poster:hover .cnl-open {background:var(--blue)}
+.cnl-when {color:var(--muted);font-size:15px}
+.cnl-columns {display:grid;grid-template-columns:minmax(0,664fr) minmax(0,518fr);gap:5.3%;margin:32px 0}
+.cnl-head {min-height:60px;border-bottom:2px solid var(--ink)}
+.cnl-head h2 {font:400 32px/1.3 var(--cpm-font-display);text-transform:uppercase}
+.cnl-head button,.cnl-next {font-size:15px;min-height:44px}
+.cnl-next {margin:14px 0 0 auto}
+.cnl-lists>section+section {margin-top:38px}
+.cnl-lists .cnl-date {font-size:16px;font-weight:700;line-height:36px;color:var(--muted)}
+.cnl-date::first-letter {text-transform:uppercase}
+.cnl-fixture,.cnl-rank {display:grid;align-items:center;border-bottom:1px solid var(--line);width:100%;min-height:72px;font-weight:700;font-size:18px;text-align:center}
+.cnl-fixture {grid-template-columns:minmax(0,1fr) 102px minmax(0,1fr)}
+.cnl-fixture>span,.cnl-rank>span:nth-child(2) {display:flex;align-items:center;gap:9px;text-align:left;overflow-wrap:anywhere}
+.cnl-fixture>span:first-child {justify-content:flex-end;text-align:right}
+.cnl-fixture strong {font:400 23px/1.2 var(--cpm-font-display)}
+.cnl-fixture strong.time,.cnl-fixture small {font:700 18px/1.2 var(--sans)}
+.cnl-fixture small {display:block;font-size:13px}
+.cnl-rank {grid-template-columns:9% 46% repeat(4,1fr);font-weight:500;min-height:74px}
+div.cnl-rank {min-height:43px;font-size:15px;color:var(--muted)}
+.cnl-rank>span:nth-child(2) {font-weight:700}
+.cnl-rank strong {color:var(--blue);font-size:22px}
+@media(hover:hover){button:is(.cnl-fixture,.cnl-rank,.cnl-mark,.cnl-bell):hover {background:var(--ice)}}
+@media(max-width:1023px){
+ .app-root[data-theme=light] {--edge:18px;--cpm-header-height:64px}
+ .app-root .cpm-desktop-nav,.cnl-login>span:not(.cpm-icon) {display:none}
+ .app-root .cpm-header-actions {gap:1px}
+ .app-root .cpm-brand img {width:38px;height:38px}
+ .app-root .cpm-brand-name {font-size:19px}
+ .app-root .cpm-brand {gap:7px}
+ .cpm-header .cpm-header-actions .cnl-login {background:transparent;color:var(--ink);width:44px}
+ .cnl-login .cpm-icon {display:block}
+ .app-root[data-theme] .bottom-nav {display:flex;position:relative;inset:auto;flex:none;align-items:stretch;height:calc(76px + env(safe-area-inset-bottom));padding:0 0 env(safe-area-inset-bottom);background:white;border-top:1px solid var(--ink);z-index:40}
+ .app-root[data-theme] .bottom-nav-item {color:var(--ink);position:relative;flex:1;justify-content:start;gap:3px;padding:11px 0 0}
+ .app-root[data-theme] .bottom-nav-item .ind {background:transparent;height:26px;width:auto}
+ .app-root[data-theme] .bottom-nav-item .label {font:700 13px/22px var(--sans);color:inherit}
+ .app-root[data-theme] .bottom-nav-item.is-active {color:var(--blue)}
+ .bottom-nav-item.is-active::before {content:'';position:absolute;top:0;width:66%;height:4px;background:currentColor}
+ .cnl-columns {grid-template-columns:1fr;gap:24px;margin:12px 0 28px}
+ .cnl-lists>section+section {margin-top:14px}
+ .cnl-league {min-height:58px}
+ .cnl-league .cpm-popover-trigger {font-size:17px}
+ .cnl-head {min-height:46px}
+ .cnl-head h2 {font-size:24px}
+ .cnl-fixture,.cnl-rank {min-height:52px;font-size:15px}
+ .cnl-fixture {grid-template-columns:minmax(0,1fr) 74px minmax(0,1fr)}
+ .cnl-fixture>span,.cnl-rank>span:nth-child(2) {gap:6px}
+ .cnl-fixture strong {font-size:19px}
+ .cnl-fixture strong.time,.cnl-lists .cnl-date {font-size:15px}
+ .cnl-fixture img,.cnl-rank img {width:28px!important;height:28px!important}
+}
+@media(max-width:699px){
+ .app-root .cnl-poster {min-height:clamp(179px,55.9vw,274px);grid-template-columns:26% 48% 26%;
+ background-image:url('/cpm-icons/caderno/flag-left-mobile.svg'),url('/cpm-icons/caderno/flag-right-mobile.svg');background-size:32.6% 100%}
+ .cnl-banner,.cpm-match-scoreboard .cnl-poster {margin-inline:calc(-1 * var(--edge));width:calc(100% + 2 * var(--edge))}
+ .cnl-score {font-size:14px;gap:5px;padding:10px 0}
+ .cnl-score>span:first-child,.cnl-when {font-size:13px}
+ .cnl-score strong {font-size:min(20cqw,92px)}
+ .cnl-score strong.cnl-wide-score,.cnl-score strong.cnl-hour {font-size:12cqw}
+ .cnl-score .cnl-open {font-size:16px;padding-inline:12px;width:min(162px,94%)}
+ .cnl-side img {width:clamp(45px,16cqw,72px)!important}
+ .cnl-side span {font-size:clamp(17px,5.2cqw,23px);padding:3px 4px;max-width:96%}
+ .cnl-side span.long-name {font-size:16px}
+}
+@media(max-width:374px){
+ .app-root[data-theme=light] {--edge:12px}
+ .app-root .cpm-brand-name {font-size:16px}
+ .app-root .cpm-brand img {width:32px;height:32px}
+ .cnl-score .cnl-open {font-size:14px;gap:4px;padding:0}
+}
+
+/* Account and first visit */
+.app-root .cpm-auth {padding:0}
+.cpm-auth .cpm-auth-scaffold {max-width:none;display:grid;grid-template-columns:45% minmax(0,1fr);gap:0}
+.cpm-auth .cpm-auth-brand-panel {display:flex;position:sticky;top:0;height:100dvh;min-height:520px;align-self:start;border-radius:0;padding:clamp(26px,3.33vw,54px);background:#132d40 url('/cpm-icons/caderno/stands-desktop.svg') center/cover no-repeat;color:white}
+.cnl-signature {margin-bottom:8vh}
+.cnl-signature strong {font:400 clamp(42px,5vw,80px)/1.2 var(--cpm-font-display);text-transform:uppercase}
+.cnl-signature p {font-size:clamp(17px,1.6vw,24px);font-weight:700;margin:12px 0}
+.cpm-auth .cpm-auth-form-region {display:flex;flex-direction:column;align-items:center;justify-content:start;padding:clamp(24px,5vh,54px) 10% 44px}
+.cpm-auth .cpm-auth-return {width:min(100%,484px);font-weight:700;color:var(--ink);font-size:17px}
+.cpm-auth .cpm-auth-form {padding:0;max-width:484px;gap:18px;margin-block:auto;background:none}
+.cpm-auth .cpm-auth-form h1 {font:400 56px/1.32 var(--cpm-font-display);text-transform:uppercase;margin:0}
+.cpm-auth-form p {font-size:18px;color:var(--muted);margin:0 0 12px}
+.cpm-auth .cpm-auth-input {border:1px solid var(--muted);background:white;border-radius:5px;min-height:54px}
+.cpm-auth .cpm-auth-input:focus-within {border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.cpm-auth .cpm-auth-input input {font-size:17px;font-weight:500}
+.cpm-auth .cpm-auth-input-icon,.cpm-auth .cpm-auth-eye {color:var(--ink)}
+.cpm-auth .cpm-auth-field label {font-size:16px;font-weight:700}
+.cpm-auth .cpm-auth-content {gap:20px}
+.cpm-auth .cpm-auth-forgot {min-height:44px;font-size:15px;font-weight:700;margin:-18px 0 -10px;color:var(--blue)}
+.cpm-auth .cpm-auth-security:not(.is-pending):empty,.cpm-auth .cpm-auth-security:not(.is-pending):has(>div:only-child:empty) {display:none}
+.cpm-auth .cpm-auth-secondary,.cpm-auth .cpm-auth-primary {border-radius:5px;font-size:17px;font-weight:700;justify-content:center;height:52px;min-height:52px}
+.cpm-auth .cpm-auth-secondary {border:0;color:var(--blue);background:transparent}
+.cpm-auth .cnl-or+.cpm-auth-secondary {background:var(--ice)}
+.cpm-auth-secondary>span:first-child {display:none}
+.cnl-or {display:flex;align-items:center;gap:14px;font-size:15px;font-weight:700;color:var(--muted)}
+.cnl-or:before,.cnl-or:after {content:'';flex:1;height:1px;background:var(--line)}
+.cpm-auth .cpm-auth-steps li {display:block;padding:9px 0;height:auto;text-align:left;border-top:4px solid var(--line);font-weight:700;border-radius:0;background:none;font-size:15px}
+.cpm-auth .cpm-auth-steps li:is(.is-current,:has(~ .is-current)) {border-color:var(--blue)}
+.cpm-auth .cpm-auth-otp-slots span {border:1px solid var(--muted);background:white;border-radius:4px;font-size:24px}
+.cpm-auth .cpm-auth-feedback,.app-root .cpm-account-inline-error {color:var(--error);background:#fbe9e3;border-left:4px solid;border-radius:0}
+.app-root .cpm-cookie-notice {border:0;border-top:3px solid var(--ink);border-radius:0;left:max(var(--edge),calc((100vw - 1248px)/2));width:var(--width);display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:30px;box-shadow:0 -4px 18px #132d400e;max-height:80dvh;overflow:auto}
+.app-root .cpm-cookie-icon {display:none}
+.app-root .cpm-cookie-copy h2 {font:400 30px/1.3 var(--cpm-font-display);text-transform:uppercase}
+.app-root .cpm-cookie-copy p {font-size:17px}
+.app-root .cpm-cookie-choices button {color:var(--blue);font-weight:700;background:var(--ice);border-radius:5px;min-height:48px;font-size:16px}
+.app-root .cpm-cookie-choices button:hover {background:var(--blue);color:white}
+.cnl-themes,.cnl-more {color:var(--ink)}
+.cnl-themes>* {display:flex;align-items:center;width:100%;min-height:64px;gap:16px;border-bottom:1px solid var(--line);font-size:16px;font-weight:700}
+.cnl-themes>* span:last-child {margin-left:auto}
+.cnl-themes button:disabled {color:var(--muted)}
+.app-root[data-surface=more] .scroll {width:100%;max-width:none}
+.cnl-more {width:var(--width);margin:auto;display:grid;grid-template-columns:55fr 38fr;column-gap:6.5%}
+.cnl-more h1 {grid-column:1/-1}
+.cnl-pass,.cnl-menu-row {display:flex;align-items:center;gap:18px;text-align:left;width:100%;font-weight:700;min-height:76px;font-size:18px;overflow-wrap:anywhere}
+.cnl-pass {padding:12px 20px;min-height:110px;background:var(--ink);color:white;text-transform:uppercase;font:400 30px/1.2 var(--cpm-font-display);margin:12px 0}
+.cnl-pass .cpm-icon,.cnl-menu-row .cpm-icon:last-child {margin-left:auto}
+.cnl-menu-row {border-bottom:1px solid var(--line)}
+.cnl-menu-row:hover {color:var(--blue)}
+.cnl-more-art {background:url('/cpm-icons/caderno/stands-desktop.svg') center/cover;min-height:580px}
+@media(max-width:1023px){
+ .cpm-auth .cpm-auth-scaffold {display:flex;gap:0;flex-direction:column}
+ .cpm-auth .cpm-auth-brand-panel,.cpm-auth .cpm-auth-return,.cnl-more-art {display:none}
+ .cpm-auth .cpm-auth-compact-header {display:flex;align-items:center;justify-content:space-between;min-height:64px;height:64px;background:white;border-radius:0;padding:0 var(--edge)}
+ .cpm-auth .cpm-auth-compact-brand {display:flex;align-items:center;gap:8px;font:400 19px/1.3 var(--cpm-font-display);text-transform:uppercase}
+ .cpm-auth-compact-header .cpm-auth-compact-brand img {width:38px;height:38px}
+ .cpm-auth .cpm-auth-back {background:none;color:var(--ink)}
+ .cpm-auth .cpm-auth-form-region {padding:0 0 34px}
+ .cpm-auth-form-region:before {content:'';display:block;width:100%;height:min(36.41vw,180px);background:url('/cpm-icons/caderno/stands-mobile.svg') center/cover}
+ .cpm-auth .cpm-auth-form {margin:0 auto;padding:22px;gap:15px;max-width:530px}
+ .cpm-auth .cpm-auth-form h1 {font-size:clamp(32px,9vw,40px)}
+ .cpm-auth-form p {font-size:16px;margin:0 0 6px}
+ .app-root .cpm-cookie-notice {--cpm-cookie-bottom:76px;bottom:calc(76px + env(safe-area-inset-bottom));width:100%;max-width:none;left:0;flex-direction:column;align-items:stretch;padding:18px;gap:10px;max-height:calc(100dvh - 146px)}
+ .app-root:is([data-auth-flow=true],[data-surface=admin]) .cpm-cookie-notice {bottom:env(safe-area-inset-bottom);--cpm-cookie-bottom:0px}
+ .app-root .cpm-cookie-controls {flex-direction:column;align-items:stretch;gap:8px}
+ .app-root .cpm-cookie-terms {justify-content:start;padding:0;color:var(--blue)}
+ .app-root .cpm-cookie-choices {display:grid;grid-template-columns:1fr 1fr}
+ .cnl-more {display:block}
+ .cnl-pass {min-height:76px;font-size:23px;padding:8px 14px}
+ .cnl-menu-row {min-height:61px;font-size:16px}
+}
+
+/* Common type, dividers and navigation */
+.app-root .scroll :is(h1,h2,h3,.section-title,.top-title,.bar-title,.cpm-match-id) {font-family:var(--cpm-font-display);text-transform:uppercase;font-weight:400;letter-spacing:0;line-height:1.28}
+.app-root .scroll :is(.cnl-more,.cpm-games,.cpm-classification,.cpm-account-screen,.cpm-library,.cpm-search,.cpm-editorial-list,.cnl-admin) h1,
+.app-root .scroll .cpm-match-id {font-size:clamp(38px,4vw,56px);color:var(--ink);margin:0}
+.app-root .scroll .cnl-head h2 {font-size:32px}
+.app-root .scroll .cnl-more h1,.app-root .scroll .cpm-games>h1 {display:flex;align-items:center;min-height:112px}
+.app-root .scroll :is(.cpm-account-section-title,.cpm-library-section>h2,.cpm-search-group-heading,.cpm-club-heading,.cpm-editorial-rows>h2,.cpm-match-section-heading) {border-bottom:2px solid var(--ink);padding:0 0 8px;margin:0}
+.app-root .scroll :is(.cpm-account-section-title,.cpm-library-section,.cpm-search-group-heading,.cpm-club-heading,.cpm-match-section-heading) h2,
+.app-root .scroll .cpm-editorial-rows>h2 {font-size:28px}
+.app-root .scroll :is(.cpm-games-tabs,.cpm-classification-tabs,.cpm-match-tabs,.cpm-club-tabs,.cpm-editorial-categories,.cpm-library-filters,.cpm-search-categories) {
+ display:flex;align-items:stretch;gap:0;background:none;padding:0;border-radius:0;min-height:52px;height:auto;box-shadow:inset 0 -1px var(--line);overflow-x:auto;scrollbar-width:none
+}
+.app-root .scroll :is(.cpm-games-tabs,.cpm-classification-tabs,.cpm-match-tabs,.cpm-club-tabs,.cpm-editorial-categories,.cpm-library-filters,.cpm-search-categories)>button {
+ display:flex;flex:1 0 auto;align-items:center;justify-content:center;min-height:52px;height:auto;gap:6px;color:var(--muted);font-size:16px;line-height:1.3;font-weight:700;padding:6px 10px;background:transparent;border:0;border-radius:0;outline-offset:-3px
+}
+.app-root .scroll :is(.cpm-games-tabs,.cpm-classification-tabs,.cpm-match-tabs,.cpm-club-tabs,.cpm-editorial-categories,.cpm-library-filters,.cpm-search-categories)>button:is(.is-selected,.is-active,[aria-pressed=true],[aria-selected=true]) {color:var(--blue);box-shadow:inset 0 -4px var(--blue)}
+.app-root .scroll :is(.cpm-games-tab-icon,.cpm-games-count,.cpm-editorial-selector,.cpm-editorial-title>.cpm-icon,.cpm-editorial-categories small,.cpm-account-section-title>.cpm-icon),
+.app-root .scroll :is(.cpm-classification-tabs,.cpm-match-tabs,.cpm-club-tabs,.cpm-editorial-categories,.cpm-library-filters,.cpm-search-categories) button .cpm-icon {display:none}
+.app-root .cpm-games-tab-label {font:inherit;color:inherit}
+.app-root .scroll :is(.cpm-games,.cpm-classification-inner,.cpm-match,.cpm-club,.cpm-library,.cpm-editorial-list,.cpm-search-content,.cpm-account-content) {width:var(--width);max-width:1248px;padding:0 0 42px;margin-inline:auto;gap:22px}
+.app-root .scroll .cpm-games {display:block}
+.cpm-games .cnl-league {min-height:48px;margin-bottom:12px}
+.app-root .cpm-games-panel {margin-top:28px}
+.cnl-day {display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:8px 16px;min-height:52px;font-weight:700}
+.cnl-day h2 {font-size:24px;margin:0}
+.app-root .cpm-games-group,.app-root .cpm-games-matches {display:block;padding:0;background:none;border:0}
+.cpm-games-group+.cpm-games-group {margin-top:32px}
+.app-root .cnl-fixture {text-decoration:none;color:var(--ink)}
+.app-root .cnl-fixture:hover {background:var(--ice)}
+.app-root .cpm-classification-page-context,.app-root .cpm-account-page-actions,.app-root .cpm-editorial-title,.app-root .cpm-library-heading,.app-root .cpm-search-heading {min-height:92px}
+.app-root .cpm-classification-selector .cpm-popover-trigger {background:transparent;border-radius:0;padding:0}
+.app-root .cpm-classification-tabs {max-width:650px}
+.app-root .cpm-classification-context {background:none;padding:0;min-height:36px}
+.app-root .cpm-league-wide,.app-root .cpm-league-compact {gap:0;background:none;padding:0}
+.app-root .cpm-league-head,.app-root .cpm-league-row,.app-root .cpm-league-compact-row,.app-root .cpm-scorer-item {border:0;box-shadow:none;border-radius:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink)}
+.app-root .cpm-league-row:nth-child(2),.app-root .cpm-league-compact-row:nth-child(2) {background:var(--ice)}
+.app-root .cpm-league-position>span {background:transparent;color:inherit}
+.app-root .cpm-league-compact-row {display:block;padding:0;min-height:0}
+.app-root .cpm-league-compact-main,.app-root .cpm-league-compact-head {display:grid;align-items:center;grid-template-columns:8% 10% 38% 44%;gap:0;min-height:58px;text-align:center;padding:0}
+.app-root .cpm-league-compact-head {grid-template-columns:8% 48% repeat(4,11%);min-height:46px;border-bottom:2px solid var(--ink);font:700 14px var(--sans);color:var(--muted)}
+.cpm-league-compact-head>span:nth-child(2) {text-align:left;padding-left:5px}
+.app-root .cpm-league-compact-main img {width:28px!important;height:28px!important;margin:auto}
+.app-root .cpm-league-name {min-height:44px;overflow-wrap:anywhere;font-weight:700}
+.app-root .cpm-league-compact-main .cpm-league-name {font-size:15px;padding-left:5px}
+.cnl-stat-toggle {display:grid;grid-template-columns:repeat(4,1fr);align-items:center;min-height:52px;font-size:15px}
+.cnl-stat-toggle b {font-size:18px;color:var(--blue)}
+.cpm-league-expanded-stats>.cpm-classification-form {grid-column:1/-1}
+.app-root .cpm-match-scoreboard {display:block;background:none;border-radius:0;overflow:visible;padding:0}
+.app-root .cpm-match-scoreboard .cpm-match-competition,.app-root .cpm-match-scoreboard .cpm-match-divider,.app-root .cpm-match-scoreboard .cpm-match-metadata {display:none}
+.cpm-match-scoreboard .cnl-side {text-decoration:none}
+.app-root .cpm-match-toolbar {min-height:85px}
+.app-root .cpm-match-back,.app-root .cpm-match-icon-action {background:transparent;color:var(--ink)}
+.app-root .cpm-club-identity {border-radius:0;padding:0;background:none}
+.app-root .cpm-club-name {display:flex;gap:clamp(24px,8vw,110px);align-items:center;justify-content:start;padding:20px 7%;min-height:164px;background:var(--ink) url('/cpm-icons/caderno/flag-left.svg') left center/34% 100% no-repeat;color:white}
+.app-root .cpm-club-name h1 {font-size:clamp(33px,4vw,56px);color:white;overflow-wrap:anywhere}
+.app-root .cpm-club-colors span {color:white}
+.app-root .cpm-club-toolbar,.app-root .cpm-club-action {background:none;color:var(--ink)}
+.app-root .scroll :is(.cpm-club-campaign,.cpm-club-metrics,.cpm-club-player,.cpm-club-next,.cpm-club-fixture,.cpm-match-goal-groups,.cpm-match-past,.cpm-match-round,.cpm-match-round-fixture,.cpm-match-primary,.cpm-search-result,.cpm-search-direct,.cpm-library-tile,.cpm-library-row,.cpm-library-notice-row,.cpm-account-card,.cpm-account-profile-form,.cpm-account-pref-row,.cpm-account-row,.cpm-editorial-row,.cpm-editorial-lead,.cpm-editorial-state,.cpm-games-state,.cpm-search-rows,.cpm-library-rows) {border-radius:0;background:transparent;box-shadow:none}
+.app-root .scroll :is(.cpm-club-player,.cpm-club-fixture,.cpm-match-past,.cpm-search-result,.cpm-library-row,.cpm-library-notice-row,.cpm-account-pref-row,.cpm-account-row,.cpm-editorial-row) {border-bottom:1px solid var(--line);padding-inline:0}
+.app-root .scroll :is(.cpm-account-icon-zone,.cpm-library-resource-icon,.cpm-search-direct-icon) {background:none;color:var(--ink)}
+.app-root .cpm-settings-switch[aria-checked=true] {background:var(--blue)}
+.app-root .cpm-account-identity {border-left:8px solid #ffd162;background:var(--ink);color:white;border-radius:0}
+.app-root .cpm-account-identity :is(strong,small,p) {color:white}
+.app-root .cpm-account-identity .cpm-account-avatar {background:#ffd162;color:var(--ink)}
+.app-root .cpm-editorial-lead {padding:0;flex-direction:column;gap:14px}
+.app-root .cpm-editorial-lead-copy {padding:0}
+.app-root .cpm-editorial-cover,.cnl-cover {width:100%;height:auto;aspect-ratio:2;border-radius:0}
+.cnl-cover {background:url('/cpm-icons/caderno/stands-mobile.svg') center/cover no-repeat}
+.app-root .cpm-editorial-meta {color:var(--blue);font-weight:700}
+.app-root .cpm-editorial-rows {gap:0}
+@media(min-width:1024px){
+ .app-root .scroll .cpm-match-tabs {display:none}
+ .app-root .cpm-editorial-list:not(.is-loading) {display:grid;grid-template-columns:1.65fr 1fr;column-gap:5%;align-content:start}
+ .app-root .cpm-editorial-list>:is(.cpm-editorial-title,.cpm-editorial-categories,.cpm-editorial-state) {grid-column:1/-1}
+ .app-root .cpm-editorial-categories {width:min(100%,645px)}
+ .app-root .cpm-editorial-list .cpm-editorial-lead {display:flex;align-items:stretch}
+ .app-root .cpm-editorial-lead h2 {font-size:48px}
+}
+@media(max-width:1023px){
+ .app-root .scroll :is(.cnl-more,.cpm-games,.cpm-classification,.cpm-account-screen,.cpm-library,.cpm-search,.cpm-editorial-list,.cnl-admin) h1,
+ .app-root .scroll .cpm-match-id {font-size:33px}
+ .app-root .scroll :is(.cnl-more h1,.cpm-games>h1,.cpm-classification-page-context,.cpm-account-page-actions,.cpm-editorial-title,.cpm-library-heading,.cpm-search-heading,.cpm-match-toolbar) {min-height:67px}
+ .app-root .scroll :is(.cpm-games,.cpm-classification-inner,.cpm-match,.cpm-club,.cpm-library,.cpm-editorial-list,.cpm-search-content,.cpm-account-content) {gap:14px}
+ .app-root .scroll :is(.cpm-games-tabs,.cpm-classification-tabs,.cpm-match-tabs,.cpm-club-tabs,.cpm-editorial-categories,.cpm-library-filters,.cpm-search-categories)>button {font-size:15px;padding:5px}
+ .app-root .scroll .cpm-editorial-categories>button {font-size:clamp(12px,3.6vw,15px);padding-inline:3px}
+ .app-root .scroll .cnl-head h2 {font-size:24px}
+ .app-root .cpm-editorial-lead h2 {font-size:28px}
+ .app-root .cpm-editorial-lead-copy p {display:none}
+ .app-root .cpm-club-name {min-height:126px;gap:14%;padding-inline:6%;background-image:url('/cpm-icons/caderno/flag-left-mobile.svg')}
+ .app-root .cpm-club-colors {display:none}
+ .cnl-day {min-height:48px;padding:8px 14px;font-size:14px}
+ .cnl-day h2 {font-size:20px}
+ .app-root .cpm-account-page-actions .cpm-button {font-size:0;gap:0;width:44px;padding:0;background:transparent;color:var(--ink)}
+ .app-root .cpm-account-layout {gap:24px}
+}
+
+/* Administration */
+.app-root[data-surface=admin] {--r-lg:5px;--r-md:5px;--r-xl:5px;--r-sm:4px;--r-full:5px}
+.app-root[data-surface=admin] .scroll {width:100%;max-width:none;padding-bottom:0}
+.cnl-admin {display:grid;grid-template-columns:clamp(228px,20vw,288px) minmax(0,1fr);min-height:100%}
+.cnl-staff {position:sticky;z-index:41;top:0;align-self:start;background:white;height:100dvh;border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:auto}
+.cnl-staff-links {margin:32px 0 auto}
+.cnl-staff button {display:flex;align-items:center;width:100%;min-height:62px;gap:20px;padding:0 28px;line-height:1.32;font-size:17px;font-weight:700;text-align:left;overflow-wrap:anywhere}
+.cnl-staff button:hover,.cnl-staff button[aria-current] {box-shadow:inset 6px 0 var(--blue);color:var(--blue)}
+.cnl-staff .cnl-staff-logo {font:400 24px var(--cpm-font-display);text-transform:uppercase;min-height:105px;padding:0;gap:12px;margin:0 25px;width:auto;border-bottom:2px solid var(--ink)}
+.cnl-staff-profile {border-top:1px solid var(--line)}
+.cnl-staff .cnl-staff-menu {display:none}
+.cnl-staff-main {min-width:0;padding:44px clamp(32px,4.45vw,64px) 90px;max-width:1350px;width:100%;margin-inline:auto;align-self:start}
+.cnl-admin-title {display:flex;align-items:center;gap:10px;margin-bottom:46px}
+.cnl-admin-title>span {margin-left:auto;font-weight:700;color:var(--muted)}
+.cnl-admin-title button {height:44px;width:44px;display:grid;place-content:center}
+.cnl-season {display:flex;align-items:center;min-height:169px;width:100%;background:var(--ink) url('/cpm-icons/caderno/flag-left.svg') left center/auto 100% no-repeat;padding:12px 18px 12px 45%;color:white;text-align:left;overflow-wrap:anywhere}
+.cnl-season strong {display:block;font:400 48px/1.25 var(--cpm-font-display);text-transform:uppercase}
+.cnl-season small {display:block;margin-top:12px;font-size:19px;font-weight:700}
+.cnl-management {display:grid;grid-template-columns:1.35fr 1fr;gap:6%;margin-top:46px}
+.cnl-management h2,.cnl-preview h2 {font-size:28px;border-bottom:2px solid var(--ink);margin:0;padding-bottom:10px}
+.cnl-management .cnl-menu-row {min-height:86px}
+.cnl-management small {display:block;font-weight:500;color:var(--muted);font-size:15px}
+.cnl-shortcuts,.cnl-preview {display:flex;flex-direction:column;gap:16px;overflow-wrap:anywhere}
+.cnl-shortcuts h2 {margin-bottom:16px}
+.cnl-preview {max-width:680px}
+.cnl-preview h3 {font-size:36px}
+.cnl-preview p {white-space:pre-wrap}
+.app-root[data-surface=admin] :is(.btn,.fab) {border-radius:5px;box-shadow:none;min-height:44px;font:700 16px/1.3 var(--sans)}
+.app-root[data-surface=admin] :is(.fab,.btn-primary) {background:var(--ink);color:white}
+.app-root[data-surface=admin] .fab {bottom:calc(20px + env(safe-area-inset-bottom));right:var(--edge)}
+.app-root[data-surface=admin] .btn-tonal {background:var(--ice);color:var(--blue)}
+.app-root[data-surface=admin] .cnl-shortcuts .btn {min-height:52px}
+.app-root[data-surface=admin] :is(.btn-primary,.fab):hover {background:var(--blue)}
+.app-root[data-surface=admin] .input {border:1px solid var(--muted);min-height:52px;border-radius:5px;background:white;color:var(--ink);font:500 16px var(--sans)}
+.app-root[data-surface=admin] .input:focus {outline:2px solid var(--blue)}
+.app-root[data-surface=admin] .field-label,.cnl-admin label {font:700 15px var(--sans);color:var(--ink)}
+.cnl-admin .card-filled {border-radius:0;box-shadow:none;border-block-end:1px solid var(--line)}
+.cnl-admin .cnl-capacity {display:block;width:100%;height:9px;accent-color:var(--blue);margin:10px 0}
+.cnl-score-editor {background:var(--ink);color:white;margin-bottom:10px;padding:16px 8px}
+.cnl-score-editor img {margin:auto}
+.cnl-goal-input {display:grid;justify-content:center;grid-template-columns:repeat(2,46px);gap:8px}
+.cnl-goal-input button {display:grid;place-items:center;color:var(--ink);background:white;border-radius:4px;height:46px}
+.cnl-goal-input input {grid-column:1/-1;appearance:textfield;width:100%;text-align:center;background:none;font:400 48px/1.2 var(--cpm-font-display);color:white}
+.cnl-goal-input input::-webkit-inner-spin-button {appearance:none}
+.cnl-goal-input :focus-visible {outline-color:#ffd162}
+.cnl-account-menu .cpm-account-row {min-height:63px;font-size:17px}
+.cpm-account-layout.is-overview .cpm-account-identity {display:flex}
+.cpm-account-rail:empty {display:none}
+@media(max-width:1023px){
+ .cnl-admin {display:block}
+ .cnl-staff {height:66px;flex-direction:row;align-items:center;overflow:visible;border-bottom:1px solid var(--line);padding-inline:var(--edge)}
+ .cnl-staff .cnl-staff-logo {min-height:64px;margin:0 auto 0 0;font-size:20px;border-bottom:0;gap:10px}
+ .cnl-staff-logo img {width:38px;height:38px}
+ .cnl-staff-links,.cnl-staff button.cnl-staff-exit,.cnl-staff-profile>span:last-child {display:none}
+ .cnl-staff .cnl-staff-menu {display:block}
+ .cnl-staff .cpm-popover-panel {right:0;left:auto;max-height:calc(100dvh - 90px);overflow:auto}
+ .cnl-staff .cpm-popover-panel button {height:50px;min-height:50px;padding:0 14px}
+ .cnl-staff .cpm-popover-trigger,.cnl-staff .cnl-staff-profile {width:46px;min-height:46px;padding:0;justify-content:center;border:0}
+ .cnl-staff-main {padding:0 var(--edge) 102px}
+ .cnl-admin-title {min-height:84px;margin-bottom:0}
+ .cnl-admin-title>span,.cnl-shortcuts h2 {display:none}
+ .cnl-season {min-height:116px;padding-left:42%}
+ .cnl-season strong {font-size:32px}
+ .cnl-season small {font-size:15px}
+ .cnl-management {display:block;margin-top:24px}
+ .cnl-management h2 {font-size:22px}
+ .cnl-management .cnl-menu-row {min-height:69px}
+ .cnl-shortcuts {margin-top:28px}
+ .cnl-staff-main>div:not(.cnl-admin-title,.cnl-management) {padding-inline:0!important}
+}
+@media(max-width:375px){
+ .cnl-fixture,.cnl-fixture strong.time {font-size:14px}
+ .cnl-head h2,.app-root .scroll .cnl-head h2 {font-size:21px}
+ .cnl-stat-toggle,.app-root .cpm-league-compact-main .cpm-league-name {font-size:13px}
+}
+
+/* Desktop pairs and compact utility screens */
+.app-root .cnl-pass {font-family:var(--cpm-font-display)}
+.app-root .cpm-account-screen {padding:0}
+.app-root .cpm-account-page-actions button:first-child {background:none;color:var(--ink)}
+.app-root .cpm-account-row-copy>span:first-child,.app-root .cpm-account-pref-row .cpm-account-row-copy>span:first-child {font-weight:700;font-size:16px;line-height:1.35}
+.app-root .cpm-account-delete-row .cpm-account-row {color:var(--error)}
+.app-root .cpm-account-dialog {border-radius:0;border-top:5px solid var(--blue)}
+.app-root .cpm-account-dialog:has(.cpm-account-delete-action) {border-color:var(--error)}
+.app-root .cpm-account-dialog h2 {font:400 32px/1.3 var(--cpm-font-display);text-transform:uppercase}
+.app-root .scroll .cpm-library-feedback {background:none;border-radius:0;padding-inline:0}
+.app-root .cpm-search-input:focus {outline:none}
+.app-root .cpm-search-field:focus-within {outline:2px solid var(--blue)}
+.app-root .cpm-search-field,.app-root .cpm-account-nick,.app-root .cpm-account-readonly {border:1px solid var(--muted);border-radius:5px}
+.app-root .cpm-auth-input-icon {background:transparent;border:0}
+.cnl-restricted {display:grid;gap:14px;max-width:530px;width:calc(100% - 36px);margin:10vh auto 0;padding:32px 24px;border-top:5px solid var(--blue);background:white}
+.app-root .cnl-restricted h3 {font-size:32px!important;font-weight:400!important}
+.cnl-restricted .empty-icon {margin:0}
+.cnl-restricted .empty-icon svg {width:30px;height:30px}
+.cnl-page-title,.cnl-faq {display:flex;align-items:center;gap:8px;margin:20px var(--edge);font-size:clamp(32px,5vw,52px)}
+.cnl-faq {font-size:24px;border-bottom:2px solid var(--ink);padding:8px 0;margin:0 16px}
+.cnl-questions .tap {min-height:62px;padding-inline:0!important}
+.cnl-questions .tap>div>span:first-child {font:700 16px var(--sans)!important}
+.cnl-questions .tap p {font-size:16px!important}
+.cnl-switch .cnl-next {display:none}
+.app-root .cnl-club-admin {background:none!important;border-radius:0!important;border-bottom:1px solid var(--line);padding:8px 0!important;min-height:68px}
+.cnl-club-admin .icon-btn {width:44px!important;height:44px!important}
+.cnl-goal-input button:disabled {opacity:.6}
+.app-root .cpm-auth-input input:focus-visible {outline:0}
+.app-root .scroll .cpm-games-group-heading {padding:0}
+.app-root .cnl-home .cpm-section-heading {display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink)}
+.app-root .cnl-home .cpm-section-heading h2 {font-size:26px}
+.app-root .cnl-home .cpm-news-item {border-radius:0;border-bottom:1px solid var(--line);background:none}
+.app-root .scroll :is(.cpm-account-section-title,.cpm-club-heading,.cpm-search-group-heading)>.cpm-icon {display:none}
+@media(min-width:1024px){
+ .cnl-switch {display:flex;align-items:center;justify-content:space-between}
+ .cnl-switch .cnl-next {display:flex;margin:0}
+ .cnl-switch [role=tablist] {width:49%}
+ .app-root .cpm-games-panel {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:42px 5%}
+ .app-root .cpm-games-panel .cpm-games-group {margin:0}
+ .app-root .cpm-games-panel .cpm-games-state {grid-column:1/-1}
+ .app-root .cpm-classification-page-context {display:flex;flex-direction:column;align-items:start;gap:16px;padding-top:20px}
+ .app-root .cpm-classification-controls {width:100%;justify-content:space-between}
+ .app-root .cpm-classification-selector .cpm-popover-trigger>span:nth-child(2) {display:flex;align-items:center;gap:8px}
+ .app-root .cpm-classification-selector b {font-size:19px}
+ .app-root .cpm-classification-selector small {font-size:17px}
+ .app-root .cpm-league-row,.app-root .cpm-league-row .cpm-league-name {font-size:17px}
+ .app-root .cpm-league-head {font-size:15px;border-bottom:2px solid var(--ink)}
+ .app-root .cpm-league-points {color:var(--blue)}
+ .app-root .cpm-account-layout {grid-template-columns:1.2fr 1fr;gap:8%}
+ .app-root .cpm-account-layout .cpm-account-rail {grid-column:2;grid-row:1}
+ .app-root .cpm-account-layout .cpm-account-main {grid-column:1;grid-row:1}
+ .app-root .cpm-account-layout:not(.is-overview):has(.cpm-account-appearance) {display:block}
+ .app-root .cpm-account-layout:has(.cpm-account-appearance) .cpm-account-rail {display:none}
+ .app-root .cpm-account-main:has(.cpm-account-appearance) {display:grid;grid-template-columns:1.36fr 1fr;gap:40px 6%}
+ .app-root .cpm-account-notifications {grid-row:span 2}
+ .app-root .cpm-account-identity {min-height:167px;padding:24px}
+ .app-root .cpm-account-identity strong {font-size:28px;line-height:1.3}
+ .app-root .cpm-account-identity small {font-size:17px;line-height:1.4}
+ .app-root .cnl-account-menu .cpm-account-row {min-height:78px}
+}
+@media(max-width:1023px){
+ .app-root .cpm-games-group+.cpm-games-group {margin-top:32px}
+ .app-root .cpm-games-panel {gap:0}
+ .app-root .cpm-account-rail:not(:has(.cpm-account-identity)) {display:none}
+ .app-root .scroll .cpm-account-content {padding-top:4px}
+ .app-root .cnl-menu-row {font-size:16px}
+}
+@media(max-width:380px){
+ .app-root .cpm-league-compact-main img {width:24px!important;height:24px!important}
+ .cnl-head button {gap:4px}
+ .app-root .cpm-header-actions {gap:0}
+ .cnl-mark {flex:none}
+ .cnl-league .cpm-popover-trigger {gap:6px}
+ .cnl-side span.long-name {font-size:14px}
+ .cnl-admin-title h1 {overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+ .app-root *,.app-root *::before,.app-root *::after {animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+.app-root .cpm-league-expanded-stats {padding:12px}
+.app-root .cpm-league-expanded-stats>.cpm-classification-form {flex-direction:row;gap:6px}
+.app-root .cpm-league-expanded-stats small {font-size:13px;line-height:1.35}
+.app-root .cpm-auth-input:has(input[aria-invalid=true]) {border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+.app-root .cpm-auth-field-error {font-size:14px;color:var(--error)}
+.app-root .cpm-auth-otp {border:0;border-radius:4px;padding:0}
+.app-root .cpm-auth-otp-slots {gap:5px;background:var(--paper)}
+.cpm-auth-otp-slots span:nth-child(4) {margin-right:7px}
+.cnl-otp-help {font-size:15px;color:var(--muted)}
+.cnl-club-title {font:400 32px/1.3 var(--cpm-font-display);text-transform:uppercase}
+.cpm-club-toolbar .cnl-club-title {flex:1;text-align:left}
+.app-root .cpm-editorial-article h1 {font-size:clamp(28px,4vw,50px)}
+.app-root .cpm-editorial-article .cpm-editorial-prose {font:500 18px/1.62 var(--sans)}
+.app-root .scroll .cnl-head h2 {overflow-wrap:anywhere}
+.app-root .cnl-staff .cnl-staff-menu .cpm-popover-panel {text-transform:none}
+.app-root .cpm-competition-selector .cpm-popover-trigger {width:fit-content;max-width:100%}
+.app-root .cpm-auth-field input {font-size:16px}
+@media(max-width:699px) {
+ .cpm-club-summary .cpm-club-rail {order:-1}
+ .cpm-club-summary .cpm-club-rail .cpm-club-metrics {margin-inline:0}
+ .app-root .cpm-club-summary .cpm-club-selector {padding:0;background:transparent}
+ .app-root .cpm-editorial-article .cpm-editorial-prose {font-size:17px}
+ .app-root .cnl-season {background-size:36% 100%}
+}

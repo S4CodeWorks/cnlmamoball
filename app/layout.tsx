@@ -7,6 +7,9 @@ import './cpm-feedback.css';
 import './cpm-news.css';
 import './cpm-club.css';
 import './cpm-settings.css';
+import '@fontsource/anton/latin-400.css';
+import '@fontsource-variable/dm-sans/index.css';
+import './caderno.css';
 
 const description = `Acompanhe jogos, resultados, classificação e notícias da ${ORGANIZATION_NAME}.`;
 
@@ -21,12 +24,6 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
-      <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400;500;600&display=swap"
-          rel="stylesheet"
-        />
-      </head>
       <body style={{ margin: 0, background: '#0a0c08' }}>
         {children}
       </body>

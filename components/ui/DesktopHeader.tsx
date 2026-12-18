@@ -2,30 +2,24 @@
 import Image from 'next/image';
 import { useApp } from '@/contexts/AppContext';
 import { useAuth } from '@/contexts/AuthContext';
-import { BRAND_MARK, ORGANIZATION_NAME, SITE_NAME } from '@/lib/brand';
+import { useLibrary } from '@/contexts/LibraryContext';
+import { resolveActive } from '@/lib/navConfig';
+import { HEADER_CREST, SITE_NAME } from '@/lib/brand';
 import { CpmIcon, CpmMenuItem, CpmPopover } from './CpmUi';
 import type { Page } from '@/lib/types';
 interface Props { page: Page; param: string|number|null; onTab:(id:string)=>void; onNav:(page:string,param?:string|number|null)=>void; }
 const nav=[{id:'home',label:'Início'},{id:'jogos',label:'Jogos'},{id:'tournaments',label:'Classificação'},{id:'news',label:'Notícias'}];
 export function DesktopHeader({page,onTab,onNav}:Props) {
- const {resolvedTheme,setTheme,showToast}=useApp();
+ const {showToast}=useApp();
  const {isLoggedIn,isStaff,profile,user,signOut}=useAuth();
  const nick=profile?.nick||user?.email?.split('@')[0]||'Minha conta';
- const active=page==='match'?'jogos':page==='article'?'news':page;
+ const active=resolveActive(page);
+ const {items,reads}=useLibrary();
+ const unread=items.some(n=>!reads.has(n.id));
  const go=(target:string,close:()=>void)=>{close();onNav(target);};
- const links=(close:()=>void)=><>
-  <div className="cpm-menu-links">
-   <CpmMenuItem icon="bookmark" onClick={()=>go('saved',close)}>Salvos</CpmMenuItem>
-  <CpmMenuItem icon="authBell" onClick={()=>go('notices',close)}>Avisos</CpmMenuItem>
-   <CpmMenuItem icon="rules" onClick={()=>go('rules',close)}>Regulamento</CpmMenuItem>
-   <CpmMenuItem icon="support" onClick={()=>go('support',close)}>Suporte</CpmMenuItem>
-   <CpmMenuItem icon="settings" onClick={()=>go('settings',close)}>Configurações</CpmMenuItem>
-  </div>
-  <div className="cpm-theme-footer"><button type="button" role="menuitem" onClick={()=>{setTheme(resolvedTheme==='dark'?'light':'dark');close();}}><CpmIcon name={resolvedTheme==='dark'?'sun':'moon'}/><span>{resolvedTheme==='dark'?'Tema claro':'Tema escuro'}</span></button></div>
- </>;
  const account=(close:()=>void)=><>
   <p className="cpm-account-name">{nick}</p>
-  <CpmMenuItem icon="user" onClick={()=>go('profile',close)}>Meu perfil</CpmMenuItem>
+  <CpmMenuItem icon="user" onClick={()=>go('profile',close)}>Minha conta</CpmMenuItem>
   <CpmMenuItem icon="bookmark" onClick={()=>go('saved',close)}>Salvos</CpmMenuItem>
   <CpmMenuItem icon="authBell" onClick={()=>go('notices',close)}>Avisos</CpmMenuItem>
   <CpmMenuItem icon="settings" onClick={()=>go('settings',close)}>Configurações</CpmMenuItem>
@@ -36,17 +30,14 @@ export function DesktopHeader({page,onTab,onNav}:Props) {
   <a className="cpm-skip" href="#cpm-main">Pular para o conteúdo</a>
   <div className="cpm-header-inner">
    <button type="button" className="cpm-brand" aria-label={`${SITE_NAME} — início`} onClick={()=>onTab('home')}>
-    <Image unoptimized src={BRAND_MARK} alt="" width={72} height={72}/>
-    <span className="cpm-brand-copy"><span className="cpm-brand-name">{SITE_NAME}</span><span className="cpm-brand-league">{ORGANIZATION_NAME}</span></span>
+    <Image unoptimized src={HEADER_CREST} alt="" width={44} height={44} priority/>
+    <span className="cpm-brand-copy"><span className="cpm-brand-name">{SITE_NAME}</span></span>
    </button>
-   <nav className="cpm-desktop-nav" aria-label="Navegação principal">{nav.map(item=><button key={item.id} type="button" className={'cpm-nav-item'+(active===item.id?' is-active':'')} aria-current={active===item.id?'page':undefined} onClick={()=>onTab(item.id)}>{item.label}</button>)}<CpmPopover label="Mais opções" className="cpm-more" trigger={<><span>Mais</span><CpmIcon name="chevron"/></>}>{links}</CpmPopover></nav>
+   <nav className="cpm-desktop-nav" aria-label="Navegação principal">{nav.map(item=><button key={item.id} type="button" className={'cpm-nav-item'+(active===item.id?' is-active':'')} aria-current={active===item.id?'page':undefined} onClick={()=>onTab(item.id)}>{item.label}</button>)}<button type="button" className={'cpm-nav-item'+(active==='more'?' is-active':'')} onClick={()=>onTab('more')}>Mais</button></nav>
    <div className="cpm-header-actions">
-    <button type="button" className="cpm-header-search" aria-label="Buscar" onClick={()=>onNav('search')}><CpmIcon name="search"/><span>Buscar</span></button>
-    <div className="cpm-desktop-account">{isLoggedIn?<CpmPopover label="Menu da conta" className="cpm-account" trigger={<><CpmIcon name="user"/><span className="cpm-account-label">Minha conta</span><CpmIcon name="chevron"/></>}>{account}</CpmPopover>:<button type="button" className="cpm-button cpm-button-primary" onClick={()=>onNav('login')}>Entrar</button>}</div>
-    <CpmPopover label="Abrir navegação" className="cpm-mobile-menu" trigger={<CpmIcon name="menu"/>}>{close=><>
-     <div className="cpm-mobile-links">{nav.map(item=><button type="button" role="menuitem" key={item.id} aria-current={active===item.id?'page':undefined} onClick={()=>{close();onTab(item.id);}}>{item.label}</button>)}</div>
-     {links(close)}<div className="cpm-mobile-account">{isLoggedIn?account(close):<CpmMenuItem icon="user" onClick={()=>go('login',close)}>Entrar na conta</CpmMenuItem>}</div>
-    </>}</CpmPopover>
+    <button type="button" className="cpm-header-search" aria-label="Buscar" onClick={()=>onNav('search')}><CpmIcon name="search"/></button>
+    <button className="cnl-bell" type="button" aria-label={unread?'Avisos não lidos':'Avisos'} onClick={()=>onNav('notices')}><CpmIcon name="authBell"/>{unread&&<i/>}</button>
+    {isLoggedIn?<CpmPopover label="Menu da conta" className="cpm-account" trigger={<CpmIcon name="user"/>}>{account}</CpmPopover>:<button type="button" className="cnl-login" aria-label="Entrar" onClick={()=>onNav('login')}><CpmIcon name="user"/><span>Entrar</span></button>}
    </div>
   </div>
  </header>;

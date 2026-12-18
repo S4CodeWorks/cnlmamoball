@@ -107,18 +107,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const [systemDark, setSystemDark] = useState(false);
-
-  useEffect(() => {
-    queueMicrotask(()=>setSystemDark(window.matchMedia('(prefers-color-scheme: dark)').matches));
-    const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const fn = (e: MediaQueryListEvent) => setSystemDark(e.matches);
-    mq.addEventListener('change', fn);
-    return () => mq.removeEventListener('change', fn);
-  }, []);
-
-  const resolvedTheme: 'light' | 'dark' =
-    theme === 'auto' ? (systemDark ? 'dark' : 'light') : theme;
+  // Preserve stored preferences until the dark palette is available again.
+  const resolvedTheme = 'light' as const;
 
   const [favClubs, setFavClubs] = useState<Set<string>>(new Set());
   const [notifs, setNotifs] = useState<Set<string>>(new Set());

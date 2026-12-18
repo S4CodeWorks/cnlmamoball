@@ -17,30 +17,32 @@ interface Props { onNav:(page:string,param?:string|number|null,extra?:string|nul
 interface FeedData { matches:Match[]; standings:Standing[]; }
 const EMPTY: FeedData = {matches:[],standings:[]};
 function Team({id}:{id:string}) {
- const {clubById}=useData();const club=clubById(id);
- return <div className="cpm-feature-team"><div className="cpm-feature-emblem"><Crest id={id} size={50} height={56}/></div><span>{club?.nome||'Clube a definir'}</span></div>;
+ const club=useData().clubById(id);
+ const name=club?.nome || 'A definir';
+ return <span className="cnl-side"><Crest id={id} size={100}/><span title={name} className={name.length>9?'long-name':''}>{name}</span></span>;
 }
+
+export function MatchPoster({match, onOpen}:{match:Match; onOpen?:()=>void}) {
+ const planned=match.status==='agendado';
+ const date=matchDate(match);
+ const round=match.rodada ? match.rodada+'ª rodada' : match.stage || 'Partida';
+ const detail=<>
+   <Team id={match.home}/>
+   <span className="cnl-score">
+     <span>{round}</span>
+     {planned ? <strong className="cnl-hour">{date.time}</strong> :
+      <strong className={String(match.scoreH).length>1 || String(match.scoreA).length>1?'cnl-wide-score':''}>{match.scoreH??'–'} : {match.scoreA??'–'}</strong>}
+     <span>{planned?date.short:match.is_wo?'W.O.':'Final'}</span>
+     {onOpen?<span className="cnl-open">Ver partida <CpmIcon name="arrow"/></span>:<span className="cnl-when">{planned?'Horário de Brasília':date.short+' · '+date.time}</span>}
+   </span>
+   <Team id={match.away}/>
+ </>;
+ return onOpen ? <button type="button" className="cnl-poster" onClick={onOpen}>{detail}</button> : <div className="cnl-poster">{detail}</div>;
+}
+
 function Feature({moment,onNav}:{moment:FeaturedMoment;onNav:Props['onNav']}) {
  if(moment.kind==='none')return <FeatureState kind="empty" onRetry={()=>onNav('tournaments')}/>;
- const scheduled = moment.kind === 'upcoming';
- const { match } = moment;
- const date = matchDate(match);
- const draw = !scheduled && !match.is_wo && match.scoreH != null && match.scoreA != null && match.scoreH === match.scoreA;
- const status = scheduled ? 'Agendado' : match.is_wo ? 'W.O.' : draw ? 'Empate' : 'Final';
- return <article className={'cpm-feature '+(scheduled?'cpm-feature-upcoming':'cpm-feature-result')} aria-label={scheduled?'Próximo jogo em destaque':'Resultado em destaque'}>
-  <div className="cpm-feature-context"><div className="cpm-feature-competition"><CpmIcon name="eventTrophy"/><h2>{moment.competition.nome}</h2></div><span className="cpm-feature-state"><CpmIcon name={scheduled?'calendar':'eventCheck'}/><span>{status}</span></span></div>
-  <div className="cpm-feature-match">
-   <Team id={match.home}/>
-   <div className="cpm-feature-score" aria-label={scheduled?'Agendamento':match.is_wo?'W.O.':String(match.scoreH??'—')+' a '+String(match.scoreA??'—')}>
-    {scheduled?<><span className="cpm-schedule-day">{date.day} {date.month==='DATA'?'':date.month}</span><span className="cpm-schedule-time">{date.time}</span>{date.weekday&&<span className="cpm-caption">{date.weekday}</span>}</>:match.is_wo?<span>W.O.</span>:<span>{match.scoreH??'—'} – {match.scoreA??'—'}</span>}
-   </div><Team id={match.away}/>
-  </div>
-  <div className="cpm-feature-divider"/>
-  <div className="cpm-feature-footer"><div className="cpm-event-metadata">
-   {!scheduled&&<div className="cpm-event-calendar"><span>{date.day}</span><span>{date.month}</span></div>}
-   <div className="cpm-event-detail"><span>{match.rodada?'Rodada '+match.rodada:match.stage||'Rodada a definir'}</span>{!scheduled&&<span className="cpm-caption cpm-event-time"><CpmIcon name="eventClock"/>{date.time}</span>}</div>
-  </div><CpmAction primary onClick={()=>onNav('match',match.id)}>{scheduled?'Ver confronto':'Ver partida'}<CpmIcon name="eventArrow"/></CpmAction></div>
- </article>;
+ return <MatchPoster match={moment.match} onOpen={()=>onNav('match',moment.match.id)}/>;
 }
 function FeatureState({kind,onRetry}:{kind:'loading'|'error'|'empty';onRetry:()=>void}) {
  return <article className="cpm-feature cpm-feature-neutral" aria-busy={kind==='loading'} aria-live="polite">
@@ -53,24 +55,31 @@ function ListFeedback({label,icon}:{label:string;icon:CpmIconName}) {
 }
 function MatchList({title,more,matches,result,onNav,competitionId,showCompTag,loading,error}:{title:string;more:string;matches:Match[];result:boolean;onNav:Props['onNav'];competitionId:string|null;showCompTag:boolean;loading:boolean;error:boolean}) {
  const {clubById,competitions}=useData();
- return <section className={'cpm-match-section '+(result?'cpm-results':'cpm-upcoming')} aria-label={title}>
-  <div className="cpm-section-heading"><h2>{title}</h2><CpmAction onClick={()=>onNav('jogos',competitionId,result?'resultados':'proximos')}>{more}</CpmAction></div>
-  <div className="cpm-match-list" aria-busy={loading}>{loading?[0,1,2].map(i=><div key={i} className="cpm-list-skeleton"><div className="cpm-skeleton cpm-skeleton-wide"/></div>):matches.length?matches.slice(0,3).map(match=>{
+ return <section aria-label={title}>
+  <div className="cnl-head"><h2>{title}</h2><button type="button" aria-label={more} onClick={()=>onNav('jogos',competitionId,result?'resultados':'proximos')}>Todos <CpmIcon name="arrow"/></button></div>
+  <div aria-busy={loading}>{loading?[0,1].map(i=><div key={i} className="cpm-list-skeleton"/>):matches.length?matches.slice(0,3).map((match,i)=>{
    const date=matchDate(match),home=clubById(match.home),away=clubById(match.away);
-   return <motion.button type="button" key={match.id} className="cpm-match-row" onClick={()=>onNav('match',match.id)} whileTap={{scale:0.995}} aria-label={(home?.nome||'Mandante')+' contra '+(away?.nome||'Visitante')+', '+(result?(match.scoreH??'—')+' a '+(match.scoreA??'—'):date.short+', '+date.time)+(match.is_wo?', W.O.':'')}>
-    <span className="cpm-match-identity"><span className="cpm-match-club"><Crest id={match.home} size={16} height={18}/><span>{home?.nome||'Clube a definir'}</span></span><span className="cpm-match-club"><Crest id={match.away} size={16} height={18}/><span>{away?.nome||'Clube a definir'}</span></span><span className="cpm-caption">{date.short}{showCompTag?' · '+(competitions.find(c=>c.id===match.competition_id)?.nome||'Competição'):''}</span></span>
-    <span className={'cpm-match-value '+(result?'is-result':'is-time')}><span>{result?(match.scoreH??'—')+' – '+(match.scoreA??'—'):date.time}</span><span className="cpm-caption">{result?match.is_wo?'W.O.':'FINAL':'HORÁRIO'}</span></span>
-   </motion.button>;
-  }):<ListFeedback icon={error?'support':result?'check':'calendar'} label={error?result?'Resultados indisponíveis.':'Jogos indisponíveis.':result?'Sem resultados publicados':'Sem jogos agendados'}/>}</div>
+   const day=!result&&(!i||date.short!==matchDate(matches[i-1]).short);
+   return <div key={match.id}>
+    {(day||showCompTag)&&<p className="cnl-date">{day&&((date.weekday?date.weekday.replace('-feira','')+', ':'')+date.short)}{day&&showCompTag?' · ':''}{showCompTag&&competitions.find(c=>c.id===match.competition_id)?.nome}</p>}
+    <button type="button" aria-label={[(home?.nome||'Mandante'),result?(match.scoreH??'–')+' a '+(match.scoreA??'–'):'contra',away?.nome||'Visitante',match.is_wo?'W.O.':result?'':date.short+' '+date.time].join(' ')} className="cnl-fixture" onClick={()=>onNav('match',match.id)}>
+     <span>{home?.nome||'A definir'}<Crest id={match.home}/></span>
+     <strong className={result?'':'time'}>{result?(match.scoreH??'–')+' : '+(match.scoreA??'–'):date.time}{match.is_wo&&<small>W.O.</small>}</strong>
+     <span><Crest id={match.away}/>{away?.nome||'A definir'}</span>
+    </button>
+   </div>;
+  }):<ListFeedback icon={error?'support':result?'check':'calendar'} label={error?'Jogos indisponíveis.':result?'Sem resultados publicados':'Sem jogos agendados'}/>}</div>
  </section>;
 }
 function StandingsMini({standings,competition,onNav,loading,error}:{standings:Standing[];competition:Competition|undefined;onNav:Props['onNav'];loading:boolean;error:boolean}) {
  const {clubById}=useData();
- return <section className="cpm-standings" aria-label="Classificação" aria-busy={loading}>
-  <div className="cpm-table-context"><h2>Classificação</h2><p className="cpm-caption">{competition?competition.nome+' · '+competition.edicao:'Competição a definir'}</p></div>
-  <div className="cpm-table-labels" aria-hidden="true"><span>#</span><span>Clube</span><span>Pts</span></div>
-  <div className="cpm-table-rows">{loading?[0,1,2,3].map(i=><div className="cpm-list-skeleton" key={i}><div className="cpm-skeleton cpm-skeleton-wide"/></div>):standings.length?standings.slice(0,4).map((row,i)=><button type="button" key={row.club} className={'cpm-table-row'+(i===0?' is-leader':'')} onClick={()=>onNav('club',row.club)} aria-label={(i+1)+'º, '+(clubById(row.club)?.nome||'Clube')+', '+row.P+' pontos'}><span className="cpm-table-position">{i+1}</span><span className="cpm-table-club"><Crest id={row.club} size={18} height={20}/><span>{clubById(row.club)?.nome||'Clube'}</span></span><strong>{row.P}</strong></button>):<ListFeedback icon={error?'support':'trophy'} label={error?'Classificação indisponível.':'Classificação ainda não publicada.'}/>}</div>
-  <div className="cpm-table-divider"/><CpmAction onClick={()=>onNav('tournaments',competition?.id??null)}>Tabela completa</CpmAction>
+ return <section className="cnl-mini" aria-label="Classificação" aria-busy={loading}>
+  <div className="cnl-head"><h2>Classificação</h2><button onClick={()=>onNav('tournaments',competition?.id??null)}>Completa <CpmIcon name="arrow"/></button></div>
+  <div className="cnl-rank"><span/><span>Clube</span><span>J</span><span>V</span><span>SG</span><span>Pts</span></div>
+  {loading?<div className="cpm-list-skeleton"/>:standings.length?standings.slice(0,4).map((row,i)=><button type="button" key={row.club} className="cnl-rank" onClick={()=>onNav('club',row.club)} aria-label={(i+1)+'º, '+(clubById(row.club)?.nome||'Clube')+', '+row.P+' pontos'}>
+   <span>{i+1}</span><span><Crest id={row.club} size={34}/>{clubById(row.club)?.nome||'Clube'}</span><span>{row.J}</span><span>{row.V}</span><span>{row.SG>0?'+':''}{row.SG}</span><strong>{row.P}</strong>
+  </button>):<ListFeedback icon={error?'support':'trophy'} label={error?'Classificação indisponível.':'Classificação ainda não publicada.'}/>}
+  <button className="cnl-next" onClick={()=>onNav('tournaments',competition?.id??null,'artilharia')}>Ver artilharia <CpmIcon name="arrow"/></button>
  </section>;
 }
 export function HomeScreen({onNav}:Props) {
@@ -78,9 +87,10 @@ export function HomeScreen({onNav}:Props) {
  const data=useData();
  const {competitions,activeComp}=data;
  const favIds=useMemo(()=>[...favComps].filter(id=>competitions.some(c=>c.id===id)),[favComps,competitions]);
- const hasFavorites=favIds.length>0;
+
  const [selection,setSelection]=useState<string|null>(null),[retry,setRetry]=useState(0);
  const selectedId=competitions.some(c=>c.id===selection)?selection:activeComp?.id??competitions[0]?.id??null;
+ const hasFavorites=selection===null&&favIds.length>0;
  const isActive=selectedId===activeComp?.id;
  const key=(hasFavorites?'favorites:'+favIds.join(','):'competition:'+selectedId)+':'+retry;
  const [resource,setResource]=useState<{key:string;data:FeedData;error:string|null}|null>(null);
@@ -103,17 +113,16 @@ export function HomeScreen({onNav}:Props) {
  const competition=competitions.find(c=>c.id===(hasFavorites?favIds[0]:selectedId));
  const retryLoad=()=>{if(needsFetch)setRetry(value=>value+1);if(data.error||!needsFetch)data.refresh();};
  const featureKey=loading?'loading':error?'error':feed.featured.kind==='none'?'empty':feed.featured.kind+':'+feed.featured.match.id;
- return <div className="cpm-home">
+ return <div className="cnl-home">
   <h1 className="cpm-sr-only">Jogos, resultados e classificação da {SITE_NAME}</h1>
-  <div className="cpm-home-context">{hasFavorites?<div className="cpm-saved-context"><CpmIcon name="bookmark"/><span>Competições salvas</span><span className="cpm-saved-count">{favIds.length}</span></div>:<div className="cpm-competition-controls">
-   <CpmPopover label="Selecionar competição" className="cpm-competition-selector" disabled={!competitions.length} role="listbox" trigger={<><CpmIcon name="trophy"/><span>{competition?competition.nome+' '+competition.edicao:loading?'Carregando competições':'Sem competições'}</span><CpmIcon name="chevron"/></>}>{close=><>{competitions.map(c=><button type="button" role="option" aria-selected={c.id===selectedId} key={c.id} className={'cpm-competition-option'+(c.id===selectedId?' is-selected':'')} onClick={()=>{setSelection(c.id);close();}}><span className="cpm-menu-icon"><CpmIcon name="trophy"/></span><span>{c.nome} {c.edicao}</span>{c.id===selectedId&&<CpmIcon name="check"/>}</button>)}</>}</CpmPopover>
-   <motion.button type="button" className="cpm-favorite" disabled={!selectedId} aria-label="Salvar competição" aria-pressed={selectedId?favComps.has(selectedId):false} onClick={()=>{if(selectedId)toggleFavComp(selectedId);}} whileTap={{scale:0.9}}><CpmIcon name="star"/></motion.button>
-  </div>}</div>
-  <div className="cpm-home-top"><AnimatePresence mode="wait" initial={false}><motion.div key={featureKey} className="cpm-feature-slot" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} transition={{duration:0.12}}>{loading?<FeatureState kind="loading" onRetry={retryLoad}/>:error?<FeatureState kind="error" onRetry={retryLoad}/>:<Feature moment={feed.featured} onNav={onNav}/>}</motion.div></AnimatePresence>
-   <StandingsMini standings={feedData.standings} competition={competition} onNav={onNav} loading={loading} error={Boolean(error)}/>
+  <div className="cnl-league">
+   <CpmPopover label="Selecionar competição" className="cpm-competition-selector" disabled={!competitions.length} role="listbox" trigger={<><CpmIcon name="trophy"/><span>{hasFavorites?'Competições salvas':competition?<>{competition.nome} <em>{competition.edicao}</em></>:loading?'Carregando competições':'Sem competições'}</span><CpmIcon name="chevron"/></>}>{close=><>{favIds.length>0&&<button role="option" aria-selected={hasFavorites} className="cpm-competition-option" onClick={()=>{setSelection(null);close()}}>Competições salvas</button>}{competitions.map(c=><button type="button" role="option" aria-selected={!hasFavorites&&c.id===selectedId} key={c.id} className={'cpm-competition-option'+(!hasFavorites&&c.id===selectedId?' is-selected':'')} onClick={()=>{setSelection(c.id);close();}}><span className="cpm-menu-icon"><CpmIcon name="trophy"/></span><span>{c.nome} {c.edicao}</span>{!hasFavorites&&c.id===selectedId&&<CpmIcon name="check"/>}</button>)}</>}</CpmPopover>
+   {hasFavorites?<button className="cnl-mark" aria-label="Ver salvos" onClick={()=>onNav('saved')}><CpmIcon name="saved"/></button>:<button className="cnl-mark" disabled={!selectedId} aria-label="Salvar competição" aria-pressed={!!selectedId&&favComps.has(selectedId)} onClick={()=>{if(selectedId){setSelection(selectedId);toggleFavComp(selectedId);}}}><CpmIcon name={selectedId&&favComps.has(selectedId)?'saved':'bookmark'}/></button>}
   </div>
-  <div className="cpm-home-lists"><MatchList title="Próximos jogos" more="Ver jogos" matches={feed.upcoming} result={false} onNav={onNav} competitionId={hasFavorites?null:selectedId} showCompTag={favIds.length>1} loading={loading} error={Boolean(error)}/><MatchList title="Resultados recentes" more="Ver histórico" matches={feed.recent} result onNav={onNav} competitionId={hasFavorites?null:selectedId} showCompTag={favIds.length>1} loading={loading} error={Boolean(error)}/></div>
-  <div className="cpm-mobile-standings"><StandingsMini standings={feedData.standings} competition={competition} onNav={onNav} loading={loading} error={Boolean(error)}/></div>
+  <div className="cnl-banner"><AnimatePresence mode="wait" initial={false}><motion.div key={featureKey} className="cnl-feature-slot" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} transition={{duration:0.12}}>{loading?<FeatureState kind="loading" onRetry={retryLoad}/>:error?<FeatureState kind="error" onRetry={retryLoad}/>:<Feature moment={feed.featured} onNav={onNav}/>}</motion.div></AnimatePresence>
+  </div>
+  <div className="cnl-columns"><div className="cnl-lists"><MatchList title="Próximos jogos" more="Ver jogos" matches={feed.upcoming} result={false} onNav={onNav} competitionId={hasFavorites?null:selectedId} showCompTag={favIds.length>1} loading={loading} error={Boolean(error)}/><MatchList title="Resultados" more="Ver histórico" matches={feed.recent} result onNav={onNav} competitionId={hasFavorites?null:selectedId} showCompTag={favIds.length>1} loading={loading} error={Boolean(error)}/></div>
+  <StandingsMini standings={feedData.standings} competition={competition} onNav={onNav} loading={loading} error={Boolean(error)}/></div>
   <HomeNews news={data.news} onNav={onNav}/>
  </div>;
 }

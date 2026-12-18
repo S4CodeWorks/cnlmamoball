@@ -22,7 +22,7 @@ interface Props {
 type Section = 'goals' | 'history' | 'round';
 const sections: { id: Section; label: string; icon: CpmIconName }[] = [
   { id: 'goals', label: 'Gols', icon: 'matchBall' },
-  { id: 'history', label: 'Confrontos', icon: 'trophy' },
+  { id: 'history', label: 'Histórico', icon: 'trophy' },
   { id: 'round', label: 'Rodada', icon: 'calendar' },
 ];
 type Detail = { id: number; match: Match; home: Club; away: Club; competition: Competition | null; matches: Match[]; relatedError: boolean };
@@ -38,9 +38,9 @@ function Feedback({ icon, title, subtitle, action, onAction }: { icon: CpmIconNa
 
 function ClubIdentity({ club, onNav }: { club: Club; onNav: Props['onNav'] }) {
   const href = pathForPage('club', club.id)!;
-  return <a className="cpm-detail-club" href={href} onClick={event => navigate(event, () => onNav('club', club.id))}>
-    <span className="cpm-detail-club-crest"><Crest id={club.id} club={club} size={72}/></span>
-    <span className="cpm-detail-club-name">{club.nome}</span><span className="cpm-detail-club-tag">{club.tag}</span>
+  return <a className="cnl-side" href={href} onClick={event => navigate(event, () => onNav('club', club.id))}>
+    <Crest id={club.id} club={club} size={100}/>
+    <span className={club.nome.length>9?'long-name':''}>{club.nome}</span>
   </a>;
 }
 
@@ -55,11 +55,13 @@ export function MatchScoreboard({ detail, onNav, context }: { detail: Pick<Detai
   return <section className="cpm-match-scoreboard" aria-label={`${home.nome} contra ${away.nome}`}>
     <h1 className="cpm-match-sr">{home.nome} contra {away.nome} · Partida {match.id}</h1>
     <div className="cpm-match-competition"><CpmIcon name="trophy"/><span>{competition ? [competition.nome, competition.edicao].filter(Boolean).join(' ') : 'Competição'}</span><small>{context?.round ?? (match.rodada ? 'Rodada ' + match.rodada : 'Rodada a definir')}</small></div>
-    <div className="cpm-match-scoreboard-main">
+    <div className="cnl-poster">
       <ClubIdentity club={home} onNav={onNav}/>
-      <div className="cpm-match-result"><div className="cpm-match-score" aria-label={scheduled ? 'Partida agendada' : `${home.nome} ${match.scoreH ?? 'placar não registrado'}, ${away.nome} ${match.scoreA ?? 'placar não registrado'}`}>
-        {scheduled ? <strong>VS</strong> : <><strong>{match.scoreH ?? '—'}</strong><span aria-hidden="true">–</span><strong>{match.scoreA ?? '—'}</strong></>}
-      </div><span className="cpm-match-status"><CpmIcon name={status.icon}/>{status.label}</span></div>
+      <div className="cnl-score">
+       <span>{context?.round??(match.rodada?match.rodada+'ª rodada':match.stage||'Partida')}</span>
+       <strong className={scheduled?'cnl-hour':(match.scoreH??0)>=10||(match.scoreA??0)>=10?'cnl-wide-score':''}>{scheduled?matchDate(match).time:(match.scoreH??'–')+' : '+(match.scoreA??'–')}</strong>
+       <span>{status.label}</span><span className="cnl-when">{scheduled?matchDate(match).short:matchDetailDate(match)}</span>
+      </div>
       <ClubIdentity club={away} onNav={onNav}/>
     </div>
     <div className="cpm-match-divider"/>
@@ -205,7 +207,7 @@ export function MatchScreen({ onNav, matchId }: Props) {
   };
   const loading = validId && !current;
   return <div className="cpm-match">
-    <div className="cpm-match-toolbar"><button type="button" className="cpm-match-action cpm-match-back" onClick={games} aria-label="Voltar para jogos"><CpmIcon name="authBack"/><span>Jogos</span></button><span className="cpm-match-id">Partida{validId ? ' #' + matchId : ''}</span>
+    <div className="cpm-match-toolbar"><button type="button" className="cpm-match-action cpm-match-back" onClick={games} aria-label="Voltar para jogos"><CpmIcon name="authBack"/><span>Jogos</span></button><span className="cpm-match-id">Partida</span>
       {detail && <><button type="button" className={'cpm-match-action cpm-match-icon-action' + (saved ? ' is-selected' : '')} disabled={!detail || pending || app.savedLoading} aria-label={saved ? 'Remover partida dos salvos' : 'Salvar partida'} aria-pressed={saved} onClick={() => void toggleSaved()}><CpmIcon name="bookmark"/><span>{saved ? 'Salvo' : 'Salvar'}</span></button>
       <button type="button" className="cpm-match-action cpm-match-icon-action" disabled={!detail} aria-label="Compartilhar partida" onClick={() => void share()}><CpmIcon name="matchShare"/><span>Compartilhar</span></button></>}
     </div>

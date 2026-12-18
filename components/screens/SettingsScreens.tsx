@@ -25,9 +25,6 @@ function Row({ icon, label, meta, onClick, disabled = false }: { icon: CpmIconNa
 function Switch({ label, checked, busy, disabled, onChange }: { label: string; checked: boolean; busy?: boolean; disabled?: boolean; onChange: () => void }) {
   return <button type="button" role="switch" aria-label={label} aria-checked={checked} aria-busy={busy || undefined} disabled={disabled || busy} onClick={onChange} className={'cpm-settings-switch '+(checked ? 'is-on' : '')}>{busy ? <CpmIcon name="feedbackProgress" className="cpm-account-spinner"/> : checked ? <CpmIcon name="authCheck"/> : null}<span/></button>;
 }
-function ThemeChoice({ value, label, selected, onSelect }: { value: 'light' | 'dark' | 'auto'; label: string; selected: boolean; onSelect: () => void }) {
-  return <button type="button" role="radio" tabIndex={selected ? 0 : -1} aria-checked={selected} className={'cpm-settings-theme '+(selected ? 'is-selected' : '')} onClick={onSelect}><span aria-hidden="true" className={'cpm-settings-preview is-'+value}><i/><span><i/><i/></span></span><span className="cpm-settings-theme-label">{label}{selected ? <CpmIcon name="authCheck"/> : <i aria-hidden="true"/>}</span></button>;
-}
 function AccountDialog({ children, title, busy, onClose }: { children: ReactNode; title: string; busy?: boolean; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null), id = useId(), reduced = useReducedMotion();
   const latest = useRef({ busy, onClose });
@@ -56,9 +53,9 @@ function AccountDialog({ children, title, busy, onClose }: { children: ReactNode
   return app ? createPortal(<div className="cpm-account-modal-layer"><div className="cpm-account-modal-backdrop" onClick={() => !busy && onClose()}/><motion.div ref={ref} role="dialog" aria-modal="true" aria-labelledby={id} aria-busy={busy || undefined} tabIndex={-1} className="cpm-account-dialog" initial={reduced ? false : { opacity: .85, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .12, ease: [0.16, 1, 0.3, 1] }}><h2 id={id} className="cpm-sr-only">{title}</h2>{children}</motion.div></div>, app) : null;
 }
 
-function AccountScreen({ onNav, onBack, editing }: Props & { editing: boolean }) {
+function AccountScreen({ onNav, onBack, editing,overview=false }: Props & { editing: boolean;overview?:boolean }) {
   const { user, profile, isStaff, updateNick, loading: authLoading } = useAuth();
-  const { theme, setTheme, notifs, setSavedKey, savedLoading, savedError, reloadSaved, showToast } = useApp();
+  const { notifs, setSavedKey, savedLoading, savedError, reloadSaved, showToast } = useApp();
   const { competitions, initialLoad, error: dataError, refresh } = useData();
   const nick = profile?.nick || user?.email?.split('@')[0] || 'Usuário', email = user?.email || '';
   const [draft, setDraft] = useState(nick), [attempted, setAttempted] = useState(false);
@@ -96,7 +93,7 @@ function AccountScreen({ onNav, onBack, editing }: Props & { editing: boolean })
   useEffect(() => () => { leave.current?.(false); }, []);
   const closeDialog = () => { if (busy) return; leave.current?.(false); leave.current = null; setDialog(null); setDialogError(''); };
   const discard = () => { setDialog(null); const resolve = leave.current; leave.current = null; resolve?.(true); };
-  const navigate = (page: string) => onNav(page);
+  const navigate = (page: string) => page==='profile'?onNav('profile',null,'edit'):onNav(page);
   const openDialog = (value: Dialog) => { setDialogError(''); setDialog(value); };
   const share = async () => {
     const result = await shareLink({ title: nick, text: `Perfil de ${nick} · ${SITE_NAME}` });
@@ -144,17 +141,27 @@ function AccountScreen({ onNav, onBack, editing }: Props & { editing: boolean })
   const identity = <div className="cpm-account-identity"><span className="cpm-account-avatar">{user ? nick[0]?.toUpperCase() : <CpmIcon name="user"/>}</span><span><strong>{user ? nick : 'Sua conta'}</strong><small>{authLoading ? 'Carregando conta…' : user ? email : 'Conta desconectada'}</small></span></div>;
   const navRows = <><Row icon="user" label="Editar perfil" onClick={() => navigate('profile')}/><Row icon="settings" label="Preferências" onClick={() => navigate('settings')}/><Row icon="support" label="Ajuda" onClick={() => navigate('support')}/></>;
   return <section className={'cpm-account-screen '+(editing ? 'is-profile' : 'is-settings')}>
-    <div className="cpm-account-content"><div className="cpm-account-page-actions"><CpmAction onClick={onBack}><CpmIcon name="authBack"/>Voltar</CpmAction><h1>{editing ? 'Editar perfil' : 'Configurações'}</h1></div>
-      <div className="cpm-account-layout"><aside className="cpm-account-rail">{identity}<nav aria-label="Sua conta" className={'cpm-account-rail-nav '+(editing ? 'on-profile' : 'on-settings')}>{navRows}</nav></aside>
+    <div className="cpm-account-content"><div className="cpm-account-page-actions"><CpmAction onClick={onBack}><CpmIcon name="authBack"/>Voltar</CpmAction><h1>{overview?'Minha conta':editing ? 'Editar perfil' : 'Configurações'}</h1></div>
+      <div className={'cpm-account-layout'+(overview?' is-overview':'')}><aside className="cpm-account-rail">{user&&identity}{!overview&&<nav aria-label="Sua conta" className={'cpm-account-rail-nav '+(editing ? 'on-profile' : 'on-settings')}>{navRows}</nav>}</aside>
         <motion.div className="cpm-account-main" initial={false} animate={{ opacity: 1 }} transition={{ duration: reduced ? 0 : .12 }}>
-          {editing ? <><form className="cpm-account-profile-form" onSubmit={event => { event.preventDefault(); void save(); }} aria-busy={busy === 'save'}>
+          {overview ? <div className="cnl-account-menu">
+            {isStaff&&<Row icon="dashboard" label="Painel staff" onClick={()=>onNav('admin')}/>}
+            <Row icon="registrationEdit" label="Editar perfil" onClick={()=>navigate('profile')}/>
+            <Row icon="bookmark" label="Salvos" onClick={()=>navigate('saved')}/>
+            <Row icon="authBell" label="Avisos" onClick={()=>navigate('notices')}/>
+            <Row icon="settings" label="Preferências" onClick={()=>navigate('settings')}/>
+            <Row icon="authLock" label="Alterar senha" onClick={()=>onNav('login',null,'forgot')}/>
+            <Row icon="support" label="Suporte" onClick={()=>navigate('support')}/>
+            <Row icon="settingsLogout" label="Sair da conta" onClick={()=>openDialog('logout')}/>
+            <div className="cpm-account-delete-row"><Row icon="registrationTrash" label="Excluir conta" onClick={()=>openDialog('delete')}/></div>
+          </div> : editing ? <><form className="cpm-account-profile-form" onSubmit={event => { event.preventDefault(); void save(); }} aria-busy={busy === 'save'}>
             <Heading icon="user">Seu perfil</Heading><div className="cpm-account-role"><span className="cpm-account-avatar">{nick[0]?.toUpperCase()}</span><span>{isStaff ? 'Staff CNL' : 'Torcedor'}<small>Conta CNL</small></span></div>
             <div className="cpm-account-field"><label htmlFor={nickId}>Nick</label><div className="cpm-account-nick"><span><CpmIcon name="user"/></span><input id={nickId} name="nick" autoComplete="nickname" value={draft} maxLength={40} onChange={e => { setDraft(e.target.value); setError(''); }} disabled={!!busy} aria-invalid={attempted && !validNick} aria-describedby={attempted && !validNick ? nickId+'-error' : undefined}/></div>{attempted && !validNick && <p id={nickId+'-error'} className="cpm-account-inline-error"><CpmIcon name="authAlert"/>Informe um nick.</p>}</div>
             <div className="cpm-account-field"><label htmlFor={nickId+'-email'}>E-mail</label><div className="cpm-account-readonly"><CpmIcon name="authMail"/><input id={nickId+'-email'} value={email} readOnly aria-label="E-mail da conta, somente leitura"/><CpmIcon name="authLock"/></div></div>
-            <div className="cpm-account-form-actions"><CpmAction type="submit" primary disabled={!dirty || !!busy} busy={busy === 'save'}>{busy === 'save' ? 'Salvando…' : 'Salvar alterações'}</CpmAction><CpmAction onClick={() => navigate('settings')} disabled={!!busy}>Cancelar</CpmAction></div>
+            <div className="cpm-account-form-actions"><CpmAction type="submit" primary disabled={!dirty || !!busy} busy={busy === 'save'}>{busy === 'save' ? 'Salvando…' : 'Salvar alterações'}</CpmAction><CpmAction onClick={onBack} disabled={!!busy}>Cancelar</CpmAction></div>
             {error && <div className="cpm-account-status" role="alert"><CpmIcon name="authAlert"/><span>{error}</span><CpmAction onClick={() => void save()}>Tentar novamente</CpmAction></div>}
           </form><div className="cpm-account-controls"><Row icon="matchShare" label="Compartilhar perfil" onClick={() => void share()} disabled={!!busy}/><Row icon="authLock" label="Redefinir senha" onClick={() => onNav('login', null, 'forgot')} disabled={!!busy}/><Row icon="settingsLogout" label="Sair da conta" onClick={() => openDialog('logout')} disabled={!!busy}/><div className="cpm-account-delete-row"><Row icon="registrationTrash" label="Excluir conta" meta="Ação permanente" onClick={() => openDialog('delete')} disabled={!!busy}/></div></div></>
-          : <><section className="cpm-account-appearance"><Heading icon="settingsSun">Aparência</Heading><div role="radiogroup" aria-label="Tema" className="cpm-settings-themes" onKeyDown={event => { if (!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(event.key)) return; event.preventDefault(); const items = ['light','dark','auto'] as const, current = Math.max(0, items.indexOf(theme)), next = event.key === 'Home' ? 0 : event.key === 'End' ? 2 : (current + (event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? 2 : 1)) % 3; setTheme(items[next]); event.currentTarget.querySelectorAll<HTMLButtonElement>('button')[next]?.focus(); }}><ThemeChoice value="light" label="Claro" selected={theme === 'light'} onSelect={() => setTheme('light')}/><ThemeChoice value="dark" label="Escuro" selected={theme === 'dark'} onSelect={() => setTheme('dark')}/><ThemeChoice value="auto" label="Aparelho" selected={theme === 'auto'} onSelect={() => setTheme('auto')}/></div></section>
+          : <><section className="cpm-account-appearance"><Heading icon="settingsSun">Aparência</Heading><div className="cnl-themes"><div><CpmIcon name="sun"/>Tema claro<CpmIcon name="authCheck"/></div><button type="button" disabled><CpmIcon name="moon"/>Tema escuro<span>Em breve</span></button></div></section>
           <section className="cpm-account-notifications"><Heading icon="authBell">Notificações</Heading><div className="cpm-account-card">
             <div className="cpm-account-pref-row"><span className="cpm-account-icon-zone"><CpmIcon name="settingsDevice"/></span><span className="cpm-account-row-copy">No aparelho<small>Avisos no navegador</small></span><Switch label="Notificações no aparelho" checked={push === 'on'} busy={pushBusy || push === 'checking'} disabled={push === 'unsupported'} onChange={() => void togglePush()}/></div>
             {(push === 'blocked' || push === 'unsupported' || push === 'error') && <div className="cpm-account-status" role={push === 'error' ? 'alert' : 'status'}><CpmIcon name={push === 'blocked' ? 'authLock' : 'settingsDevice'}/><span>{push === 'blocked' ? 'Permissão bloqueada no navegador.' : push === 'unsupported' ? 'Este navegador não oferece notificações.' : 'Não foi possível ativar.'}</span>{push !== 'unsupported' && <CpmAction onClick={() => push === 'blocked' ? openDialog('push') : void togglePush()} disabled={pushBusy}>{push === 'blocked' ? 'Como permitir' : 'Tentar novamente'}</CpmAction>}</div>}
@@ -175,4 +182,4 @@ function AccountScreen({ onNav, onBack, editing }: Props & { editing: boolean })
   </section>;
 }
 export function SettingsScreen(props: Props) { return <AccountScreen {...props} editing={false}/>; }
-export function ProfileScreen(props: Props) { return <AccountScreen {...props} editing/>; }
+export function ProfileScreen({edit=false,...props}: Props & {edit?:boolean}) { return <AccountScreen {...props} editing={edit} overview={!edit}/>; }

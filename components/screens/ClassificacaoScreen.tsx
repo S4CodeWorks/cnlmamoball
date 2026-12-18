@@ -111,7 +111,7 @@ function LeagueTable({ standings, clubs, onClub }: { standings: Standing[]; club
     </div>
 
     <div className="cpm-league-compact" role="region" aria-label="Tabela da liga">
-      <div className="cpm-league-compact-head"><span>Clube</span><span>Pts</span></div>
+      <div className="cpm-league-compact-head"><span>#</span><span>Clube</span><span>J</span><span>V</span><span>SG</span><span>Pts</span></div>
       {sorted.map((row, index) => {
         const club = clubById.get(row.club);
         if (!club) return null;
@@ -122,19 +122,13 @@ function LeagueTable({ standings, clubs, onClub }: { standings: Standing[]; club
             <span className="cpm-league-position"><span>{index + 1}</span></span>
             <Crest id={club.id} size={40} />
             <button type="button" className="cpm-league-name" onClick={() => onClub(club.id)} aria-label={`Abrir clube ${club.nome}`}>{club.nome}</button>
-            <span className="cpm-league-points"><b>{row.P}</b><small>pts</small></span>
-          </div>
-          <div className="cpm-league-quick-stats">
-            <span className="cpm-quick-stat"><small>J</small><b>{row.J}</b></span>
-            <span className="cpm-quick-stat"><small>SG</small><b className={row.SG > 0 ? 'is-positive' : row.SG < 0 ? 'is-negative' : ''}>{row.SG > 0 ? '+' : ''}{row.SG}</b></span>
-            <FormRun form={row.form} compact />
-            <button type="button" className="cpm-league-expand" aria-label={`${isOpen ? 'Ocultar' : 'Ver'} estatísticas completas de ${club.nome}`} aria-expanded={isOpen} aria-controls={isOpen ? `cpm-club-stats-${row.club}` : undefined} onClick={() => setExpanded(isOpen ? null : row.club)}>
-              <CpmIcon name="classificationChevronUp" className={isOpen ? '' : 'is-down'} />
+            <button className="cnl-stat-toggle" type="button" aria-expanded={isOpen} aria-label={`Estatísticas completas de ${club.nome}`} aria-controls={isOpen?`cpm-club-stats-${row.club}`:undefined} onClick={()=>setExpanded(isOpen?null:row.club)}>
+             <span>{row.J}</span><span>{row.V}</span><span>{row.SG>0?'+':''}{row.SG}</span><b>{row.P}</b>
             </button>
           </div>
           <AnimatePresence initial={false}>
             {isOpen && <motion.div id={`cpm-club-stats-${row.club}`} role="group" aria-label={`Estatísticas completas de ${club.nome}`} className="cpm-league-expanded-stats" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: reducedMotion ? 0 : 0.12, ease: 'easeOut' }}>
-              <div><small>Vitórias</small><b>{row.V}</b></div><div><small>Empates</small><b>{row.E}</b></div><div><small>Derrotas</small><b>{row.D}</b></div>
+              <FormRun form={row.form} compact/><div><small>Vitórias</small><b>{row.V}</b></div><div><small>Empates</small><b>{row.E}</b></div><div><small>Derrotas</small><b>{row.D}</b></div>
               <div><small>Gols pró</small><b>{row.GP}</b></div><div><small>Gols contra</small><b>{row.GC}</b></div><div><small>Saldo</small><b>{row.SG > 0 ? `+${row.SG}` : row.SG}</b></div>
             </motion.div>}
           </AnimatePresence>
@@ -458,16 +452,16 @@ export function ClassificacaoScreen({ onNav, initialTab, initialCompetitionId }:
         </div>
       </header>
 
-      {selected && <div className="cpm-classification-tabs" role="tablist" aria-label="Visualizações da classificação">
+      {selected && <div className="cnl-switch"><div className="cpm-classification-tabs" role="tablist" aria-label="Visualizações da classificação">
         {tabs.map(item => <button key={item.id} id={`cpm-classification-tab-${item.id}`} type="button" role="tab" aria-selected={activeTab === item.id} aria-controls="cpm-classification-panel" tabIndex={activeTab === item.id ? 0 : -1} className={activeTab === item.id ? 'is-active' : ''} onClick={() => selectTab(item.id)} onKeyDown={event => handleTabKey(event, item.id)}>
           <CpmIcon name={item.icon} /><span>{item.label}</span>
         </button>)}
-      </div>}
+      </div><button className="cnl-next" onClick={()=>onNav('jogos',selectedId)}>Ver jogos <CpmIcon name="arrow"/></button></div>}
 
       {selected && <div className="cpm-classification-context">
         <div className="cpm-classification-format"><CpmIcon name={selected.classification_format === 'league' ? 'menu' : 'trophy'} /><span>{FORMAT_LABELS[selected.classification_format]}</span></div>
         {selected.classification_format === 'league' ? <div className="cpm-classification-round">
-          <span>{selected.total_rodadas > 0 ? `Rodada ${selected.rodada_atual} de ${selected.total_rodadas}` : `Rodada ${selected.rodada_atual}`}</span>
+          <span>{!selected.rodada_atual ? 'Aguardando início' : selected.total_rodadas > 0 ? `Rodada ${selected.rodada_atual} de ${selected.total_rodadas}` : `Rodada ${selected.rodada_atual}`}</span>
           {selected.total_rodadas > 0 && <div className="cpm-round-track" aria-label={`${Math.min(selected.rodada_atual, selected.total_rodadas)} de ${selected.total_rodadas} rodadas`}><span style={{ transform: `scaleX(${Math.max(0, Math.min(100, selected.rodada_atual / selected.total_rodadas * 100)) / 100})` }} /></div>}
         </div> : <span className="cpm-classification-stages-summary">{roundNames || (loading ? 'Carregando fases' : 'Fases a definir')}</span>}
       </div>}
